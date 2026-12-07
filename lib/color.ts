@@ -1,6 +1,7 @@
 // Piccole utilità colore per ombreggiare le sagome SVG.
 
-function parse(hex: string): [number, number, number] {
+/** Hex (3 o 6 cifre) → tre canali 0..255. */
+export function parseHex(hex: string): [number, number, number] {
   const h = hex.replace("#", "");
   const f =
     h.length === 3
@@ -13,27 +14,31 @@ function parse(hex: string): [number, number, number] {
   return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
 }
 
-const toHex = (r: number, g: number, b: number) =>
-  "#" +
-  [r, g, b]
-    .map((v) =>
-      Math.max(0, Math.min(255, Math.round(v)))
-        .toString(16)
-        .padStart(2, "0"),
-    )
-    .join("");
+/** Tre canali 0..255 → hex minuscolo a 6 cifre, arrotondando e limitando i valori. */
+export function rgbToHex(r: number, g: number, b: number): string {
+  return (
+    "#" +
+    [r, g, b]
+      .map((v) =>
+        Math.max(0, Math.min(255, Math.round(v)))
+          .toString(16)
+          .padStart(2, "0"),
+      )
+      .join("")
+  );
+}
 
 /** amount > 0 schiarisce verso il bianco, amount < 0 scurisce verso il nero (range -1..1). */
 export function shade(hex: string, amount: number): string {
-  const [r, g, b] = parse(hex);
+  const [r, g, b] = parseHex(hex);
   const t = amount < 0 ? 0 : 255;
   const p = Math.abs(amount);
-  return toHex(r + (t - r) * p, g + (t - g) * p, b + (t - b) * p);
+  return rgbToHex(r + (t - r) * p, g + (t - g) * p, b + (t - b) * p);
 }
 
 /** Luminanza percepita 0..1. */
 export function luma(hex: string): number {
-  const [r, g, b] = parse(hex);
+  const [r, g, b] = parseHex(hex);
   return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
 }
 

@@ -4,7 +4,7 @@ import PRODUCTS from "./data/products.json";
 import type { Attrs, Item, Product, UserState } from "./types.ts";
 import { resolve } from "./variants.ts";
 
-const BY_ITEM: Record<string, Product[]> = {};
+const BY_ITEM: Record<string, Product[]> = Object.create(null);
 for (const p of PRODUCTS as unknown as Product[]) (BY_ITEM[p.item] ??= []).push(p);
 
 export const productsOf = (slug: string): Product[] => BY_ITEM[slug] ?? [];

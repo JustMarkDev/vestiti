@@ -58,7 +58,8 @@ export function summarize(items: Item[], states: Record<string, UserState>, pric
     disliked: 0,
   };
   for (const i of items) {
-    const s = states[i.slug] ?? defaultState(i);
+    const s = Object.hasOwn(states, i.slug) ? states[i.slug] : defaultState(i);
+    const price = Object.hasOwn(prices, i.slug) ? (prices[i.slug] ?? null) : null;
     if (s.status === "disliked") out.disliked++;
     if (s.paid) out.spent += s.paid;
     if (isOwned(s)) {
@@ -67,13 +68,13 @@ export function summarize(items: Item[], states: Record<string, UserState>, pric
     }
     if (isWishlist(s)) {
       out.wishlist.items++;
-      add(out.wishlist.toSpend, prices[i.slug] ?? null, 1);
+      add(out.wishlist.toSpend, price, 1);
     }
     if (isRecommended(i) && s.status !== "disliked") {
       out.recommended.items++;
       out.recommended.pieces += i.qty;
       out.recommended.ownedPieces += Math.min(s.qtyOwned, i.qty);
-      add(out.recommended.toSpend, prices[i.slug] ?? null, Math.max(0, i.qty - s.qtyOwned));
+      add(out.recommended.toSpend, price, Math.max(0, i.qty - s.qtyOwned));
     }
   }
   return out;
