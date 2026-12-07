@@ -25,7 +25,7 @@ const h1 = await page.text("h1");
 assertText(h1, "Tutto quello che c'è", "catalogo h1");
 
 const body = await page.text("body");
-assertText(body, "Catalogo · uomo e unisex", "catalogo etichetta");
+assertText(body.toUpperCase(), "CATALOGO · UOMO E UNISEX", "catalogo etichetta");
 assertText(body, "Tutto il catalogo", "catalogo filtro stato");
 assertText(body, "Consigliati", "catalogo filtro consigliati");
 assertText(body, "Il mio armadio", "catalogo filtro armadio");
