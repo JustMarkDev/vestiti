@@ -9,7 +9,7 @@
     "start": "next start",
     "check": "vp check",
     "fix": "vp check --fix",
-    "test": "bun test lib",
+    "test": "bun test --isolate lib",
     "test:e2e": "bun e2e/ardia/run.ts"
   },
   "dependencies": {
