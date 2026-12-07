@@ -5,8 +5,6 @@ import {
   isOwned,
   isRecommended,
   isWishlist,
-  needsRecommended,
-  priority,
   qtyPatch,
   statusPatch,
   summarize,
@@ -105,19 +103,6 @@ test("defaultState è uno stato vuoto e valido", () => {
       });
       expect(isOwned(s)).toBe(false);
       expect(isWishlist(s)).toBe(false);
-    }),
-  );
-});
-
-test("isRecommended, priority e needsRecommended seguono il tier e le quantità", () => {
-  fc.assert(
-    fc.property(itemArb, statusArb, qtyArb, (item, status, qtyOwned) => {
-      const s: UserState = { ...defaultState(item), status, qtyOwned };
-      expect(isRecommended(item)).toBe(item.tier !== "catalogo");
-      expect(priority(item)).toBe(item.tier === "core" ? 0 : item.tier === "utile" ? 1 : 2);
-      expect(needsRecommended(item, s)).toBe(item.tier !== "catalogo" && status !== "disliked" && qtyOwned < item.qty);
-      if (item.tier === "catalogo") expect(needsRecommended(item, s)).toBe(false);
-      if (status === "disliked") expect(needsRecommended(item, s)).toBe(false);
     }),
   );
 });

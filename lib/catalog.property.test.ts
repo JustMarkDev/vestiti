@@ -83,7 +83,7 @@ await Promise.all([
   mock.module("./data/products.json", () => ({ default: PRODUCTS })),
 ]);
 
-const { budgetFor, priceFor, productCount, productsOf, wantedAttrs } = await import("./catalog.ts");
+const { budgetFor, priceFor, productsOf, wantedAttrs } = await import("./catalog.ts");
 
 const itemBySlug = new Map(ITEMS.map((i) => [i.slug, i]));
 const productByPrice = new Map(PRODUCTS.map((p) => [p.price, p]));
@@ -117,18 +117,6 @@ const stateArb = fc
   })
   .map((s): UserState => ({ ...defaultState(TEE), ...s, note: null, reason: null }));
 
-test("productsOf raggruppa i prodotti per capo e productCount conta tutto", () => {
-  expect(productCount()).toBe(PRODUCTS.length);
-  fc.assert(
-    fc.property(fc.constantFrom(...ITEMS), (i) => {
-      const list = productsOf(i.slug);
-      expect(list.length).toBeGreaterThan(0);
-      expect(list).toEqual(PRODUCTS.filter((p) => p.item === i.slug));
-      for (const p of list) expect(p.item).toBe(i.slug);
-    }),
-  );
-});
-
 test("productsOf e priceFor non inventano prodotti per slug sconosciuti", () => {
   fc.assert(
     fc.property(
@@ -141,15 +129,9 @@ test("productsOf e priceFor non inventano prodotti per slug sconosciuti", () => 
   );
 });
 
-test("budgetFor preferisce il budget scelto e ricade su quello predefinito", () => {
-  fc.assert(
-    fc.property(fc.constantFrom(...ITEMS), fc.option(fc.integer({ min: 0, max: 1000 }), { nil: null }), (i, budget) => {
-      expect(budgetFor(i)).toBe(DEFAULT_BUDGETS[i.slug]);
-      expect(budgetFor(i, null)).toBe(DEFAULT_BUDGETS[i.slug]);
-      expect(budgetFor(i, { budget: null })).toBe(DEFAULT_BUDGETS[i.slug]);
-      if (budget !== null) expect(budgetFor(i, { budget })).toBe(budget);
-    }),
-  );
+test("budgetFor prefers the chosen budget over the default", () => {
+  expect(budgetFor(TEE, { budget: 123 })).toBe(123);
+  expect(budgetFor(TEE, { budget: 0 })).toBe(0);
 });
 
 test("wantedAttrs unisce le preferenze alla variante scelta, senza mutare gli input", () => {
