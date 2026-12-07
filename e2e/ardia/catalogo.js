@@ -42,7 +42,7 @@ const statusButtons = await page.count('[aria-label="Stato"] button');
 check(statusButtons === 5, `catalogo: attesi 5 filtri di stato, trovati ${statusButtons}`);
 
 const count = await page.text('[aria-live="polite"]');
-check(/\d+\s+cap[oi]/.test(count), `catalogo: conteggio capi assente o inatteso "${count}"`);
+check(/\d+\s+cap[oi]/i.test(count), `catalogo: conteggio capi assente o inatteso "${count}"`);
 
 log(`catalogo ok: ${tabs} categorie, ${statusButtons} stati, conteggio "${count.trim()}"`);
 return { page: "catalogo", h1: h1.trim(), tabs, statusButtons, count: count.trim() };
