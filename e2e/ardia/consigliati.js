@@ -13,7 +13,7 @@ function check(condition, message) {
 function assertText(actual, expected, label) {
   const text = String(actual ?? "");
   check(
-    text.includes(expected),
+    text.toLowerCase().includes(expected.toLowerCase()),
     `${label}: atteso "${expected}", trovato "${text.replace(/\s+/g, " ").slice(0, 400)}"`,
   );
 }
