@@ -6,9 +6,24 @@ export type CalendarEvent = {
 };
 
 export const EVENTS: CalendarEvent[] = [
-  { date: "2026-11-27", label: "Black Friday", note: "Cyber Monday il 30 novembre. Molte catene anticipano le promozioni di una settimana (dal 19-20 novembre).", confidence: "confermato" },
-  { date: "2027-01-05", label: "Saldi invernali in Lombardia", note: "Calcolato dalla regola regionale (primo giorno feriale prima dell'Epifania, che nel 2027 cade mercoledì 6 gennaio). Conferma con la delibera della Regione quando esce. Durata massima 60 giorni.", confidence: "calcolato" },
-  { date: "2027-07-03", label: "Saldi estivi in Lombardia", note: "Calcolato dalla regola regionale (primo sabato di luglio). Nel 2026 erano iniziati il 4 luglio.", confidence: "calcolato" },
+  {
+    date: "2026-11-27",
+    label: "Black Friday",
+    note: "Cyber Monday il 30 novembre. Molte catene anticipano le promozioni di una settimana (dal 19-20 novembre).",
+    confidence: "confermato",
+  },
+  {
+    date: "2027-01-05",
+    label: "Saldi invernali in Lombardia",
+    note: "Calcolato dalla regola regionale (primo giorno feriale prima dell'Epifania, che nel 2027 cade mercoledì 6 gennaio). Conferma con la delibera della Regione quando esce. Durata massima 60 giorni.",
+    confidence: "calcolato",
+  },
+  {
+    date: "2027-07-03",
+    label: "Saldi estivi in Lombardia",
+    note: "Calcolato dalla regola regionale (primo sabato di luglio). Nel 2026 erano iniziati il 4 luglio.",
+    confidence: "calcolato",
+  },
 ];
 
 /** Indicazioni per mese: quando le categorie sono più convenienti (saldi, Black Friday, cambio stagione). */

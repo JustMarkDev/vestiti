@@ -12,7 +12,16 @@ export { GROUPS, C } from "./palette.ts";
 export { CARE } from "./care.ts";
 export { SHOPS } from "./shops.ts";
 
-export const ITEMS: Item[] = [...TOP, ...MAGLIERIA, ...BOTTOM, ...CAPISPALLA, ...SCARPE, ...ACCESSORI, ...INTIMO, ...NUOVI];
+export const ITEMS: Item[] = [
+  ...TOP,
+  ...MAGLIERIA,
+  ...BOTTOM,
+  ...CAPISPALLA,
+  ...SCARPE,
+  ...ACCESSORI,
+  ...INTIMO,
+  ...NUOVI,
+];
 
 export const ITEM_BY_SLUG: Record<string, Item> = Object.fromEntries(ITEMS.map((i) => [i.slug, i]));
 

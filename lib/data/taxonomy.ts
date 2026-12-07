@@ -25,13 +25,25 @@ export const SUBCATEGORIES: Record<GroupKey, { key: string; name: string; items:
   scarpe: [
     { key: "sneaker", name: "Sneaker e running", items: ["sneaker", "running"] },
     { key: "classiche", name: "Classiche", items: ["mocassino", "derby", "sabot"] },
-    { key: "stivaletti", name: "Stivaletti e outdoor", items: ["chelsea", "desert-boot", "stivaletto", "scarpe-outdoor"] },
+    {
+      key: "stivaletti",
+      name: "Stivaletti e outdoor",
+      items: ["chelsea", "desert-boot", "stivaletto", "scarpe-outdoor"],
+    },
     { key: "estive", name: "Estive", items: ["sandalo", "espadrillas", "ciabatte"] },
   ],
   accessori: [
     { key: "borse", name: "Borse e zaini", items: ["zaino", "borsa", "marsupio", "borsa-viaggio"] },
-    { key: "piccola", name: "Cinture e piccola pelletteria", items: ["cintura", "portafogli", "portacarte", "cravatta"] },
-    { key: "freddo", name: "Sciarpe, cappelli, guanti", items: ["sciarpa", "scaldacollo", "foulard", "berretto", "cappellino", "cappello", "guanti"] },
+    {
+      key: "piccola",
+      name: "Cinture e piccola pelletteria",
+      items: ["cintura", "portafogli", "portacarte", "cravatta"],
+    },
+    {
+      key: "freddo",
+      name: "Sciarpe, cappelli, guanti",
+      items: ["sciarpa", "scaldacollo", "foulard", "berretto", "cappellino", "cappello", "guanti"],
+    },
     { key: "altro", name: "Occhiali e altro", items: ["occhiali", "ombrello", "gioielli"] },
   ],
   intimo: [

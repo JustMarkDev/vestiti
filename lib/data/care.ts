@@ -17,7 +17,11 @@ export type CareProfile = {
 };
 
 const p = (title: string, symbols: CareSymbols, frequency: string, steps: string[], avoid: string[]): CareProfile => ({
-  title, symbols, frequency, steps, avoid,
+  title,
+  symbols,
+  frequency,
+  steps,
+  avoid,
 });
 
 // Regola generale: l'etichetta del capo vince sempre su queste indicazioni.
@@ -32,7 +36,11 @@ export const CARE: Record<CareKey, CareProfile> = {
       "Il cotone si ritira del 3–5% in lunghezza al primo lavaggio: asciuga all'aria o in asciugatrice a bassa temperatura e non misurare la taglia prima.",
       "Stira sul rovescio a temperatura media, se serve.",
     ],
-    ["Candeggina sui colorati", "Asciugatrice ad alta temperatura (accorcia e fa torcere le cuciture)", "Appenderle per le spalle da bagnate (segni sulle spalle)"],
+    [
+      "Candeggina sui colorati",
+      "Asciugatrice ad alta temperatura (accorcia e fa torcere le cuciture)",
+      "Appenderle per le spalle da bagnate (segni sulle spalle)",
+    ],
   ),
   "camicia-cotone": p(
     "Camicia di cotone (Oxford, popeline)",
@@ -44,7 +52,11 @@ export const CARE: Record<CareKey, CareProfile> = {
       "Stendi su gruccia ancora umida, spalle in asse: si stira molto più facilmente.",
       "Stira umida a temperatura alta (cotone) con vapore, prima il colletto e i polsini.",
     ],
-    ["Asciugatrice (fa stropicciare e ritira)", "Lasciarla ammucchiata nel cesto bagnata", "Ammorbidente: ammorbidisce ma rovina la mano del tessuto"],
+    [
+      "Asciugatrice (fa stropicciare e ritira)",
+      "Lasciarla ammucchiata nel cesto bagnata",
+      "Ammorbidente: ammorbidisce ma rovina la mano del tessuto",
+    ],
   ),
   lino: p(
     "Lino (camicie, pantaloni)",
@@ -113,7 +125,12 @@ export const CARE: Record<CareKey, CareProfile> = {
       "Prima di riporre: areare mezza giornata. Piega, non appendere (si deforma).",
       "Il pilling nelle prime 3–4 uscite è normale: toglilo con un pettine per maglieria o un rasoio per tessuti, senza premere.",
     ],
-    ["Ammorbidente (impasta le scaglie e toglie elasticità)", "Asciugatrice", "Acqua calda e sbalzi di temperatura (infeltrisce)", "Appenderlo bagnato"],
+    [
+      "Ammorbidente (impasta le scaglie e toglie elasticità)",
+      "Asciugatrice",
+      "Acqua calda e sbalzi di temperatura (infeltrisce)",
+      "Appenderlo bagnato",
+    ],
   ),
   cashmere: p(
     "Cashmere",
@@ -136,7 +153,11 @@ export const CARE: Record<CareKey, CareProfile> = {
       "Il loopback (interno a spugna) resiste meglio al pilling della garzatura.",
       "Asciugatrice a bassa temperatura se necessario; non stirare le stampe.",
     ],
-    ["Ammorbidente (riduce l'assorbenza e fa pilling)", "Lavare con jeans o velcro (pelucchi)", "Centrifuga forte con cappuccio girato"],
+    [
+      "Ammorbidente (riduce l'assorbenza e fa pilling)",
+      "Lavare con jeans o velcro (pelucchi)",
+      "Centrifuga forte con cappuccio girato",
+    ],
   ),
   piumino: p(
     "Piumino (piuma vera)",
@@ -148,7 +169,12 @@ export const CARE: Record<CareKey, CareProfile> = {
       "Scuoti e rimodella ogni 30 minuti per rompere i grumi.",
       "Se è solo sporco in superficie, pulisci con spugna e sapone neutro.",
     ],
-    ["Ammorbidente (impasta la piuma)", "Lavasecco: i solventi tolgono i grassi naturali della piuma", "Riporlo non perfettamente asciutto", "Tenerlo compresso a lungo in estate"],
+    [
+      "Ammorbidente (impasta la piuma)",
+      "Lavasecco: i solventi tolgono i grassi naturali della piuma",
+      "Riporlo non perfettamente asciutto",
+      "Tenerlo compresso a lungo in estate",
+    ],
   ),
   guscio: p(
     "Guscio impermeabile (membrana + DWR)",
@@ -184,7 +210,11 @@ export const CARE: Record<CareKey, CareProfile> = {
       "Vapore per le pieghe; stiro con panno umido e senza schiacciare.",
       "A fine stagione: lavasecco, poi conserva in un portabiti traspirante (non plastica) con cedro.",
     ],
-    ["Lavatrice (salvo etichetta esplicita)", "Plastica per la conservazione", "Lavasecco troppo frequente (affatica la tela interna)"],
+    [
+      "Lavatrice (salvo etichetta esplicita)",
+      "Plastica per la conservazione",
+      "Lavasecco troppo frequente (affatica la tela interna)",
+    ],
   ),
   "pelle-liscia": p(
     "Scarpe in pelle liscia (mocassini, derby, chelsea)",
@@ -197,7 +227,11 @@ export const CARE: Record<CareKey, CareProfile> = {
       "Se si bagnano: carta assorbente dentro, asciugatura a temperatura ambiente, poi crema.",
       "Porta dal calzolaio per suola e tacco prima che il danno arrivi al sottopiede.",
     ],
-    ["Termosifone e phon (screpola la pelle)", "Scarpe bagnate in sacchetto chiuso", "Lucido a cera su pelle mai nutrita"],
+    [
+      "Termosifone e phon (screpola la pelle)",
+      "Scarpe bagnate in sacchetto chiuso",
+      "Lucido a cera su pelle mai nutrita",
+    ],
   ),
   suede: p(
     "Scarpe in suede/camoscio",
@@ -265,7 +299,11 @@ export const CARE: Record<CareKey, CareProfile> = {
       "Se si bagnano: asciuga con un panno, lascia riposare a temperatura ambiente, poi crema.",
       "La pelle pieno fiore si ammorbidisce e prende patina: è normale e desiderabile.",
     ],
-    ["Sole diretto e fonti di calore", "Sovraccaricare il portafogli (deforma e allenta le cuciture)", "Prodotti per mobili o oli da cucina"],
+    [
+      "Sole diretto e fonti di calore",
+      "Sovraccaricare il portafogli (deforma e allenta le cuciture)",
+      "Prodotti per mobili o oli da cucina",
+    ],
   ),
   zaino: p(
     "Zaino e borse in nylon",
@@ -286,7 +324,11 @@ export const CARE: Record<CareKey, CareProfile> = {
       "Acqua tiepida e sapone neutro, asciuga con panno in microfibra.",
       "Custodia rigida quando non li usi; mai appoggiati con le lenti sul piano.",
     ],
-    ["Carta, maglietta o carta da cucina (graffiano)", "Lasciarli nell'auto al sole", "Detergenti con alcol sui trattamenti delle lenti"],
+    [
+      "Carta, maglietta o carta da cucina (graffiano)",
+      "Lasciarli nell'auto al sole",
+      "Detergenti con alcol sui trattamenti delle lenti",
+    ],
   ),
   metalli: p(
     "Gioielli e orologio",

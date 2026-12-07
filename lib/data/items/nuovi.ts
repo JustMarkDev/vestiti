@@ -31,14 +31,22 @@ const from = (slug: string, patch: Partial<Item> & Pick<Item, "slug" | "name" | 
 export const NUOVI: Item[] = [
   // ---------- T-shirt, camicie ----------
   from("tshirt", {
-    slug: "canotta", name: "Canotta", tagline: "Per il caldo, la palestra o come strato sotto una camicia aperta.", axes: ["fit"],
-    seasons: ["primavera", "estate"], buyMonths: [5, 6, 7],
+    slug: "canotta",
+    name: "Canotta",
+    tagline: "Per il caldo, la palestra o come strato sotto una camicia aperta.",
+    axes: ["fit"],
+    seasons: ["primavera", "estate"],
+    buyMonths: [5, 6, 7],
     fit: "Scollo ampio e spalle larghe: non deve stringere sotto le ascelle.",
     specs: [["Grammatura (GSM)", "120–180"]],
   }),
   from("camicia", {
-    slug: "overshirt", name: "Giacca-camicia (overshirt)", tagline: "Strato di mezza stagione: più pesante di una camicia, più leggera di una giacca.", axes: ["fit"],
-    seasons: MID, buyMonths: [9, 10, 3],
+    slug: "overshirt",
+    name: "Giacca-camicia (overshirt)",
+    tagline: "Strato di mezza stagione: più pesante di una camicia, più leggera di una giacca.",
+    axes: ["fit"],
+    seasons: MID,
+    buyMonths: [9, 10, 3],
     materials: {
       ideali: ["Cotone twill o canvas 220–300 GSM", "Lana/cotone", "Denim 8–10 oz", "Flanella di cotone garzata"],
       accettabili: ["Cotone/poliestere 70/30"],
@@ -50,11 +58,17 @@ export const NUOVI: Item[] = [
 
   // ---------- maglieria, felpe ----------
   from("cardigan", {
-    slug: "gilet", name: "Gilet", tagline: "Maglia o stoffa senza maniche: si porta sopra una camicia.", axes: ["fit"],
+    slug: "gilet",
+    name: "Gilet",
+    tagline: "Maglia o stoffa senza maniche: si porta sopra una camicia.",
+    axes: ["fit"],
     fit: "Aderente al busto, lunghezza fino alla cintura.",
   }),
   from("felpa", {
-    slug: "pile", name: "Pile", tagline: "Caldo e leggero per il freddo asciutto: escursioni, bici, casa.", axes: ["fit", "neck"],
+    slug: "pile",
+    name: "Pile",
+    tagline: "Caldo e leggero per il freddo asciutto: escursioni, bici, casa.",
+    axes: ["fit", "neck"],
     materials: {
       ideali: ["Poliestere riciclato (GRS) 200–300 g/m²", "Pile bifacciale con zip YKK"],
       accettabili: ["Pile sottile 100–150 g/m² come strato intermedio"],
@@ -69,8 +83,12 @@ export const NUOVI: Item[] = [
 
   // ---------- pantaloni ----------
   from("pantaloni", {
-    slug: "pantaloni-eleganti", name: "Pantaloni eleganti (da abito)", tagline: "Per l'ufficio e le occasioni: piega netta, caduta pulita.", axes: ["fit"],
-    seasons: ALL, fit: "Vita alta o media, gamba dritta o leggermente conica; lunghezza che sfiora la scarpa.",
+    slug: "pantaloni-eleganti",
+    name: "Pantaloni eleganti (da abito)",
+    tagline: "Per l'ufficio e le occasioni: piega netta, caduta pulita.",
+    axes: ["fit"],
+    seasons: ALL,
+    fit: "Vita alta o media, gamba dritta o leggermente conica; lunghezza che sfiora la scarpa.",
     materials: {
       ideali: ["Lana pettinata 70–100%", "Lana/poliestere 55/45", "Cotone/lana"],
       accettabili: ["Poliestere/viscosa/elastan di qualità"],
@@ -79,29 +97,44 @@ export const NUOVI: Item[] = [
     care: "lana-sartoriale",
   }),
   from("chino", {
-    slug: "cargo", name: "Pantaloni cargo", tagline: "Tasche laterali applicate: stile utility, pratici e resistenti.", axes: ["fit"],
+    slug: "cargo",
+    name: "Pantaloni cargo",
+    tagline: "Tasche laterali applicate: stile utility, pratici e resistenti.",
+    axes: ["fit"],
     materials: {
       ideali: ["Cotone ripstop o twill 250–320 g/m²", "Cotone/nylon"],
       accettabili: ["Cotone con 2% elastan"],
       evita: ["Poliestere sottile", "Tasche solo decorative"],
     },
-    specs: [["Grammatura (GSM)", "250–320"], ["Tasche", "Applicate, con patta e bottone"]],
+    specs: [
+      ["Grammatura (GSM)", "250–320"],
+      ["Tasche", "Applicate, con patta e bottone"],
+    ],
     construction: ["Tasche con rinforzi alle cuciture (bartack)", "Coulisse o orlo regolabile", "Cerniera YKK"],
   }),
 
   // ---------- giacche ----------
   from("guscio", {
-    slug: "parka", name: "Parka", tagline: "Giubbotto lungo con cappuccio e imbottitura: nebbia e pioggia fredda.", axes: ["fit"],
+    slug: "parka",
+    name: "Parka",
+    tagline: "Giubbotto lungo con cappuccio e imbottitura: nebbia e pioggia fredda.",
+    axes: ["fit"],
     seasons: COLD,
     materials: {
       ideali: ["Esterno in cotone/nylon o poliestere con membrana", "Imbottitura sintetica o piuma"],
       accettabili: ["Esterno idrorepellente (DWR) senza membrana"],
       evita: ["Esterno lucido e plasticoso", "Fodera in poliestere sottile"],
     },
-    specs: [["Colonna d'acqua", "≥5000 mm se dichiarato impermeabile"], ["Cappuccio", "Regolabile, con pelo rimovibile"]],
+    specs: [
+      ["Colonna d'acqua", "≥5000 mm se dichiarato impermeabile"],
+      ["Cappuccio", "Regolabile, con pelo rimovibile"],
+    ],
   }),
   from("giubbotto", {
-    slug: "bomber", name: "Bomber", tagline: "Giubbotto corto con polsi e fondo elastico: classico e versatile.", axes: ["fit"],
+    slug: "bomber",
+    name: "Bomber",
+    tagline: "Giubbotto corto con polsi e fondo elastico: classico e versatile.",
+    axes: ["fit"],
     materials: {
       ideali: ["Nylon o poliammide con fodera in cotone", "Pelle di agnello", "Lana/nylon"],
       accettabili: ["Poliestere tecnico"],
@@ -110,23 +143,36 @@ export const NUOVI: Item[] = [
   }),
 
   from("blazer", {
-    slug: "giacca-pelle", name: "Giacca in pelle", tagline: "Biker, bomber o giacca dritta: il capo che invecchia meglio quando è vero.", axes: ["fit"],
-    seasons: MID, buyMonths: [1, 2, 10],
+    slug: "giacca-pelle",
+    name: "Giacca in pelle",
+    tagline: "Biker, bomber o giacca dritta: il capo che invecchia meglio quando è vero.",
+    axes: ["fit"],
+    seasons: MID,
+    buyMonths: [1, 2, 10],
     materials: {
       ideali: ["Pelle di agnello o vitello pieno fiore, fodera in viscosa o cupro"],
       accettabili: ["Pelle scamosciata"],
       evita: ["«Effetto pelle»/PU se cerchi durata (si sfoglia dopo 1–3 anni)", "Pelle rigenerata"],
     },
     care: "pelle-accessori",
-    specs: [["Pelle", "Agnello (morbida) · vitello (più robusta)"], ["Cerniere", "YKK o RiRi"]],
+    specs: [
+      ["Pelle", "Agnello (morbida) · vitello (più robusta)"],
+      ["Cerniere", "YKK o RiRi"],
+    ],
     construction: ["Cuciture dritte e a doppio ago", "Fodera interna ben cucita", "Colletto che sta in piedi"],
     redFlags: ["Odore forte di chimica", "Pelle che si sfoglia", "Prezzo molto basso per «vera pelle»"],
   }),
 
   // ---------- scarpe ----------
-  from("chelsea", { slug: "stivaletto", name: "Stivaletto", tagline: "Caviglia coperta: pelle, suede o stile hiking per autunno e inverno." }),
   from("chelsea", {
-    slug: "scarpe-outdoor", name: "Scarponcini e scarpe da trekking", tagline: "Per camminare fuori città: suola scolpita, tomaia robusta.",
+    slug: "stivaletto",
+    name: "Stivaletto",
+    tagline: "Caviglia coperta: pelle, suede o stile hiking per autunno e inverno.",
+  }),
+  from("chelsea", {
+    slug: "scarpe-outdoor",
+    name: "Scarponcini e scarpe da trekking",
+    tagline: "Per camminare fuori città: suola scolpita, tomaia robusta.",
     materials: {
       ideali: ["Pelle pieno fiore o camoscio idrorepellente", "Suola Vibram o equivalente", "Membrana impermeabile"],
       accettabili: ["Tessuto tecnico rinforzato"],
@@ -136,7 +182,10 @@ export const NUOVI: Item[] = [
     specs: [["Suola", "Con tasselli, gomma antiscivolo"]],
   }),
   from("sandalo", {
-    slug: "espadrillas", name: "Espadrillas", tagline: "Suola in corda e tela: la scarpa leggera dell'estate.", axes: [],
+    slug: "espadrillas",
+    name: "Espadrillas",
+    tagline: "Suola in corda e tela: la scarpa leggera dell'estate.",
+    axes: [],
     materials: {
       ideali: ["Tela di cotone o lino", "Suola in corda di juta con gomma sotto"],
       accettabili: ["Tela con suola in gomma"],
@@ -146,8 +195,11 @@ export const NUOVI: Item[] = [
   }),
 
   from("mocassino", {
-    slug: "sabot", name: "Sabot e mules", tagline: "Scarpa aperta dietro, si infila senza mani: casa, estate, città.",
-    seasons: ["primavera", "estate"], buyMonths: [4, 5, 6],
+    slug: "sabot",
+    name: "Sabot e mules",
+    tagline: "Scarpa aperta dietro, si infila senza mani: casa, estate, città.",
+    seasons: ["primavera", "estate"],
+    buyMonths: [4, 5, 6],
     materials: {
       ideali: ["Pelle pieno fiore o camoscio con fodera in pelle", "Suola in gomma o cuoio con battistrada"],
       accettabili: ["Pelle spalmata"],
@@ -156,9 +208,17 @@ export const NUOVI: Item[] = [
   }),
 
   // ---------- accessori ----------
-  from("borsa", { slug: "marsupio", name: "Marsupio", tagline: "Piccola borsa da portare a tracolla o in vita: telefono e chiavi, mani libere." }),
+  from("borsa", {
+    slug: "marsupio",
+    name: "Marsupio",
+    tagline: "Piccola borsa da portare a tracolla o in vita: telefono e chiavi, mani libere.",
+  }),
   from("berretto", {
-    slug: "cappellino", name: "Cappellino con visiera", tagline: "Baseball cap: sole e giornate casual.", seasons: WARM, buyMonths: [4, 5, 6],
+    slug: "cappellino",
+    name: "Cappellino con visiera",
+    tagline: "Baseball cap: sole e giornate casual.",
+    seasons: WARM,
+    buyMonths: [4, 5, 6],
     materials: {
       ideali: ["100% cotone twill", "Nylon tecnico per lo sport"],
       accettabili: ["Misto cotone/poliestere"],
@@ -167,7 +227,9 @@ export const NUOVI: Item[] = [
     care: "sandali",
   }),
   from("berretto", {
-    slug: "cappello", name: "Cappello (basco, falda larga)", tagline: "Basco, cappello a falda o da pioggia: per ripararsi con stile.",
+    slug: "cappello",
+    name: "Cappello (basco, falda larga)",
+    tagline: "Basco, cappello a falda o da pioggia: per ripararsi con stile.",
     materials: {
       ideali: ["Lana feltrata o 100% lana", "Cotone cerato o tessuto idrorepellente per la pioggia"],
       accettabili: ["Paglia per l'estate"],
@@ -175,7 +237,11 @@ export const NUOVI: Item[] = [
     },
   }),
   from("sciarpa", {
-    slug: "cravatta", name: "Cravatta", tagline: "Se la usi: in seta o lana, con tessitura vera e interno pulito.", seasons: ALL, buyMonths: [1, 11],
+    slug: "cravatta",
+    name: "Cravatta",
+    tagline: "Se la usi: in seta o lana, con tessitura vera e interno pulito.",
+    seasons: ALL,
+    buyMonths: [1, 11],
     materials: {
       ideali: ["100% seta jacquard o twill", "Lana o lana/seta", "Cravatta a maglia in cotone o seta"],
       accettabili: ["Seta/poliestere"],
@@ -183,11 +249,18 @@ export const NUOVI: Item[] = [
     },
     care: "lana-sartoriale",
     specs: [["Larghezza", "6–8 cm per l'elegante, 5 cm per la versione slim"]],
-    construction: ["Tela interna morbida (non rigida)", "Cuciture a mano sul retro", "Nodo che si regge senza arricciarsi"],
+    construction: [
+      "Tela interna morbida (non rigida)",
+      "Cuciture a mano sul retro",
+      "Nodo che si regge senza arricciarsi",
+    ],
     redFlags: ["Retro con cuciture storte", "Seta troppo lucida e leggera"],
   }),
   from("sciarpa", {
-    slug: "foulard", name: "Foulard e bandana", tagline: "Quadrato di tessuto da portare al collo, in testa o al polso.", seasons: MID,
+    slug: "foulard",
+    name: "Foulard e bandana",
+    tagline: "Quadrato di tessuto da portare al collo, in testa o al polso.",
+    seasons: MID,
     materials: {
       ideali: ["100% seta", "Cotone o lino leggero"],
       accettabili: ["Viscosa"],
@@ -195,7 +268,10 @@ export const NUOVI: Item[] = [
     },
   }),
   from("sciarpa", {
-    slug: "scaldacollo", name: "Scaldacollo e passamontagna", tagline: "Un anello di tessuto che ripara collo e viso dal freddo.", seasons: COLD,
+    slug: "scaldacollo",
+    name: "Scaldacollo e passamontagna",
+    tagline: "Un anello di tessuto che ripara collo e viso dal freddo.",
+    seasons: COLD,
     materials: {
       ideali: ["Pile morbido o merino", "Lana/poliammide"],
       accettabili: ["Acrilico con fodera in pile"],
@@ -203,7 +279,9 @@ export const NUOVI: Item[] = [
     },
   }),
   from("zaino", {
-    slug: "borsa-viaggio", name: "Borsa da viaggio e valigia", tagline: "Borsone, weekender o valigia: per partire con tutto.",
+    slug: "borsa-viaggio",
+    name: "Borsa da viaggio e valigia",
+    tagline: "Borsone, weekender o valigia: per partire con tutto.",
     materials: {
       ideali: ["Nylon balistico o poliestere 600D+ con zip YKK", "Policarbonato per i trolley"],
       accettabili: ["Tela cerata"],
@@ -211,5 +289,8 @@ export const NUOVI: Item[] = [
     },
   }),
   from("portafogli", {
-    slug: "portacarte", name: "Portacarte e portachiavi", tagline: "Piccola pelletteria: il minimo che ti serve in tasca.",
-  })];
+    slug: "portacarte",
+    name: "Portacarte e portachiavi",
+    tagline: "Piccola pelletteria: il minimo che ti serve in tasca.",
+  }),
+];

@@ -16,17 +16,26 @@ export const GUIDE: Section[] = [
       {
         title: "Tessili: la composizione",
         text: "Il Regolamento (UE) 1007/2011 impone di indicare le fibre in ordine decrescente di peso. Non impone taglia, istruzioni di lavaggio o paese di produzione. La Commissione europea prevedeva una revisione con proposta nel secondo trimestre 2026, con attenzione alle informazioni ambientali: non so se sia già uscita.",
-        source: src("Commissione europea, revisione del Reg. 1007/2011", "https://single-market-economy.ec.europa.eu/sectors/textiles-ecosystem/review-regulation-eu-10072011_en"),
+        source: src(
+          "Commissione europea, revisione del Reg. 1007/2011",
+          "https://single-market-economy.ec.europa.eu/sectors/textiles-ecosystem/review-regulation-eu-10072011_en",
+        ),
       },
       {
         title: "Scarpe: le tre parti dell'etichetta",
         text: "L'etichetta descrive tre componenti: tomaia, rivestimento interno con soletta, suola esterna. Si indica solo il materiale che copre almeno l'80% della superficie (o del volume della suola); se nessuno arriva all'80% si indicano i due principali. Si usano pittogrammi europei o parole in italiano.",
-        source: src("Your Europe, etichette delle calzature", "https://europa.eu/youreurope/business/product-requirements/labels-markings/footwear-label/index_it.htm"),
+        source: src(
+          "Your Europe, etichette delle calzature",
+          "https://europa.eu/youreurope/business/product-requirements/labels-markings/footwear-label/index_it.htm",
+        ),
       },
       {
         title: "Simboli di lavaggio",
         text: "Cinque famiglie: bacinella (lavaggio, il numero è la temperatura massima), triangolo (candeggio), quadrato (asciugatura), ferro (stiro), cerchio (lavasecco). Le linee sotto un simbolo chiedono un trattamento più delicato; se è barrato non si fa. Per la maggior parte dei tessuti l'etichetta indica 30–40 °C.",
-        source: src("Bosch, simboli di lavaggio", "https://www.bosch-home.com/it/scopri-bosch/bosch-stories/simboli-lavaggio-e-asciugatura"),
+        source: src(
+          "Bosch, simboli di lavaggio",
+          "https://www.bosch-home.com/it/scopri-bosch/bosch-stories/simboli-lavaggio-e-asciugatura",
+        ),
       },
     ],
     watch: "Nomi senza percentuali («cashmere touch», «wool-like», «silk-like») non sono fibre: sono marketing.",
@@ -39,7 +48,10 @@ export const GUIDE: Section[] = [
       {
         title: "Peso (GSM)",
         text: "Le guide usano fasce simili: leggero circa 120–150 g/m², medio 150–180, pesante da 180 in su. Non è uno standard e più pesante non vuol dire migliore: una maglia leggera ben fatta può sembrare più pregiata di una pesante fatta male.",
-        source: src("Apliiq, guida ai pesi delle T-shirt", "https://content.apliiq.com/the-brand-owners-guide-to-t-shirt-weights/"),
+        source: src(
+          "Apliiq, guida ai pesi delle T-shirt",
+          "https://content.apliiq.com/the-brand-owners-guide-to-t-shirt-weights/",
+        ),
       },
       {
         title: "Filato",
@@ -65,20 +77,30 @@ export const GUIDE: Section[] = [
       {
         title: "Cuciture",
         text: "Il segno più citato è la cucitura a un ago sui fianchi (cucitura inglese). Sul numero di punti le fonti non concordano: da circa 18 a 23 per pollice, cioè sui 7–9 per centimetro. Conta più la regolarità (linee che ondeggiano o punti irregolari indicano un lavoro scadente) che il numero. Una fonte scettica ricorda che più punti non cambiano molto la durata.",
-        source: src("Permanent Style, cosa fa una buona camicia", "https://www.permanentstyle.com/2022/05/what-makes-a-quality-shirt"),
+        source: src(
+          "Permanent Style, cosa fa una buona camicia",
+          "https://www.permanentstyle.com/2022/05/what-makes-a-quality-shirt",
+        ),
       },
       {
         title: "Colletto",
         text: "Un colletto da camicia elegante ha un'interfodera più strutturata; senza interfodera è più casual. Le stecche rimovibili aiutano le punte a stare piatte.",
-        source: src("Mr Porter, cosa cercare in una camicia", "https://www.mrporter.com/en-us/journal/fashion/what-to-look-for-in-a-shirt-738156"),
+        source: src(
+          "Mr Porter, cosa cercare in una camicia",
+          "https://www.mrporter.com/en-us/journal/fashion/what-to-look-for-in-a-shirt-738156",
+        ),
       },
       {
         title: "Bottoni",
         text: "La madreperla vera è fredda sulla pelle e pesante rispetto alla plastica; i bottoni cuciti con un gambo di filo stanno meglio. Le asole ben fatte sono fitte (nei capi migliori circa 120 punti sul perimetro).",
-        source: src("Gentleman's Gazette, camicia da 30 € contro 300 €", "https://www.gentlemansgazette.com/30-vs-300-dress-shirt-quality/"),
+        source: src(
+          "Gentleman's Gazette, camicia da 30 € contro 300 €",
+          "https://www.gentlemansgazette.com/30-vs-300-dress-shirt-quality/",
+        ),
       },
     ],
-    watch: "Lino, popeline, Oxford, denim e flanella sono tessuti diversi della stessa camicia: nel catalogo li trovi come filtro «Materiale».",
+    watch:
+      "Lino, popeline, Oxford, denim e flanella sono tessuti diversi della stessa camicia: nel catalogo li trovi come filtro «Materiale».",
   },
   {
     id: "maglieria",
@@ -111,12 +133,18 @@ export const GUIDE: Section[] = [
       {
         title: "Peso in once",
         text: "Si misura in once per iarda quadrata del tessuto, non dei jeans. Le fasce cambiano da fonte a fonte: per Heddels il medio va da 12 a 16 oz e il pesante sopra 16; altre guide chiamano leggero 10–13 oz e medio 14–18. Più pesante significa più resistente e caldo, ma anche più rigido all'inizio. 1 oz/yd² = 33,9 g/m².",
-        source: src("Denim Hunters, peso del denim", "https://denimhunters.com/denim-wiki/denim-explained/denim-weight/"),
+        source: src(
+          "Denim Hunters, peso del denim",
+          "https://denimhunters.com/denim-wiki/denim-explained/denim-weight/",
+        ),
       },
       {
         title: "Selvedge (cimosa)",
         text: "Indica il bordo del tessuto e il telaio con cui è fatto, non il peso né, da sola, la qualità.",
-        source: src("Heddels, i pesi del denim crudo", "https://heddels-newsletter.beehiiv.com/p/june-9-the-complete-guide-to-understanding-raw-denim-weights"),
+        source: src(
+          "Heddels, i pesi del denim crudo",
+          "https://heddels-newsletter.beehiiv.com/p/june-9-the-complete-guide-to-understanding-raw-denim-weights",
+        ),
       },
     ],
   },
@@ -128,12 +156,18 @@ export const GUIDE: Section[] = [
       {
         title: "«Super 100», «Super 120»",
         text: "Il numero misura la finezza della fibra, non il peso del tessuto: un Super 100 può essere leggero o pesante a seconda di come è tessuto. A decidere la stagione è il peso in g/m².",
-        source: src("Capitol Hill Clothiers, i pesi dei tessuti", "https://www.capitolhillclothiers.com/style-guides/suit-fabric-weights-explained"),
+        source: src(
+          "Capitol Hill Clothiers, i pesi dei tessuti",
+          "https://www.capitolhillclothiers.com/style-guides/suit-fabric-weights-explained",
+        ),
       },
       {
         title: "Peso e stagione (indicativo)",
         text: "Estate circa 200–280 g/m² (tropical sui 220–240), tutto l'anno circa 240–340, inverno oltre 340. Per tenere la piega tutto il giorno una guida consiglia almeno 280 g/m². Le fonti sono sarti e venditori: le fasce variano.",
-        source: src("Edit Suits, guida ai pesi", "https://www.editsuits.com/blogs/news/guide-to-suit-fabric-weights-super-100s-150s"),
+        source: src(
+          "Edit Suits, guida ai pesi",
+          "https://www.editsuits.com/blogs/news/guide-to-suit-fabric-weights-super-100s-150s",
+        ),
       },
     ],
   },
@@ -162,17 +196,26 @@ export const GUIDE: Section[] = [
       {
         title: "Colonna d'acqua (mm)",
         text: "È l'altezza della colonna d'acqua che il tessuto regge prima di cedere. Secondo una norma britannica serve almeno 1.500 mm per chiamarlo impermeabile; 5.000–10.000 mm vanno bene per pioggia leggera o media, 20.000 mm sono il livello alto. Più sale, meno il tessuto traspira.",
-        source: src("Cycling News, tessuti impermeabili", "https://www.cyclingnews.com/features/waterproof-fabrics-explained"),
+        source: src(
+          "Cycling News, tessuti impermeabili",
+          "https://www.cyclingnews.com/features/waterproof-fabrics-explained",
+        ),
       },
       {
         title: "Traspirabilità (RET)",
         text: "Più è basso, più traspira: da 0 a 6 ottima, da 7 a 13 buona. I valori non sono confrontabili fra marchi, e contano molto le cuciture nastrate.",
-        source: src("Kathmandu, impermeabilità e traspirabilità", "https://www.kathmandu.co.uk/blogs/article/waterproof-and-breathability-ratings-explained"),
+        source: src(
+          "Kathmandu, impermeabilità e traspirabilità",
+          "https://www.kathmandu.co.uk/blogs/article/waterproof-and-breathability-ratings-explained",
+        ),
       },
       {
         title: "Trattamento idrorepellente (DWR) e PFAS",
         text: "Dal 1° gennaio 2026 in Francia i PFAS sono vietati nei tessili (con esenzioni). I trattamenti senza PFAS funzionano ma durano meno e vanno rinnovati più spesso.",
-        source: src("OEKO-TEX, divieto PFAS in Francia", "https://oeko-tex.com/en/news/infocenter/france-bans-pfas-in-textiles-per-2026"),
+        source: src(
+          "OEKO-TEX, divieto PFAS in Francia",
+          "https://oeko-tex.com/en/news/infocenter/france-bans-pfas-in-textiles-per-2026",
+        ),
       },
     ],
   },
@@ -184,12 +227,18 @@ export const GUIDE: Section[] = [
       {
         title: "I gradi della pelle",
         text: "Pieno fiore: conserva la superficie naturale, è il grado più alto. Top grain: categoria ampia, dal pieno fiore leggermente smerigliato alla pelle corretta. Pelle corretta: superficie levigata e ristampata con una grana artificiale. «Genuine leather» o «vera pelle»: il grado più basso, di solito ricavato dagli scarti. Sono guide di venditori di pelletteria: i termini non sono normati in modo uniforme.",
-        source: src("Saddleback Leather, pieno fiore, top grain, genuine", "https://saddlebackleather.com/blog/full-grain-vs-top-grain-vs-genuine-leather-what-youre-actually-buying/"),
+        source: src(
+          "Saddleback Leather, pieno fiore, top grain, genuine",
+          "https://saddlebackleather.com/blog/full-grain-vs-top-grain-vs-genuine-leather-what-youre-actually-buying/",
+        ),
       },
       {
         title: "Costruzione della scarpa",
         text: "Goodyear: una striscia di cuoio (guardolo) cuce tomaia e suola, è la più facile da risuolare. Blake: un'unica cucitura attraversa soletta e suola; si può risuolare ma serve una macchina apposta. Incollata (cemented): suola incollata, in genere non conviene ripararla. Le fonti sono calzolai con una preferenza: i numeri di risuolature variano molto.",
-        source: src("Primer, Goodyear, Blake, incollata", "https://www.primermagazine.com/2014/spend/understanding-shoe-construction-goodyear-welt-blake-stich-cementing"),
+        source: src(
+          "Primer, Goodyear, Blake, incollata",
+          "https://www.primermagazine.com/2014/spend/understanding-shoe-construction-goodyear-welt-blake-stich-cementing",
+        ),
       },
     ],
   },
@@ -201,12 +250,18 @@ export const GUIDE: Section[] = [
       {
         title: "Cosa deve esserci",
         text: "Marcatura CE, categoria del filtro, produttore o distributore e riferimento alla norma ISO 12312-1:2022. La protezione UV dipende dal materiale delle lenti, non dal colore; UV400 indica che le lenti bloccano gli ultravioletti fino a 400 nm.",
-        source: src("Ufficio federale della sanità pubblica svizzero, scheda occhiali da sole", "https://www.bag.admin.ch/dam/bag/it/dokumente/str/nis/uv/faktenblatt-sonnenbrillen.pdf.download.pdf/Scheda%20informativa%20occhiali%20da%20sole.pdf"),
+        source: src(
+          "Ufficio federale della sanità pubblica svizzero, scheda occhiali da sole",
+          "https://www.bag.admin.ch/dam/bag/it/dokumente/str/nis/uv/faktenblatt-sonnenbrillen.pdf.download.pdf/Scheda%20informativa%20occhiali%20da%20sole.pdf",
+        ),
       },
       {
         title: "Categoria",
         text: "Per il sole di tutti i giorni vanno bene le categorie 2 o 3; la 4 è solo per l'alta quota e non si usa per guidare. Le categorie 1–3 non sono adatte alla guida al crepuscolo o di notte.",
-        source: src("Ufficio federale della sanità pubblica svizzero", "https://www.bag.admin.ch/dam/bag/it/dokumente/str/nis/uv/faktenblatt-sonnenbrillen.pdf.download.pdf/Scheda%20informativa%20occhiali%20da%20sole.pdf"),
+        source: src(
+          "Ufficio federale della sanità pubblica svizzero",
+          "https://www.bag.admin.ch/dam/bag/it/dokumente/str/nis/uv/faktenblatt-sonnenbrillen.pdf.download.pdf/Scheda%20informativa%20occhiali%20da%20sole.pdf",
+        ),
       },
     ],
   },
@@ -215,11 +270,26 @@ export const GUIDE: Section[] = [
     title: "Il controllo prima di pagare",
     lead: "Cinque domande, nello stesso ordine ogni volta.",
     points: [
-      { title: "1. Composizione", text: "È scritta con le percentuali? La fibra che ti interessa è la maggior parte del tessuto?" },
-      { title: "2. Dati misurabili", text: "Peso in g/m² o once, micron, fill power, colonna d'acqua: c'è un numero, o solo un aggettivo?" },
-      { title: "3. Foto e dettagli", text: "Si vedono cuciture, bordi, interno ed etichetta? Nel catalogo le foto mostrano il solo capo." },
-      { title: "4. Prezzo plausibile", text: "Confrontalo con il budget del capo e con gli altri prodotti della stessa variante: un prezzo molto più basso di tutti gli altri ha un motivo." },
-      { title: "5. Reso", text: "Controlla tempi e costi del reso prima di ordinare: li trovi nella pagina «Dove e quando»." },
+      {
+        title: "1. Composizione",
+        text: "È scritta con le percentuali? La fibra che ti interessa è la maggior parte del tessuto?",
+      },
+      {
+        title: "2. Dati misurabili",
+        text: "Peso in g/m² o once, micron, fill power, colonna d'acqua: c'è un numero, o solo un aggettivo?",
+      },
+      {
+        title: "3. Foto e dettagli",
+        text: "Si vedono cuciture, bordi, interno ed etichetta? Nel catalogo le foto mostrano il solo capo.",
+      },
+      {
+        title: "4. Prezzo plausibile",
+        text: "Confrontalo con il budget del capo e con gli altri prodotti della stessa variante: un prezzo molto più basso di tutti gli altri ha un motivo.",
+      },
+      {
+        title: "5. Reso",
+        text: "Controlla tempi e costi del reso prima di ordinare: li trovi nella pagina «Dove e quando».",
+      },
     ],
   },
 ];
