@@ -11,3 +11,5 @@ raw/
 next-env.d.ts
 tsconfig.tsbuildinfo
 *.tsbuildinfo
+
+.tear-failures/
