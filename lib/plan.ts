@@ -118,5 +118,10 @@ export function statusPatch(s: UserState, status: UserStatus, reason?: string | 
 
 export function qtyPatch(s: UserState, qty: number): StatePatch {
   const q = Math.max(0, Math.min(99, Math.trunc(qty)));
-  return { qtyOwned: q, status: q > 0 ? "owned" : s.status === "owned" ? "none" : s.status };
+  const status = q > 0 ? "owned" : s.status === "owned" ? "none" : s.status;
+  return {
+    qtyOwned: q,
+    status,
+    reason: status === "disliked" ? s.reason : null,
+  };
 }
