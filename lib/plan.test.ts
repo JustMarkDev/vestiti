@@ -59,3 +59,10 @@ test("cambi di stato", () => {
   });
   expect(qtyPatch({ ...s, status: "owned", qtyOwned: 1 }, 0)).toMatchObject({ status: "none", qtyOwned: 0 });
 });
+
+test("aggiungere pezzi a un capo scartato lo rende posseduto e dimentica il motivo", () => {
+  const s = { ...defaultState({ slug: "x" }), status: "disliked" as const, reason: "size" };
+  const patch = qtyPatch(s, 1);
+  expect(patch).toMatchObject({ status: "owned", qtyOwned: 1, reason: null });
+  expect({ ...s, ...patch }.reason).toBeNull();
+});
