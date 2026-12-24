@@ -1,6 +1,3 @@
-// Strumento manuale: per ogni foto di lib/data/products.json misura il colore del fondo (mediana dei pixel del bordo) e lo
-// scrive in lib/data/bg.json, chiave = nome del file. L'interfaccia lo usa per portare il fondo a bianco puro, qualunque sia
-// il grigio o il beige del negozio. Le foto si scaricano con calma e restano in cache (data/raw/img/, fuori da git).
 import jpeg from "jpeg-js";
 import { mkdir } from "node:fs/promises";
 import type { Product } from "../lib/types.ts";
@@ -32,7 +29,6 @@ function measure(buf: Uint8Array): string | null {
   for (let x = 0; x < img.width; x += step) for (const y of [0, 2, img.height - 3, img.height - 1]) ring.push(at(x, y));
   for (let y = 0; y < img.height; y += step) for (const x of [0, 2, img.width - 3, img.width - 1]) ring.push(at(x, y));
   const rgb = [0, 1, 2].map((c) => median(ring.map((p) => p[c])));
-  // il fondo deve essere chiaro e senza dominante forte: altrimenti non lo tocchiamo
   if (Math.min(...rgb) < 150 || Math.max(...rgb) - Math.min(...rgb) > 40) return null;
   return "#" + rgb.map((v) => v.toString(16).padStart(2, "0")).join("");
 }

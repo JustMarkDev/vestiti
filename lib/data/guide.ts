@@ -1,6 +1,3 @@
-// Guida alla qualità, una sezione per famiglia di capo. Ogni punto ha la fonte da cui viene; dove le fonti discordano lo dice.
-// Le soglie numeriche sono quasi sempre convenzioni commerciali, non norme: la guida lo segnala.
-
 export type Source = { label: string; url: string };
 export type Point = { title: string; text: string; source?: Source };
 export type Section = { id: string; title: string; lead: string; points: Point[]; watch?: string };

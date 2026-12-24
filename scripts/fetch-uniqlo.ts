@@ -1,5 +1,3 @@
-// Strumento manuale (non gira con l'app): legge dalla API pubblica di Uniqlo Italia l'elenco dei prodotti UOMO e UNISEX
-// (path 37609) con la categoria di ciascuno, a poche richieste distanziate. Risultato in data/raw/uniqlo.json (fuori da git).
 const UA =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
 const BASE = "https://www.uniqlo.com/it/api/commerce/v5/it/products";

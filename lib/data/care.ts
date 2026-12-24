@@ -24,7 +24,6 @@ const p = (title: string, symbols: CareSymbols, frequency: string, steps: string
   avoid,
 });
 
-// Regola generale: l'etichetta del capo vince sempre su queste indicazioni.
 export const CARE: Record<CareKey, CareProfile> = {
   "jersey-cotone": p(
     "Cotone jersey (T-shirt, henley, pigiama)",

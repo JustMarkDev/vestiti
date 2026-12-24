@@ -7,7 +7,6 @@ import { applyTags, axisValues, colorFamilies, resolve, type Tags } from "@/lib/
 
 type Sel = { attrs: Attrs; family: string | null; must?: Axis; productId?: string };
 
-/** Variante, colore e prodotto scelti per una card: parte da quanto salvato (o consigliato) e si aggiorna subito. */
 export function useSelection(
   card: CardData,
   state: { variant: Attrs | null; color: string | null },
@@ -25,7 +24,6 @@ export function useSelection(
   }, [card.products, tags]);
 
   const r = useMemo(() => {
-    // un prodotto scelto a mano dalla lista vale finché non cambi variante o colore
     const forced = sel.productId ? pool.find((p) => p.id === sel.productId) : undefined;
     if (forced) {
       const color = forced.colors.find((c) => c.family === sel.family) ?? forced.colors[0];
@@ -56,7 +54,6 @@ export function useSelection(
     setAxis: (axis: Axis, value: string) =>
       commit({ attrs: { ...(r?.attrs ?? sel.attrs), [axis]: value }, family: r?.family ?? sel.family, must: axis }),
     setFamily: (family: string) => commit({ attrs: r?.attrs ?? sel.attrs, family }),
-    /** passa a un prodotto preciso della lista */
     pick: (p: Product) => {
       const attrs: Attrs = {};
       for (const a of card.axes) if (p.attrs[a] !== undefined) attrs[a] = p.attrs[a];

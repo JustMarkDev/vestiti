@@ -1,7 +1,6 @@
 import { eur, MONTHS } from "@/lib/plan";
 import { SEASON_LABEL, type Season, type Tier, type UserStatus } from "@/lib/types";
 
-/** Etichetta in alto sulla card: dice a che punto è il capo (armadio, wishlist, consigliato) con priorità chiara. */
 export function StatusBadge({
   tier,
   status,
@@ -27,7 +26,6 @@ export function StatusBadge({
   return null;
 }
 
-/** Prezzo vero del prodotto mostrato, con il confronto con il budget. */
 export function PriceBlock({
   price,
   was,

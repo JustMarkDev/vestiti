@@ -1,17 +1,13 @@
-// Scelta del prodotto in base alla variante (vestibilità, maniche, collo, lunghezza), al colore, ai tag e al budget.
-// Pura e senza dipendenze dal server: la usano sia le pagine sia i componenti nel browser.
 import type { Attrs, Axis, Product, ProductColor } from "./types.ts";
 
 const AXIS_ORDER: Axis[] = ["fit", "sleeve", "neck", "length"];
 
-/** Valori presenti per un asse, nell'ordine dato dalla lista (o d'apparizione). */
 export function axisValues(products: Product[], axis: Axis, order: string[] = []): string[] {
   const have = new Set(products.map((p) => p.attrs[axis]).filter((v): v is string => !!v));
   const known = order.filter((v) => have.has(v));
   return [...known, ...[...have].filter((v) => !known.includes(v)).sort()];
 }
 
-/** Prodotto di riferimento: quello di prezzo centrale dentro il budget, preferendo i capi semplici; sennò il più economico. */
 export function representative(products: Product[], budget: number): Product | undefined {
   if (!products.length) return undefined;
   const sorted = [...products].sort((a, b) => a.price - b.price);
@@ -33,10 +29,6 @@ export const applyTags = (products: Product[], tags?: Tags) =>
 
 export type Resolved = { product: Product; attrs: Attrs; color: ProductColor; family: string };
 
-/**
- * Sceglie il prodotto che meglio corrisponde alla variante e al colore voluti.
- * `must` è l'asse appena cambiato dall'utente: quel valore va rispettato sempre, gli altri si adattano.
- */
 export function resolve(
   products: Product[],
   axes: Axis[],
@@ -54,7 +46,6 @@ export function resolve(
   const order = AXIS_ORDER.filter((a) => axes.includes(a));
   const best = Math.max(...pool.map((p) => matches(p, want, order)));
   let cand = pool.filter((p) => matches(p, want, order) === best);
-  // cambiando maniche, collo o lunghezza, se la vestibilità richiesta ha un solo colore passa alla più vicina che ne ha di più
   if (
     must &&
     must !== "fit" &&
@@ -71,7 +62,6 @@ export function resolve(
     )[0];
     if (richest && families(richest) >= 2) cand = richest;
   }
-  // stesso insieme di varianti: se esiste un prodotto nel colore voluto, scegli quello
   if (family) {
     const withColor = cand.filter((p) => p.colors.some((c) => c.family === family));
     if (withColor.length) cand = withColor;
@@ -83,10 +73,6 @@ export function resolve(
   return { product, attrs, color, family: color.family };
 }
 
-/**
- * Famiglie di colore disponibili tra i prodotti che hanno ESATTAMENTE la variante corrente (o, se non ce ne sono, tutti):
- * scegliere un colore non cambia mai vestibilità, maniche, collo o lunghezza.
- */
 export function colorFamilies(products: Product[], axes: Axis[], attrs: Attrs): string[] {
   const same = products.filter((p) => matches(p, attrs, axes) === axes.length);
   const set = new Set<string>();
@@ -94,7 +80,6 @@ export function colorFamilies(products: Product[], axes: Axis[], attrs: Attrs): 
   return [...set];
 }
 
-/** Valori disponibili per un asse, dato quello che hanno già scelto gli altri assi (per non proporre combinazioni vuote). */
 export function availableValues(products: Product[], axis: Axis, order: string[]): string[] {
   return axisValues(products, axis, order);
 }

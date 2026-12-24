@@ -1,5 +1,3 @@
-// Strumento manuale (non gira con l'app): legge dalle API pubbliche di Zara Italia i prodotti UOMO delle categorie
-// elencate, con poche richieste distanziate. Non aggira blocchi. Risultato in data/raw/zara.json (fuori da git).
 const UA =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
 const CATEGORIES: Record<string, number> = {

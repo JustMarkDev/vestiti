@@ -1,5 +1,5 @@
 export type CalendarEvent = {
-  date: string; // ISO
+  date: string;
   label: string;
   note: string;
   confidence: "confermato" | "calcolato";
@@ -26,7 +26,6 @@ export const EVENTS: CalendarEvent[] = [
   },
 ];
 
-/** Indicazioni per mese: quando le categorie sono più convenienti (saldi, Black Friday, cambio stagione). */
 export const MONTH_THEMES: Record<number, string> = {
   1: "Saldi invernali: scorta di merino, camicie, jeans, chino, cappotto di lana e blazer.",
   2: "Seconda ondata di ribassi: capi rimasti su Veepee e BestSecret; piumino di fine serie.",

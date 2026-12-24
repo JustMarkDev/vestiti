@@ -49,7 +49,6 @@ export async function setNote(slug: string, note: string) {
 export async function setVariant(slug: string, variant: Attrs | null) {
   const item = ITEM_BY_SLUG[slug];
   if (!item) return;
-  // si salvano solo gli assi che la tipologia ha davvero
   const clean: Attrs = {};
   for (const a of item.axes) if (variant?.[a]) clean[a] = String(variant[a]).slice(0, 40);
   apply(slug, () => ({ variant: Object.keys(clean).length ? clean : null }));

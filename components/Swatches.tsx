@@ -2,7 +2,6 @@
 
 import { COLOR_FAMILIES } from "@/lib/types";
 
-/** Campioni di colore: uno per famiglia, tra quelle disponibili per la variante scelta. */
 export default function Swatches({
   families,
   value,

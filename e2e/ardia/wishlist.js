@@ -1,9 +1,3 @@
-/*
- * Smoke test Ardia per /wishlist.
- * Eseguito da e2e/ardia/run.ts dopo `ardia browse open`.
- */
-/* global page, log */
-
 const BASE = "__BASE_URL__";
 
 function check(condition, message) {

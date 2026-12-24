@@ -67,7 +67,6 @@ const priceArb = fc
   .tuple(fc.integer({ min: 0, max: 1000 }), fc.integer({ min: 0, max: 200 }), fc.integer({ min: 0, max: 200 }))
   .map(([min, a, b]) => ({ min, target: min + a, max: min + a + b }));
 
-/** Un catalogo piccolo con stati (a volte assenti) e prezzi (a volte assenti) per ogni capo. */
 const scenarioArb = fc.uniqueArray(itemArb, { maxLength: 6, selector: (i) => i.slug }).chain((items) =>
   fc
     .tuple(

@@ -1,6 +1,5 @@
 import type { GroupKey } from "../types.ts";
 
-// Sottocategorie per navigare il catalogo, ricavate dalle mappe delle categorie uomo di Uniqlo e Zara.
 export const SUBCATEGORIES: Record<GroupKey, { key: string; name: string; items: string[] }[]> = {
   top: [
     { key: "tshirt", name: "T-shirt e canotte", items: ["tshirt", "canotta", "henley"] },

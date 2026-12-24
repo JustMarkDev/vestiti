@@ -1,23 +1,17 @@
 import type { GroupKey } from "../types.ts";
 
-// Budget massimo ragionevole per un capo di qualità, in euro. Non è un tetto unico: una T-shirt oltre 30 € non ha
-// senso, un cappotto o una giacca possono arrivare a 200 €, ma nessuno dovrebbe costare centinaia di euro in più.
-// Si può cambiare capo per capo dalla scheda.
 export const BUDGET: Record<string, number> = {
-  // T-shirt, polo, camicie
   tshirt: 30,
   canotta: 20,
   henley: 40,
   polo: 50,
   camicia: 60,
   overshirt: 100,
-  // maglieria, felpe
   maglione: 80,
   cardigan: 80,
   gilet: 80,
   felpa: 60,
   pile: 60,
-  // pantaloni
   jeans: 80,
   chino: 70,
   cargo: 70,
@@ -26,7 +20,6 @@ export const BUDGET: Record<string, number> = {
   "pantaloni-eleganti": 100,
   bermuda: 50,
   costume: 40,
-  // giacche e cappotti
   piumino: 150,
   guscio: 120,
   parka: 150,
@@ -37,7 +30,6 @@ export const BUDGET: Record<string, number> = {
   trench: 150,
   cappotto: 200,
   blazer: 150,
-  // scarpe
   sneaker: 100,
   running: 130,
   mocassino: 130,
@@ -49,7 +41,6 @@ export const BUDGET: Record<string, number> = {
   sandalo: 70,
   espadrillas: 50,
   ciabatte: 25,
-  // accessori
   cintura: 40,
   portafogli: 50,
   portacarte: 30,
@@ -69,7 +60,6 @@ export const BUDGET: Record<string, number> = {
   ombrello: 30,
   cravatta: 40,
   gioielli: 40,
-  // intimo, calze, casa
   mutande: 15,
   calze: 10,
   termico: 30,

@@ -1,21 +1,16 @@
 import type { ShopKey } from "../types.ts";
 
-/** Una condizione di acquisto confermata, con dove l'ho letta. «ufficiale» = pagina del negozio, «indipendente» = giornale o guida. */
 export type Fact = { text: string; source: { label: string; url: string; kind: "ufficiale" | "indipendente" } };
 
 export type Shop = {
   key: ShopKey;
-  /** indirizzo di ricerca del sito: si aggiunge la ricerca (es. «trench uomo») */
   search: string;
   name: string;
   url: string;
-  /** ha anche negozi fisici (online resta il canale principale) */
   fisico: boolean;
   facts: Fact[];
 };
 
-// Solo condizioni confermate (lette sulla pagina ufficiale o riportate da almeno una fonte indipendente). Dove un dato non
-// è stato confermato non c'è: si controlla sul sito del negozio prima di ordinare. Letto il 7 novembre 2026.
 export const SHOPS: Record<ShopKey, Shop> = {
   uniqlo: {
     key: "uniqlo",

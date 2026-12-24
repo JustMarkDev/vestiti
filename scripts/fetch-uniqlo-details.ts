@@ -1,5 +1,3 @@
-// Strumento manuale: per i prodotti di data/raw/uniqlo.json legge composizione, lavaggio e origine dalla scheda pubblica.
-// Riprende da dove si era fermato. Risultato in data/raw/uniqlo-details.json.
 const UA =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));

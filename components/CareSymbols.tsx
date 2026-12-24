@@ -1,7 +1,5 @@
 import type { CareSymbols } from "@/lib/data/care";
 
-// Simboli di lavaggio in stile etichetta (ISO 3758), con testo accanto: il disegno da solo non basta.
-
 function Tile({ label, children, title }: { label: string; children: React.ReactNode; title: string }) {
   return (
     <figure className="flex flex-col items-center gap-1.5" title={title}>

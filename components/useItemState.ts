@@ -5,7 +5,6 @@ import { setBudget, setColor, setNote, setPaid, setQty, setStatus, setVariant } 
 import { qtyPatch, statusPatch, type StatePatch } from "@/lib/plan";
 import type { Attrs, UserState, UserStatus } from "@/lib/types";
 
-/** Stato di un capo con aggiornamento immediato; il salvataggio sul database avviene in background. */
 export function useItemState(initial: UserState) {
   const [state, apply] = useOptimistic(initial, (s: UserState, patch: StatePatch) => ({ ...s, ...patch }));
   const [pending, start] = useTransition();
@@ -22,7 +21,6 @@ export function useItemState(initial: UserState) {
     status: (st: UserStatus, reason?: string | null) =>
       run(statusPatch(state, st, reason), () => setStatus(slug, st, reason)),
     qty: (q: number) => run(qtyPatch(state, q), () => setQty(slug, q)),
-    /** salva variante e colore insieme, in una sola transizione */
     choose: (variant: Attrs | null, color: string | null) =>
       start(async () => {
         apply({ variant, color });

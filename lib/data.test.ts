@@ -70,7 +70,6 @@ test("varianti: gli assi dichiarati dalla tipologia esistono sui prodotti, e le 
       ok(vals.length >= 1, `${i.slug}: nessun valore per ${axis}`);
     }
   }
-  // maniche corte e lunghe, e i vari colli, sono varianti della stessa T-shirt
   const t = productsOf("tshirt");
   expect(axisValues(t, "sleeve").length).toBeGreaterThan(1);
   expect(ITEM_BY_SLUG["tshirt"].axes).toEqual(["fit", "sleeve", "neck"]);
@@ -84,7 +83,6 @@ test("risoluzione della variante: l'asse appena cambiato vince, gli altri si ada
   const list = productsOf("tshirt");
   const r = resolve(list, item.axes, { fit: "slim", sleeve: "lunga", neck: "girocollo" }, null, 30, "sleeve");
   expect(r?.product.attrs.sleeve).toBe("lunga");
-  // un colore che esiste solo in un altro prodotto cambia prodotto ma non rompe la scelta
   const any = list[0].colors[0].family;
   expect(resolve(list, item.axes, {}, any, 30)?.family).toBe(any);
 });
@@ -119,7 +117,6 @@ test("i colori mostrati sono solo quelli della variante scelta e sceglierne uno 
       }
     }
   }
-  // la variante consigliata della T-shirt ha più di un colore
   const t = ITEM_BY_SLUG["tshirt"];
   ok(colorFamilies(productsOf("tshirt"), t.axes, t.preferred!).length >= 2, "T-shirt consigliata: più colori");
 });

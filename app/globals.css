@@ -1,9 +1,5 @@
 @import "tailwindcss";
 
-/* Palette e tipografia ispirate a compraresponsabilmente.it: neutri freddi, inchiostro quasi nero,
-   un solo accento blu, Space Grotesk per i titoli, Geist per il testo, Geist Mono per le etichette.
-   Sopra, un linguaggio tattile: tutto è "scolpito" nella stessa superficie (luce dall'alto a sinistra). */
-
 @theme inline {
   --font-sans: var(--font-geist), ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, "SF Mono", Menlo, monospace;
@@ -51,7 +47,6 @@ body {
   color: #fff;
 }
 
-/* ===== superfici ===== */
 @layer components {
   .raised {
     background: linear-gradient(145deg, #f8f9fc 0%, #eef0f5 100%);
@@ -78,8 +73,6 @@ body {
       inset 5px 6px 12px var(--lo),
       inset -4px -4px 9px var(--hi);
   }
-  /* Riquadro delle foto: fondo quasi bianco; la foto si fonde (multiply) e il suo fondo grigio-beige del negozio
-     diventa bianco, così resta il capo, con un'ombra morbida sotto che lo solleva. */
   .stage {
     position: relative;
     display: grid;
@@ -115,7 +108,6 @@ body {
     object-fit: contain;
   }
 
-  /* ===== testo scolpito ===== */
   .emboss {
     text-shadow:
       0 1px 0 rgba(255, 255, 255, 0.95),
@@ -129,7 +121,6 @@ body {
     color: var(--color-muted);
   }
 
-  /* ===== pulsanti ===== */
   .btn {
     display: inline-flex;
     align-items: center;
@@ -212,7 +203,6 @@ body {
     color: var(--color-bad);
   }
 
-  /* ===== chip e badge ===== */
   .chip {
     display: inline-flex;
     align-items: center;
@@ -242,7 +232,6 @@ body {
     color: var(--color-bad);
   }
 
-  /* ===== controlli segmentati ===== */
   .seg {
     display: inline-flex;
     max-width: 100%;
@@ -275,7 +264,6 @@ body {
       inset 1px 1px 0 #fff;
   }
 
-  /* ===== scelte di una variante (vestibilità, maniche…): pulsanti separati che vanno a capo ===== */
   .opts {
     display: flex;
     flex-wrap: wrap;
@@ -310,7 +298,6 @@ body {
     transform: none;
   }
 
-  /* ===== campioni di colore ===== */
   .swatch {
     position: relative;
     width: 26px;
@@ -346,7 +333,6 @@ body {
       inset 0 0 0 1px rgba(11, 11, 12, 0.14);
   }
 
-  /* ===== barra di avanzamento ===== */
   .meter {
     height: 14px;
     border-radius: 999px;
@@ -368,7 +354,6 @@ body {
     transition: width 0.4s cubic-bezier(0.2, 0.7, 0.2, 1);
   }
 
-  /* ===== casella spuntabile ===== */
   .check {
     display: grid;
     place-items: center;
@@ -396,7 +381,6 @@ body {
       inset -2px -2px 5px var(--hi);
   }
 
-  /* ===== campi di testo ===== */
   .field {
     width: 100%;
     min-height: 42px;
@@ -416,7 +400,6 @@ body {
       inset -3px -3px 7px var(--hi),
       0 0 0 3px rgba(45, 91, 255, 0.35);
   }
-  /* menu a tendina: aspetto nativo del sistema, senza rilievi */
   select.field {
     appearance: auto;
     min-height: 36px;
@@ -437,7 +420,6 @@ body {
     resize: vertical;
   }
 
-  /* ===== layout ===== */
   .page {
     width: 100%;
     max-width: 1280px;
@@ -473,7 +455,6 @@ body {
   }
 }
 
-/* animazione d'ingresso morbida delle card */
 @keyframes rise {
   from {
     opacity: 0;

@@ -61,7 +61,6 @@ const JEANS = item("jeans", "bottom", "utile", 2, ["fit", "length"], { fit: "str
 const CARGO = item("cargo", "bottom", "catalogo", 1, []);
 const ITEMS = [TEE, JEANS, CARGO];
 
-// Prezzi tutti diversi: il prezzo identifica il prodotto scelto.
 const PRODUCTS = [
   product("tee-slim", "tee", 15, { fit: "slim", sleeve: "corta", neck: "girocollo" }, ["nero"]),
   product("tee-regular", "tee", 20, { fit: "regular", sleeve: "corta", neck: "girocollo" }, ["bianco", "nero"], true),
@@ -75,7 +74,6 @@ const PRODUCTS = [
 
 const DEFAULT_BUDGETS: Record<string, number> = { tee: 30, jeans: 70, cargo: 60 };
 
-// La property test usa un catalogo sintetico: verifica il filtro di catalog.ts senza dipendere dai dati reali.
 await Promise.all([
   mock.module("./data/budgets.ts", () => ({
     budgetOf: (slug: string) => DEFAULT_BUDGETS[slug] ?? 100,

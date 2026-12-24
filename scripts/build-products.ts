@@ -1,6 +1,3 @@
-// Strumento manuale: legge data/raw/*.json (scaricati dai negozi), classifica i prodotti con scripts/rules.ts e scrive
-// lib/data/products.json, cioè i prodotti veri mostrati nel catalogo, con prezzo, colori, foto e link alla pagina del negozio.
-// Le foto sono SOLO del capo (senza persone): Uniqlo con l'immagine principale senza modello, Zara con la foto «-e1».
 import { budgetOf } from "../lib/data/budgets.ts";
 import { ITEM_BY_SLUG } from "../lib/data/index.ts";
 import type { Product, ProductColor } from "../lib/types.ts";
@@ -33,7 +30,6 @@ type ZaraItem = {
 };
 
 const titleCase = (s: string) => s.toLowerCase().replace(/(^|\s)\p{L}/gu, (m) => m.toUpperCase());
-/** Tiene solo testi che descrivono davvero le fibre (con percentuali): alcune schede contengono note di spedizione. */
 const fibres = (s?: string) => (s && /\d+\s*%/.test(s) && s.length < 220 ? s.replace(/\s+/g, " ").trim() : undefined);
 const DECOR =
   /contrast|righe|stamp|slavat|ricam|jacquard|fantasia|bicolor|logo|pied|quadri|quadretti|motivo|textur|combinat|a coste|pois|fiori|strutt|trecce|grafic|effetto|nappe|borchie|finta|toppa|lurex|ringer|raglan|waffle|interlock|scritta|amor|slogan|paillett|cut-out|laser/i;
@@ -41,8 +37,6 @@ const DECOR =
 const all: Product[] = [];
 let noPhoto = 0;
 
-// ---- Uniqlo ----
-// foto del solo capo ricavate dalle immagini «sub» senza persone (vedi fetch-uniqlo-flat.ts)
 const flat = (await Bun.file("data/raw/uniqlo-flat.json")
   .json()
   .catch(() => ({}))) as Record<string, { image: string; hex: string }[]>;
@@ -59,7 +53,6 @@ for (const p of uni) {
   const colors: ProductColor[] = [];
   for (const col of p.colors) {
     const img = p.images.main[col.displayCode];
-    // solo il capo: l'immagine principale deve essere senza modello
     if (!img?.image || (img.model && img.model.length)) continue;
     colors.push({
       name: titleCase(col.name),
@@ -68,7 +61,6 @@ for (const p of uni) {
       image: img.image,
     });
   }
-  // altri colori dalle foto del solo capo: uno per famiglia, se non c'è già dalla foto principale
   for (const f of flat[p.productId] ?? []) {
     const family = hexFamily(f.hex);
     if (colors.some((c) => c.family === family)) continue;
@@ -99,7 +91,6 @@ for (const p of uni) {
   });
 }
 
-// ---- Zara ----
 const zara = (await Bun.file("data/raw/zara.json").json()) as ZaraItem[];
 for (const p of zara) {
   const raw: Raw = { retailer: "zara", name: p.name, cats: "", fam: p.familyName, sub: p.subfamilyName };
@@ -108,7 +99,6 @@ for (const p of zara) {
   const hex = new Map((p.availableColors ?? []).map((x) => [x.colorName, x.hexColor]));
   const colors: ProductColor[] = [];
   for (const col of p.detail?.colors ?? []) {
-    // solo il capo: la foto «-e1» (still life) di Zara; le altre mostrano una persona
     const still = (col.xmedia ?? []).find((x) => x.type === "image" && x.name.endsWith("-e1"));
     const url = still?.url ?? still?.extraInfo?.deliveryUrl;
     if (!url) continue;
@@ -140,7 +130,6 @@ for (const p of zara) {
   });
 }
 
-// ---- selezione: poche proposte per (tipologia, varianti, negozio): quelle semplici e nel budget prima ----
 const groups = new Map<string, Product[]>();
 for (const p of all) {
   if (!ITEM_BY_SLUG[p.item]) {
@@ -169,7 +158,6 @@ for (const [, list] of groups) {
   const n = Math.min(within.length, PER_GROUP - (above.length ? 1 : 0));
   for (let i = 0; i < n; i++) pick.push(within[n === 1 ? 0 : Math.round((i * (within.length - 1)) / (n - 1))]);
   if (above.length) pick.push(above[0]);
-  // anche un prodotto con una fantasia (righe, quadri, stampa) per i tag, se non c'è già
   const pat = uniq.find((p) => p.pattern !== "tinta-unita" && !pick.includes(p) && p.price <= cap * 1.2);
   if (pat) pick.push(pat);
   keep.push(...new Set(pick));
@@ -178,7 +166,6 @@ for (const [, list] of groups) {
 keep.sort((a, b) => a.item.localeCompare(b.item) || a.price - b.price);
 await Bun.write("lib/data/products.json", JSON.stringify(keep));
 
-// ---- resoconto ----
 const byItem = new Map<string, number>();
 for (const p of keep) byItem.set(p.item, (byItem.get(p.item) ?? 0) + 1);
 const missing = Object.keys(ITEM_BY_SLUG).filter((s) => !byItem.has(s));

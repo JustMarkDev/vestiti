@@ -30,7 +30,6 @@ export default function ItemHero({ card }: { card: CardData }) {
   const materials = useMemo(() => [...new Set(card.products.flatMap((p) => p.materials))].sort(), [card.products]);
   const patterns = useMemo(() => [...new Set(card.products.map((p) => p.pattern))], [card.products]);
 
-  // i prodotti che hanno la variante scelta, dal più economico
   const list = useMemo(() => {
     if (!r) return [];
     const same = sel.pool.filter((p) => card.axes.every((a) => p.attrs[a] === r.attrs[a]));

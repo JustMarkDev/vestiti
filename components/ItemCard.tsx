@@ -29,7 +29,6 @@ export default function ItemCard({
   const owned = state.status === "owned";
   const wish = state.status === "wishlist";
 
-  // ogni cambio di stato avvisa chi mostra la lista, che tiene il capo in vista finché non cambi filtro
   const change = (st: Parameters<typeof it.status>[0], reason?: string | null) => {
     onTouch?.(card.slug);
     it.status(st, reason);

@@ -1,4 +1,3 @@
-// Logica pura (senza database) di armadio, wishlist, consigliati e budget: testabile da sola.
 import type { Item, UserState, UserStatus } from "./types.ts";
 
 export type PriceMap = Record<string, { min: number; target: number; max: number } | null>;
@@ -15,21 +14,13 @@ export const defaultState = (i: Pick<Item, "slug">): UserState => ({
   reason: null,
 });
 
-/**
- * Tre cose distinte:
- * - il mio armadio: ciò che ho (status «owned»);
- * - la wishlist: ciò che ho scelto io (status «wishlist»), parte vuota;
- * - i consigliati: un'etichetta del capo (tier base o completa) che dice cosa ti suggerisco per un armadio completo.
- */
 export const isRecommended = (i: Pick<Item, "tier">) => i.tier !== "catalogo";
 export const isOwned = (s: UserState) => s.status === "owned" && s.qtyOwned > 0;
 export const isWishlist = (s: UserState) => s.status === "wishlist";
 
-/** Consigliato e ancora da prendere: non scartato e non ne hai già abbastanza. */
 export const needsRecommended = (i: Pick<Item, "tier" | "qty">, s: UserState) =>
   isRecommended(i) && s.status !== "disliked" && s.qtyOwned < i.qty;
 
-/** Priorità di ordinamento: i consigliati prima (base prima di completa), poi il resto. */
 export const priority = (i: Pick<Item, "tier">) => (i.tier === "core" ? 0 : i.tier === "utile" ? 1 : 2);
 
 export type Money = { min: number; target: number; max: number };
@@ -103,14 +94,11 @@ export const MONTHS_FULL = [
   "Dicembre",
 ] as const;
 
-// ---- cambi di stato: puri, usati sia dalle azioni server sia dall'aggiornamento immediato della UI ----
-
 export type StatePatch = Partial<Omit<UserState, "slug">>;
 
 export function statusPatch(s: UserState, status: UserStatus, reason?: string | null): StatePatch {
   return {
     status,
-    // «Ce l'ho» implica almeno un pezzo; negli altri stati i pezzi si azzerano (tranne scartato)
     qtyOwned: status === "owned" ? Math.max(1, s.qtyOwned) : status === "disliked" ? s.qtyOwned : 0,
     reason: status === "disliked" ? (reason ?? s.reason ?? null) : null,
   };

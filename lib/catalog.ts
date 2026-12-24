@@ -1,4 +1,3 @@
-// Prodotti veri (letti dai siti dei negozi) e funzioni per sceglierne uno in base a variante, colore e budget.
 import { budgetOf } from "./data/budgets.ts";
 import PRODUCTS from "./data/products.json";
 import type { Attrs, Item, Product, UserState } from "./types.ts";
@@ -13,7 +12,6 @@ export const productCount = () => (PRODUCTS as unknown as Product[]).length;
 export const budgetFor = (item: Pick<Item, "slug" | "group">, state?: Pick<UserState, "budget"> | null): number =>
   state?.budget ?? budgetOf(item.slug, item.group);
 
-/** Variante voluta: quella scelta, altrimenti quella consigliata. */
 export const wantedAttrs = (item: Pick<Item, "preferred">, state?: Pick<UserState, "variant"> | null): Attrs => ({
   ...item.preferred,
   ...state?.variant,
@@ -21,7 +19,6 @@ export const wantedAttrs = (item: Pick<Item, "preferred">, state?: Pick<UserStat
 
 export type PriceRange = { min: number; target: number; max: number; count: number };
 
-/** Prezzo di una tipologia con la variante, il colore e il budget in uso; null se non ci sono prodotti. */
 export function priceFor(
   item: Pick<Item, "slug" | "group" | "axes" | "preferred">,
   state?: UserState | null,

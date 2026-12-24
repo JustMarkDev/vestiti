@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import type { Attrs, UserState, UserStatus } from "./types.ts";
 
-const DATA_DIR = path.join(/*turbopackIgnore: true*/ process.cwd(), "data");
+const DATA_DIR = path.join(process.cwd(), "data");
 
 const g = globalThis as unknown as { __armadio?: DatabaseSync };
 
@@ -25,12 +25,9 @@ const CREATE = `
 
 function open(): DatabaseSync {
   fs.mkdirSync(DATA_DIR, { recursive: true });
-  // ARMADIO_DB permette ai test di usare un database a parte, senza toccare le scelte vere
   const db = new DatabaseSync(process.env.ARMADIO_DB ?? path.join(DATA_DIR, "armadio.db"));
   db.exec("PRAGMA journal_mode = WAL;");
 
-  // migrazione dalla versione precedente (stato «liked», colonna «fit», colori per nome): si ricostruisce la tabella
-  // conservando le righe; «liked» diventa «wishlist», il colore per nome si scarta perché ora è una famiglia di colore
   const old = db.prepare("SELECT sql FROM sqlite_master WHERE type='table' AND name='item_state'").get() as
     | { sql: string }
     | undefined;
@@ -96,7 +93,6 @@ export function getStates(): Record<string, UserState> {
 
 export type Patch = Partial<Omit<UserState, "slug">>;
 
-/** Aggiorna solo i campi indicati; crea la riga se manca. `base` è lo stato attuale. */
 export function savePatch(slug: string, base: UserState, patch: Patch): UserState {
   const next: UserState = { ...base, ...patch, slug };
   db()

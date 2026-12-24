@@ -1,25 +1,17 @@
-// Regole che assegnano ogni prodotto di un negozio a una tipologia del catalogo (una card) e ne ricavano le varianti
-// (vestibilità, maniche, collo, lunghezza), i materiali e la fantasia. Si leggono dal nome e dalla famiglia che il negozio
-// stesso dichiara, più la composizione della scheda dove c'è: niente stime.
 import type { Attrs, FitKey } from "../lib/types.ts";
 
 export type Raw = {
   retailer: "uniqlo" | "zara";
   name: string;
-  /** Uniqlo: categorie «Classe > Categoria» */
   cats: string;
-  /** Zara: famiglia e sottofamiglia */
   fam: string;
   sub: string;
-  /** composizione dalla scheda, se letta */
   composition?: string;
 };
 
-/** Esclusi: collaborazioni, licenze, stampe d'autore e oggetti che non sono abbigliamento. */
 export const EXCLUDE =
   /©|™|®\s*x|zara vans|fruit of the loom|aaron levine|benito antonio|santa eulalia|ridar|baisi|0fr\.|martin parr|senna|fifa|jeep|stampa ut|peace for all|kaws|pokémon|naruto|one piece|peanuts|ukiyo|warhol|basquiat|haring|regalo|custodia|sacchetto|cordino|bottiglia|shaker|portavivande|porta abiti|spille|fascia elastica|scaldabraccia|^set |profum|manico/i;
 
-// ---------------------------------------------------------------- vestibilità
 const FIT_RULES: [FitKey, RegExp][] = [
   ["baggy", /baggy|palloncino|balloon|barrel/],
   ["wide", /gamba larga|wide/],
@@ -41,7 +33,6 @@ export function fitOf(name: string): FitKey {
   return "regular";
 }
 
-// ------------------------------------------------------------------- assi
 function sleeveOf(n: string, p: Raw, item: string): string {
   if (/senza maniche|smanicat|canotta|sleeveless/.test(n)) return "senza";
   if (/maniche lunghe|manica lunga|l\/s|long sleeve|\bml\b/.test(n) || /Summer Shirt LS|L\/S/.test(p.sub))
@@ -117,12 +108,10 @@ export const AXES_OF: Record<string, ("fit" | "sleeve" | "neck" | "length")[]> =
   calze: ["length"],
 };
 
-// ------------------------------------------------------------ materiali, fantasie
 export function materialsOf(name: string, composition?: string): string[] {
   const out = new Set<string>();
   const n = name.toLowerCase();
   const c = (composition ?? "").toLowerCase();
-  // dalla composizione: ogni fibra con almeno il 30%, oppure la prima elencata
   const parts = [...c.matchAll(/(\d+)\s*%\s*([a-zàèéìòù\-/ ]+?)(?=[,;:\d]|$)/g)].map((m) => ({
     pct: Number(m[1]),
     fibre: m[2].trim(),
@@ -153,7 +142,6 @@ export function materialsOf(name: string, composition?: string): string[] {
     const m = fibre(p.fibre);
     if (m && (p.pct >= 30 || i === 0)) out.add(m);
   });
-  // dal nome (anche per Zara, che non pubblica la composizione nell'elenco)
   if (/cashmere/.test(n)) out.add("cashmere");
   if (/merino/.test(n)) out.add("merino");
   if (/\blana\b|misto lana|lana\b/.test(n) && !out.has("merino")) out.add("lana");
@@ -181,7 +169,6 @@ export function patternOf(name: string): string {
   return "tinta-unita";
 }
 
-// ---------------------------------------------------------------- classificazione
 type Test = (n: string, p: Raw) => boolean;
 type Rule = [item: string, test: Test, preset?: Attrs & { materials?: string[] }];
 
@@ -249,7 +236,6 @@ const Z: Rule[] = [
   ["calze", (_, p) => p.fam === "SOCKS"],
   ["mutande", (_, p) => p.fam === "PANTY/UNDERPANT"],
   ["pigiama", (_, p) => p.fam === "NIGHTIE/PYJAMAS"],
-  // scarpe
   ["running", (n, p) => p.fam === "RUNNING SHOES" && /running|corsa|road|trail|emten/.test(n)],
   ["sneaker", (_, p) => p.fam === "SPORT SHOES" || p.fam === "RUNNING SHOES"],
   ["espadrillas", (n, p) => p.fam === "SANDAL" && /espadrill/.test(n)],
@@ -263,7 +249,6 @@ const Z: Rule[] = [
   ["stivaletto", (_, p) => p.fam === "ANKLE BOOT"],
   ["derby", (n, p) => p.fam === "SHOES" && /elegant|vestire|pelle/.test(n) && !/sabot/.test(n)],
   ["sneaker", (n, p) => p.fam === "SHOES" && /voluminos|bordino|casual|track/.test(n)],
-  // top
   [
     "polo",
     (n, p) =>
@@ -276,11 +261,9 @@ const Z: Rule[] = [
   ["tshirt", (_, p) => p.fam === "T-SHIRT"],
   ["overshirt", (_, p) => p.fam === "OVERSHIRT"],
   ["camicia", (_, p) => p.fam === "SHIRT"],
-  // maglieria
   ["cardigan", (n, p) => p.fam === "CARDIGAN" || (p.fam === "SWEATER" && n.startsWith("cardigan"))],
   ["maglione", (n, p) => p.fam === "SWEATER" && /^(pullover|maglia|jersey)/.test(n)],
   ["felpa", (_, p) => p.fam === "SWEATSHIRT"],
-  // pantaloni
   ["jeans", (n, p) => p.fam === "TROUSERS" && (/Denim/.test(p.sub) || n.startsWith("jeans"))],
   ["jogger", (n, p) => p.fam === "TROUSERS" && (/Tracksuit/.test(p.sub) || /jogger|tuta/.test(n))],
   ["cargo", (n, p) => p.fam === "TROUSERS" && /cargo/.test(n)],
@@ -292,7 +275,6 @@ const Z: Rule[] = [
   ["pantaloni", (_, p) => p.fam === "TROUSERS"],
   ["bermuda", (_, p) => p.fam === "BERMUDA"],
   ["costume", (_, p) => p.fam === "SWIMSUIT"],
-  // capispalla
   ["trench", (n, p) => p.fam === "TRENCH RAINCOAT" || n.startsWith("trench")],
   ["cappotto", (n, p) => (p.fam === "COAT" || p.fam === "3/4 COAT") && /cappotto|finanziera|giacca/.test(n)],
   ["blazer", (_, p) => p.fam === "BLAZER"],
@@ -345,7 +327,6 @@ export function classify(p: Raw): Classified | null {
   return null;
 }
 
-// ------------------------------------------------------------------ colori
 const COLOR_RULES: [string, RegExp][] = [
   ["multi", /multicolor|più colori|fantasia|tie dye|stampa|righe|quadri/],
   ["azzurro", /azzurro|celeste|blu chiaro|blu polvere|denim chiaro|blu cielo|ghiaccio blu|polvere/],
@@ -366,7 +347,6 @@ const COLOR_RULES: [string, RegExp][] = [
   ["viola", /viola|lilla|lavanda|prugna|melanzana|malva|lillà/],
 ];
 
-/** Famiglia di colore dal nome (e, se il nome non basta, dall'esadecimale). */
 export function colorFamily(name: string, hex?: string): string {
   const n = name.toLowerCase();
   for (const [fam, re] of COLOR_RULES) if (re.test(n)) return fam;
@@ -392,7 +372,6 @@ export function colorFamily(name: string, hex?: string): string {
   return "multi";
 }
 
-/** Famiglia di colore dai pixel di una foto (#rrggbb): distingue anche beige e rosa, che il solo tono confonde. */
 export function hexFamily(hex: string): string {
   const r = parseInt(hex.slice(1, 3), 16) / 255,
     g = parseInt(hex.slice(3, 5), 16) / 255,
@@ -410,9 +389,9 @@ export function hexFamily(hex: string): string {
         : max === g
           ? ((b - r) / d + 2) * 60
           : ((r - g) / d + 4) * 60;
-  if (b - Math.max(r, g) >= 0.03 && l < 0.4 && sat > 0.08) return "blu"; // blu notte: nelle foto sembra quasi nero o grigio
+  if (b - Math.max(r, g) >= 0.03 && l < 0.4 && sat > 0.08) return "blu";
   if (d < 0.05 || sat < 0.1) return l < 0.2 ? "nero" : l > 0.82 ? "bianco" : "grigio";
-  if (h >= 45 && h < 110 && sat < 0.45) return l > 0.62 ? "beige" : "verde"; // kaki e oliva
+  if (h >= 45 && h < 110 && sat < 0.45) return l > 0.62 ? "beige" : "verde";
   if (h >= 20 && h < 55 && sat < 0.5 && l > 0.5) return "beige";
   if ((h < 15 || h >= 300) && l > 0.55 && sat < 0.6) return "rosa";
   return colorFamily("", hex);

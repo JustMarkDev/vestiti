@@ -21,7 +21,6 @@ export default function CatalogBrowser({
 }: {
   cards: CardData[];
   groups: Group[];
-  /** stagioni per slug (non servono alla card, solo al filtro) */
   seasons: Record<string, string[]>;
   initialGroup?: GroupKey | "all";
 }) {
@@ -32,7 +31,6 @@ export default function CatalogBrowser({
   const [material, setMaterial] = useState<string>("all");
   const [sort, setSort] = useState<Sort>("ordine");
   const [q, setQ] = useState("");
-  // capi su cui hai appena agito: restano visibili anche se non rientrano più nel filtro, finché non lo cambi
   const [touched, setTouched] = useState<Set<string>>(new Set());
   const touch = (slug: string) => setTouched((t) => new Set(t).add(slug));
   const clear = () => setTouched(new Set());
@@ -80,7 +78,6 @@ export default function CatalogBrowser({
       }
     });
     const by: Record<Sort, (a: CardData, b: CardData) => number> = {
-      // per categoria; dentro la categoria i consigliati prima (base, poi completa), poi il resto
       ordine: (a, b) =>
         groupOrder(a.group) - groupOrder(b.group) ||
         priority(a.tier) - priority(b.tier) ||

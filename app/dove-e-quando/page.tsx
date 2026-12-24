@@ -16,7 +16,6 @@ export default function WherePage() {
   const month = currentMonth();
   const today = new Date(new Date().toDateString());
 
-  // per ogni mese: i consigliati da prendere e i capi in wishlist che conviene comprare in quel mese
   const byMonth = MONTHS_FULL.map((_, m) =>
     ITEMS.filter((i) => {
       const st = states[i.slug] ?? defaultState(i);

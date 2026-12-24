@@ -1,6 +1,3 @@
-// Tipologie che le mappe delle categorie uomo di Uniqlo e Zara hanno e che non erano nella prima versione. Ognuna parte dalla
-// scheda di una tipologia affine (stessa famiglia di materiali e di cura) e cambia solo ciò che è diverso. Sono tutte nel
-// solo catalogo: non fanno parte dei consigliati.
 import type { Item } from "../../types.ts";
 import { ALL, COLD, MID, WARM } from "./_h.ts";
 import { ACCESSORI } from "./accessori.ts";
@@ -29,7 +26,6 @@ const from = (slug: string, patch: Partial<Item> & Pick<Item, "slug" | "name" | 
 });
 
 export const NUOVI: Item[] = [
-  // ---------- T-shirt, camicie ----------
   from("tshirt", {
     slug: "canotta",
     name: "Canotta",
@@ -56,7 +52,6 @@ export const NUOVI: Item[] = [
     care: "cotone-twill",
   }),
 
-  // ---------- maglieria, felpe ----------
   from("cardigan", {
     slug: "gilet",
     name: "Gilet",
@@ -81,7 +76,6 @@ export const NUOVI: Item[] = [
     seasons: COLD,
   }),
 
-  // ---------- pantaloni ----------
   from("pantaloni", {
     slug: "pantaloni-eleganti",
     name: "Pantaloni eleganti (da abito)",
@@ -113,7 +107,6 @@ export const NUOVI: Item[] = [
     construction: ["Tasche con rinforzi alle cuciture (bartack)", "Coulisse o orlo regolabile", "Cerniera YKK"],
   }),
 
-  // ---------- giacche ----------
   from("guscio", {
     slug: "parka",
     name: "Parka",
@@ -163,7 +156,6 @@ export const NUOVI: Item[] = [
     redFlags: ["Odore forte di chimica", "Pelle che si sfoglia", "Prezzo molto basso per «vera pelle»"],
   }),
 
-  // ---------- scarpe ----------
   from("chelsea", {
     slug: "stivaletto",
     name: "Stivaletto",
@@ -207,7 +199,6 @@ export const NUOVI: Item[] = [
     },
   }),
 
-  // ---------- accessori ----------
   from("borsa", {
     slug: "marsupio",
     name: "Marsupio",

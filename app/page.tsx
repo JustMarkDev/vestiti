@@ -26,7 +26,6 @@ export default function Home() {
     return c && representative(c.products, c.budget)?.colors[0]?.image;
   };
 
-  // consigliati ancora da prendere, i più importanti per primi; quelli del mese corrente in testa
   const recommended = cards
     .filter((c) => needsRecommended(c, c.state))
     .sort(

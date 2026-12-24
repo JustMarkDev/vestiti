@@ -2,7 +2,6 @@ import type { Group, Swatch } from "../types.ts";
 
 const s = (name: string, hex: string): Swatch => ({ name, hex });
 
-/** Colori riusati in tutto il catalogo, così lo stesso nome ha sempre lo stesso colore. */
 export const C = {
   bianco: s("Bianco", "#f1efe8"),
   ecru: s("Écru", "#e7dfcc"),

@@ -1,13 +1,3 @@
-/**
- * E2E smoke runner per la UI Next.js.
- *
- * Avvia `bun run dev` (o usa un server già pronto con E2E_EXTERNAL_SERVER=1),
- * poi guida il browser Ardia dalla sua CLI:
- *   ardia browse open http://127.0.0.1:3100
- *   ardia browse script e2e/ardia/<pagina>.js
- *
- * Richiede l'app Ardia e il comando `ardia` nel PATH; i test girano sul Mac che ha Ardia aperto.
- */
 import { spawn, spawnSync, type ChildProcess, type SpawnSyncReturns } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -33,7 +23,6 @@ function ardia(args: string[]): SpawnSyncReturns<string> {
     cwd: ROOT,
     encoding: "utf8",
     env: process.env,
-    // I comandi installati su Windows sono .cmd e hanno bisogno della shell.
     shell: isWindows,
   });
 }

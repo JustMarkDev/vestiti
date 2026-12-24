@@ -14,7 +14,6 @@ import type { ShopKey } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
 
-/** Sezione della guida alla qualità più vicina a ogni tipologia. */
 const GUIDE_OF: Record<string, string> = {
   tshirt: "tshirt",
   canotta: "tshirt",
@@ -78,7 +77,6 @@ export default async function ItemPage({ params }: { params: Promise<{ slug: str
   const care = item.care ? CARE[item.care] : null;
   const month = currentMonth();
 
-  // negozi in cui esiste davvero un prodotto di questa tipologia
   const retailers = new Map<ShopKey, { n: number; min: number }>();
   for (const p of products) {
     const r = retailers.get(p.retailer) ?? { n: 0, min: Infinity };

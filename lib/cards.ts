@@ -3,7 +3,6 @@ import { budgetOf } from "./data/budgets.ts";
 import { ITEM_BY_SLUG } from "./data/index.ts";
 import type { Attrs, Axis, GroupKey, Item, Product, Tier, UserState } from "./types.ts";
 
-/** Tutto ciò che serve a disegnare una card e a cambiare variante, colore e prodotto senza ricaricare la pagina. */
 export type CardData = {
   slug: string;
   name: string;
@@ -14,9 +13,7 @@ export type CardData = {
   colorPlan?: string;
   axes: Axis[];
   preferred?: Attrs;
-  /** budget massimo in uso (scelto da te o predefinito) */
   budget: number;
-  /** budget predefinito per questa tipologia */
   defaultBudget: number;
   products: Product[];
   alt: { slug: string; name: string }[];
