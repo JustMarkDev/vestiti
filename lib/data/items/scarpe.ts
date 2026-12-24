@@ -1,6 +1,6 @@
 import type { Item } from "../../types.ts";
 import { C } from "../palette.ts";
-import { ALL, COLD, MID, WARM, item } from "./_h.ts";
+import { ALL, COLD, MID, item } from "./_h.ts";
 
 const PROVA = "Prova nel pomeriggio (il piede si gonfia): 8–10 mm davanti alla punta e tallone fermo che non esce.";
 

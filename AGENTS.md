@@ -8,6 +8,12 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
+## Checks
+
+- `vp install` after pulling changes.
+- `vp check --fix` formats, lints, type-checks and applies safe fixes.
+- Before finishing run `vpr check`, `vpr test` and `vpr build`.
+
 ## Commenti
 
 Non aggiungere commenti nel codice. Niente commenti esplicativi, TODO o note inline; lascia solo direttive tecniche indispensabili già presenti.

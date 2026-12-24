@@ -1,6 +1,6 @@
 import type { Item } from "../../types.ts";
 import { C } from "../palette.ts";
-import { ALL, COLD, WARM, item } from "./_h.ts";
+import { ALL, COLD, item } from "./_h.ts";
 
 export const INTIMO: Item[] = [
   item({
