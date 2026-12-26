@@ -1,5 +1,8 @@
 import { expect, test } from "bun:test";
+import { productsOf } from "./catalog.ts";
+import { budgetOf } from "./data/budgets.ts";
 import { CARE, GROUPS, ITEMS, ITEM_BY_SLUG } from "./data/index.ts";
+import { axisValues, colorFamilies, resolve } from "./variants.ts";
 
 const ok = (cond: unknown, message: string) => {
   if (!cond) throw new Error(message);
@@ -13,7 +16,7 @@ test("riferimenti validi (abbinamenti, alternative, negozi, cura, gruppo)", () =
   const groups = new Set(GROUPS.map((g) => g.key));
   for (const i of ITEMS) {
     for (const s of [...(i.pairs ?? []), ...(i.alt ?? [])]) ok(ITEM_BY_SLUG[s], `${i.slug} → ${s} non esiste`);
-    if (i.care) ok(CARE[i.care], `${i.slug}: cura ${i.care} sconosciuta`);
+    ok(CARE[i.care], `${i.slug}: cura ${i.care} sconosciuta`);
     ok(groups.has(i.group), `${i.slug}: gruppo ${i.group}`);
   }
 });
@@ -38,8 +41,7 @@ test("ogni gruppo ha almeno un capo", () => {
     );
 });
 
-test("ogni tipologia ha almeno un prodotto vero con foto e link, solo uomo o unisex", async () => {
-  const { productsOf } = await import("./catalog.ts");
+test("ogni tipologia ha almeno un prodotto vero con foto e link, solo uomo o unisex", () => {
   for (const i of ITEMS) {
     const list = productsOf(i.slug);
     ok(list.length > 0, `${i.slug}: nessun prodotto`);
@@ -52,18 +54,17 @@ test("ogni tipologia ha almeno un prodotto vero con foto e link, solo uomo o uni
   }
 });
 
-test("budget: coerente col tipo di capo", async () => {
-  const { budgetOf } = await import("./data/budgets.ts");
-  const b = (s: string) => budgetOf(s, ITEM_BY_SLUG[s].group);
-  expect(b("tshirt")).toBeLessThanOrEqual(30);
-  expect(b("cappotto")).toBeGreaterThan(100);
-  expect(b("cappotto")).toBeLessThanOrEqual(250);
-  for (const i of ITEMS) expect(budgetOf(i.slug, i.group)).toBeLessThanOrEqual(250);
+test("budget: coerente col tipo di capo", () => {
+  expect(budgetOf("tshirt")).toBeLessThanOrEqual(30);
+  expect(budgetOf("cappotto")).toBeGreaterThan(100);
+  expect(budgetOf("cappotto")).toBeLessThanOrEqual(250);
+  for (const i of ITEMS) {
+    ok(Number.isFinite(budgetOf(i.slug)), `${i.slug}: budget mancante`);
+    expect(budgetOf(i.slug)).toBeLessThanOrEqual(250);
+  }
 });
 
-test("varianti: gli assi dichiarati dalla tipologia esistono sui prodotti, e le tipologie con più varianti sono una sola card", async () => {
-  const { productsOf } = await import("./catalog.ts");
-  const { axisValues } = await import("./variants.ts");
+test("varianti: gli assi dichiarati dalla tipologia esistono sui prodotti, e le tipologie con più varianti sono una sola card", () => {
   for (const i of ITEMS) {
     for (const axis of i.axes) {
       const vals = axisValues(productsOf(i.slug), axis);
@@ -76,9 +77,7 @@ test("varianti: gli assi dichiarati dalla tipologia esistono sui prodotti, e le 
   ok(!ITEM_BY_SLUG["tshirt-ml"], "la T-shirt a manica lunga non è una card separata");
 });
 
-test("risoluzione della variante: l'asse appena cambiato vince, gli altri si adattano", async () => {
-  const { productsOf } = await import("./catalog.ts");
-  const { resolve } = await import("./variants.ts");
+test("risoluzione della variante: l'asse appena cambiato vince, gli altri si adattano", () => {
   const item = ITEM_BY_SLUG["tshirt"];
   const list = productsOf("tshirt");
   const r = resolve(list, item.axes, { fit: "slim", sleeve: "lunga", neck: "girocollo" }, null, 30, "sleeve");
@@ -87,8 +86,7 @@ test("risoluzione della variante: l'asse appena cambiato vince, gli altri si ada
   expect(resolve(list, item.axes, {}, any, 30)?.family).toBe(any);
 });
 
-test("nessuna foto con persone: Uniqlo solo immagini senza modello (principali o «sub» filtrate), Zara solo -e1", async () => {
-  const { productsOf } = await import("./catalog.ts");
+test("nessuna foto con persone: Uniqlo solo immagini senza modello (principali o «sub» filtrate), Zara solo -e1", () => {
   for (const i of ITEMS) {
     for (const p of productsOf(i.slug)) {
       for (const c of p.colors) {
@@ -99,9 +97,7 @@ test("nessuna foto con persone: Uniqlo solo immagini senza modello (principali o
   }
 });
 
-test("i colori mostrati sono solo quelli della variante scelta e sceglierne uno non cambia la variante", async () => {
-  const { productsOf } = await import("./catalog.ts");
-  const { resolve, colorFamilies } = await import("./variants.ts");
+test("i colori mostrati sono solo quelli della variante scelta e sceglierne uno non cambia la variante", () => {
   for (const slug of ["tshirt", "camicia", "jeans", "maglione"]) {
     const item = ITEM_BY_SLUG[slug];
     const list = productsOf(slug);
@@ -119,4 +115,9 @@ test("i colori mostrati sono solo quelli della variante scelta e sceglierne uno 
   }
   const t = ITEM_BY_SLUG["tshirt"];
   ok(colorFamilies(productsOf("tshirt"), t.axes, t.preferred!).length >= 2, "T-shirt consigliata: più colori");
+});
+
+test("nomi prototipo non esistono come slug", () => {
+  expect(ITEM_BY_SLUG["constructor"]).toBeUndefined();
+  expect(ITEM_BY_SLUG["toString"]).toBeUndefined();
 });

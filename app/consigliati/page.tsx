@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import RecommendedView from "@/components/RecommendedView";
+import { RecommendedMeter } from "@/components/ui";
 import { GROUPS } from "@/lib/data/index";
 import { eur } from "@/lib/plan";
 import { loadAll } from "@/lib/server-data";
@@ -10,7 +11,6 @@ export const dynamic = "force-dynamic";
 export default function RecommendedPage() {
   const { cards, summary } = loadAll();
   const r = summary.recommended;
-  const pct = r.pieces ? Math.round((r.ownedPieces / r.pieces) * 100) : 0;
   return (
     <div>
       <p className="label mb-3">Consigliati per te</p>
@@ -31,16 +31,7 @@ export default function RecommendedPage() {
             {r.ownedPieces}
             <span className="text-muted">/{r.pieces}</span>
           </p>
-          <div
-            className="meter mt-4"
-            role="progressbar"
-            aria-valuenow={pct}
-            aria-valuemin={0}
-            aria-valuemax={100}
-            aria-label="Avanzamento"
-          >
-            <i style={{ width: `${Math.max(pct, 2)}%` }} />
-          </div>
+          <RecommendedMeter pieces={r.pieces} ownedPieces={r.ownedPieces} label="Avanzamento" className="mt-4" />
         </div>
         <div>
           <p className="label">Per completarli</p>

@@ -18,7 +18,6 @@ const item = (
   qty,
   axes,
   tagline: `${slug} tagline`,
-  colors: [],
   preferred,
   seasons: ["estate"],
   buyMonths: [1],
@@ -28,6 +27,7 @@ const item = (
   specs: [],
   construction: [],
   redFlags: [],
+  care: "jersey-cotone",
 });
 
 const color = (name: string): ProductColor => ({
@@ -141,10 +141,6 @@ test("wantedAttrs unisce le preferenze alla variante scelta, senza mutare gli in
       expect(out).toEqual(variant ? { ...preferred, ...variant } : preferred);
       expect(preferred).toEqual(preferredBefore);
       if (variant && variantBefore) expect(variant).toEqual(variantBefore);
-      for (const a of Object.keys(variant ?? {}) as Axis[]) expect(out[a]).toBe(variant![a]);
-      for (const a of Object.keys(preferred) as Axis[]) {
-        if (!variant || variant[a] === undefined) expect(out[a]).toBe(preferred[a]);
-      }
     }),
   );
 });

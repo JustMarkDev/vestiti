@@ -13,11 +13,11 @@ import { AXIS_LABEL, DISLIKE_REASONS, valueLabel, type Axis } from "@/lib/types"
 
 export default function ItemCard({
   card,
-  index = 0,
+  index,
   onTouch,
 }: {
   card: CardData;
-  index?: number;
+  index: number;
   onTouch?: (slug: string) => void;
 }) {
   const it = useItemState(card.state);
@@ -125,7 +125,7 @@ export default function ItemCard({
               <PriceBlock price={r.product.price} was={r.product.was} budget={card.budget} />
               <Swatches families={sel.families} value={r.family} onChange={sel.setFamily} max={9} />
               <p className="text-xs text-muted">
-                {SHOPS[r.product.retailer]?.name ?? r.product.retailer} ·{" "}
+                {SHOPS[r.product.retailer].name} ·{" "}
                 <a
                   href={r.product.url}
                   target="_blank"
@@ -168,7 +168,7 @@ export default function ItemCard({
               type="button"
               aria-pressed={owned}
               onClick={() => change(owned ? "none" : "owned")}
-              className="btn btn-good flex-col gap-0.5 py-2 text-[11px]"
+              className="btn flex-col gap-0.5 py-2 text-[11px]"
               style={{ minHeight: 52 }}
             >
               <Icon name="check" size={17} />
@@ -177,7 +177,7 @@ export default function ItemCard({
             <button
               type="button"
               onClick={() => change("disliked")}
-              className="btn btn-bad flex-col gap-0.5 py-2 text-[11px]"
+              className="btn flex-col gap-0.5 py-2 text-[11px]"
               style={{ minHeight: 52 }}
             >
               <Icon name="x" size={17} />

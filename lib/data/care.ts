@@ -1,14 +1,13 @@
 import type { CareKey } from "../types.ts";
 
 export type CareSymbols = {
-  wash: "mano" | 30 | 40 | 60 | "no";
-  bleach: "no" | "ossigeno";
-  dry: "stendi" | "piano" | "bassa" | "no";
+  wash: "mano" | 30 | 40 | "no";
+  dry: "stendi" | "piano" | "bassa";
   iron: "no" | 1 | 2 | 3;
   dryclean: "si" | "no" | "delicato";
 };
 
-export type CareProfile = {
+type CareProfile = {
   title: string;
   symbols: CareSymbols;
   steps: string[];
@@ -27,7 +26,7 @@ const p = (title: string, symbols: CareSymbols, frequency: string, steps: string
 export const CARE: Record<CareKey, CareProfile> = {
   "jersey-cotone": p(
     "Cotone jersey (T-shirt, henley, pigiama)",
-    { wash: 40, bleach: "no", dry: "bassa", iron: 2, dryclean: "no" },
+    { wash: 40, dry: "bassa", iron: 2, dryclean: "no" },
     "Dopo ogni uso (a contatto con la pelle)",
     [
       "30–40 °C, sul rovescio, colori separati (i bianchi con i bianchi).",
@@ -43,7 +42,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   "camicia-cotone": p(
     "Camicia di cotone (Oxford, popeline)",
-    { wash: 40, bleach: "no", dry: "stendi", iron: 3, dryclean: "no" },
+    { wash: 40, dry: "stendi", iron: 3, dryclean: "no" },
     "Ogni 1–2 usi",
     [
       "40 °C ciclo delicato, bottoni chiusi, colletto steccato prima di lavare.",
@@ -57,31 +56,9 @@ export const CARE: Record<CareKey, CareProfile> = {
       "Ammorbidente: ammorbidisce ma rovina la mano del tessuto",
     ],
   ),
-  lino: p(
-    "Lino (camicie, pantaloni)",
-    { wash: 40, bleach: "no", dry: "stendi", iron: 3, dryclean: "no" },
-    "Ogni 2–3 usi",
-    [
-      "30–40 °C ciclo delicato, da solo o con tessuti simili.",
-      "Il lino migliora con i lavaggi: diventa più morbido, non si rovina.",
-      "Stendi senza strizzare; stira da umido a temperatura alta, oppure accetta la stropicciatura (è parte del carattere).",
-    ],
-    ["Asciugatrice (indurisce e crea pieghe fisse)", "Candeggina clorata", "Stirare a secco su colori scuri (lucido)"],
-  ),
-  flanella: p(
-    "Flanella di cotone (overshirt, camicie pesanti)",
-    { wash: 40, bleach: "no", dry: "piano", iron: 2, dryclean: "no" },
-    "Ogni 3–4 usi",
-    [
-      "30–40 °C ciclo delicato, sul rovescio per ridurre il pilling.",
-      "Prima lavata da sola: i quadri scuri possono stingere.",
-      "Asciuga in piano o appesa; stira a temperatura media senza schiacciare la garzatura.",
-    ],
-    ["Centrifuga alta (feltra la garzatura)", "Asciugatrice calda", "Ammorbidente (toglie calore e traspirazione)"],
-  ),
   denim: p(
     "Denim (jeans, giacca, camicia)",
-    { wash: 30, bleach: "no", dry: "stendi", iron: 3, dryclean: "no" },
+    { wash: 30, dry: "stendi", iron: 3, dryclean: "no" },
     "Poco: ogni 8–10 usi o quando serve",
     [
       "Rovescio, 30 °C, detersivo per scuri o delicato, ciclo breve.",
@@ -93,7 +70,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   "cotone-twill": p(
     "Cotone twill (chino, bermuda)",
-    { wash: 40, bleach: "no", dry: "stendi", iron: 3, dryclean: "no" },
+    { wash: 40, dry: "stendi", iron: 3, dryclean: "no" },
     "Ogni 3–4 usi",
     [
       "40 °C ciclo normale, sul rovescio.",
@@ -103,20 +80,9 @@ export const CARE: Record<CareKey, CareProfile> = {
     ],
     ["Asciugatrice calda (ritiro in lunghezza)", "Tasche piene in lavatrice (segni)"],
   ),
-  "maglia-cotone": p(
-    "Maglia di cotone",
-    { wash: 30, bleach: "no", dry: "piano", iron: 1, dryclean: "no" },
-    "Ogni 2–3 usi",
-    [
-      "30 °C ciclo delicato, sul rovescio, in retina.",
-      "Asciuga in piano sopra un asciugamano: appesa si allunga.",
-      "Stiro a temperatura bassa e con panno, o solo vapore a distanza.",
-    ],
-    ["Appenderla bagnata", "Asciugatrice (si infeltrisce e si accorcia)"],
-  ),
   merino: p(
     "Lana merino (maglioni, calze, sciarpe, berretto)",
-    { wash: 30, bleach: "no", dry: "piano", iron: 1, dryclean: "no" },
+    { wash: 30, dry: "piano", iron: 1, dryclean: "no" },
     "Ogni 4–6 usi: la lana non trattiene gli odori",
     [
       "Ciclo lana o a mano, 30 °C, sul rovescio e in retina; detersivo specifico per lana.",
@@ -131,21 +97,9 @@ export const CARE: Record<CareKey, CareProfile> = {
       "Appenderlo bagnato",
     ],
   ),
-  cashmere: p(
-    "Cashmere",
-    { wash: "mano", bleach: "no", dry: "piano", iron: 1, dryclean: "delicato" },
-    "Raramente: ogni 5–8 usi, lascia riposare 24 ore tra un uso e l'altro",
-    [
-      "A mano in acqua fredda o tiepida (max 30 °C) con shampoo o detersivo per lana.",
-      "Non strizzare: premi tra due asciugamani, poi asciuga in piano all'ombra.",
-      "Il pilling iniziale è normale (fibre corte): rimuovilo con un pettine in cashmere, senza strappare.",
-      "Conserva piegato con cedro o lavanda; protezione dalle tarme.",
-    ],
-    ["Ammorbidente", "Strizzare o torcere", "Asciugatrice, termosifone, sole diretto"],
-  ),
   felpa: p(
     "Felpa e hoodie",
-    { wash: 40, bleach: "no", dry: "bassa", iron: 1, dryclean: "no" },
+    { wash: 40, dry: "bassa", iron: 1, dryclean: "no" },
     "Ogni 3–5 usi",
     [
       "30–40 °C sul rovescio, cerniere chiuse, cordini fuori dalla lavatrice o legati.",
@@ -160,7 +114,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   piumino: p(
     "Piumino (piuma vera)",
-    { wash: 30, bleach: "no", dry: "bassa", iron: "no", dryclean: "no" },
+    { wash: 30, dry: "bassa", iron: "no", dryclean: "no" },
     "Una volta l'anno, a fine stagione, o quando è sporco",
     [
       "Controlla l'etichetta. In genere 30 °C ciclo delicato con detersivo specifico per piumini (o neutro), due risciacqui.",
@@ -177,7 +131,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   guscio: p(
     "Guscio impermeabile (membrana + DWR)",
-    { wash: 30, bleach: "no", dry: "bassa", iron: "no", dryclean: "no" },
+    { wash: 30, dry: "bassa", iron: "no", dryclean: "no" },
     "Quando è sporco (lo sporco riduce la traspirabilità)",
     [
       "30–40 °C con detersivo per capi tecnici, cerniere chiuse, un risciacquo in più.",
@@ -189,7 +143,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   trench: p(
     "Trench e giacche in gabardine",
-    { wash: 30, bleach: "no", dry: "stendi", iron: 2, dryclean: "si" },
+    { wash: 30, dry: "stendi", iron: 2, dryclean: "si" },
     "1–2 volte a stagione o quando serve",
     [
       "Segui l'etichetta: molti trench economici in cotone/poliestere si lavano a 30 °C delicato, altri solo a secco.",
@@ -201,7 +155,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   "lana-sartoriale": p(
     "Lana sartoriale (cappotto, blazer, pantaloni di lana)",
-    { wash: "no", bleach: "no", dry: "stendi", iron: 2, dryclean: "si" },
+    { wash: "no", dry: "stendi", iron: 2, dryclean: "si" },
     "Lavasecco 1–2 volte a stagione al massimo; il resto è manutenzione",
     [
       "Spazzola a setole naturali dopo l'uso: toglie polvere che a lungo andare consuma la fibra.",
@@ -217,7 +171,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   "pelle-liscia": p(
     "Scarpe in pelle liscia (mocassini, derby, chelsea)",
-    { wash: "no", bleach: "no", dry: "piano", iron: "no", dryclean: "no" },
+    { wash: "no", dry: "piano", iron: "no", dryclean: "no" },
     "Spazzola ad ogni uso, crema ogni ~2 mesi",
     [
       "Appena le togli: tendiscarpe in legno (assorbe l'umidità e tiene la forma).",
@@ -234,7 +188,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   suede: p(
     "Scarpe in suede/camoscio",
-    { wash: "no", bleach: "no", dry: "piano", iron: "no", dryclean: "no" },
+    { wash: "no", dry: "piano", iron: "no", dryclean: "no" },
     "Spazzola dopo ogni uso, spray protettivo a inizio stagione",
     [
       "Spazzola con setole di gomma o crêpe, sempre nel verso del pelo.",
@@ -246,7 +200,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   "sneaker-pelle": p(
     "Sneaker in pelle",
-    { wash: "no", bleach: "no", dry: "piano", iron: "no", dryclean: "no" },
+    { wash: "no", dry: "piano", iron: "no", dryclean: "no" },
     "Pulizia leggera ogni settimana",
     [
       "Panno umido con sapone neutro sulla tomaia; spazzolino per suola e cuciture.",
@@ -258,7 +212,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   running: p(
     "Scarpe da running",
-    { wash: "no", bleach: "no", dry: "piano", iron: "no", dryclean: "no" },
+    { wash: "no", dry: "piano", iron: "no", dryclean: "no" },
     "Dopo ogni uscita sporca",
     [
       "Spazzola il fango asciutto, poi spugna e acqua tiepida con poco sapone.",
@@ -270,7 +224,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   sandali: p(
     "Sandali, ciabatte e scarpe estive",
-    { wash: 30, bleach: "no", dry: "piano", iron: "no", dryclean: "no" },
+    { wash: 30, dry: "piano", iron: "no", dryclean: "no" },
     "Quando servono",
     [
       "Pelle: panno umido e crema neutra a fine stagione. Gomma/EVA: acqua e sapone.",
@@ -280,7 +234,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   calze: p(
     "Calze e intimo",
-    { wash: 40, bleach: "no", dry: "bassa", iron: "no", dryclean: "no" },
+    { wash: 40, dry: "bassa", iron: "no", dryclean: "no" },
     "Dopo ogni uso",
     [
       "40 °C in retina (calze) per non perderle e per evitare fili tirati; merino a 30 °C.",
@@ -291,7 +245,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   "pelle-accessori": p(
     "Accessori in pelle (cinture, portafogli, borse, guanti)",
-    { wash: "no", bleach: "no", dry: "piano", iron: "no", dryclean: "no" },
+    { wash: "no", dry: "piano", iron: "no", dryclean: "no" },
     "Crema due volte l'anno",
     [
       "Panno morbido asciutto per la polvere; crema neutra per pelle due volte l'anno.",
@@ -306,7 +260,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   zaino: p(
     "Zaino e borse in nylon",
-    { wash: "mano", bleach: "no", dry: "stendi", iron: "no", dryclean: "no" },
+    { wash: "mano", dry: "stendi", iron: "no", dryclean: "no" },
     "Quando serve",
     [
       "Svuota, scuoti, passa un panno umido; sporco ostinato: spugna con sapone neutro in acqua tiepida.",
@@ -317,7 +271,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   occhiali: p(
     "Occhiali da sole",
-    { wash: "mano", bleach: "no", dry: "stendi", iron: "no", dryclean: "no" },
+    { wash: "mano", dry: "stendi", iron: "no", dryclean: "no" },
     "Pulizia a ogni uso",
     [
       "Acqua tiepida e sapone neutro, asciuga con panno in microfibra.",
@@ -331,7 +285,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   metalli: p(
     "Gioielli e orologio",
-    { wash: "mano", bleach: "no", dry: "stendi", iron: "no", dryclean: "no" },
+    { wash: "mano", dry: "stendi", iron: "no", dryclean: "no" },
     "Pulizia mensile",
     [
       "Acciaio 316L: acqua e sapone neutro, asciuga. Argento 925: panno apposito contro l'ossidazione.",
@@ -342,7 +296,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   ombrello: p(
     "Ombrello",
-    { wash: "mano", bleach: "no", dry: "stendi", iron: "no", dryclean: "no" },
+    { wash: "mano", dry: "stendi", iron: "no", dryclean: "no" },
     "Dopo ogni uso bagnato",
     [
       "Aprilo a metà per asciugare lontano dal calore; riponi solo quando è asciutto.",
@@ -352,7 +306,7 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   costume: p(
     "Costume e bermuda da mare",
-    { wash: 30, bleach: "no", dry: "stendi", iron: "no", dryclean: "no" },
+    { wash: 30, dry: "stendi", iron: "no", dryclean: "no" },
     "Sciacqua dopo ogni bagno",
     [
       "Sciacqua subito in acqua dolce: cloro e sale consumano l'elastan.",
@@ -362,12 +316,56 @@ export const CARE: Record<CareKey, CareProfile> = {
   ),
   "guanti-pelle": p(
     "Guanti",
-    { wash: "no", bleach: "no", dry: "piano", iron: "no", dryclean: "delicato" },
+    { wash: "no", dry: "piano", iron: "no", dryclean: "delicato" },
     "Una volta a stagione",
     [
       "Pelle: crema neutra e panno morbido; se bagnati lasciali asciugare a temperatura ambiente, mai su termosifone.",
       "Lana/pile: segui il profilo lana (30 °C delicato, asciuga in piano).",
     ],
     ["Termosifone e phon", "Strizzare i guanti di pelle"],
+  ),
+  pile: p(
+    "Pile in poliestere (strato intermedio)",
+    { wash: 30, dry: "piano", iron: "no", dryclean: "no" },
+    "Ogni 3–5 usi, o quando è sporco",
+    [
+      "30 °C in lavatrice, ciclo delicato o in retina, sul rovescio.",
+      "Niente ammorbidente: riduce l'assorbenza e favorisce il pilling.",
+      "Asciuga in piano o all'aria, lontano da fonti di calore; non stirare.",
+    ],
+    ["Ammorbidente", "Asciugatrice ad alta temperatura", "Ammucchiarlo bagnato"],
+  ),
+  cappellino: p(
+    "Cappellino in cotone (twill)",
+    { wash: 30, dry: "stendi", iron: 2, dryclean: "no" },
+    "Quando si sporca",
+    [
+      "30 °C a mano o ciclo delicato, solo se serve.",
+      "Non strizzare la visiera: lascia asciugare in forma all'aria.",
+      "Stira solo il tessuto, mai la visiera rigida.",
+    ],
+    ["Candeggina", "Asciugatrice (deforma la visiera)", "Sole diretto prolungato"],
+  ),
+  cappello: p(
+    "Cappelli in lana feltro, paglia o cotone cerato",
+    { wash: "no", dry: "stendi", iron: 2, dryclean: "delicato" },
+    "Spazzola dopo l'uso, pulizia a fine stagione",
+    [
+      "Lana feltro: spazzola a pelo e vapore leggero, senza bagnarla.",
+      "Paglia: panno umido e asciugatura all'ombra.",
+      "Cotone cerato: panno umido, mai lavatrice.",
+    ],
+    ["Lavatrice e ammollo", "Asciugatrice e termosifone", "Strizzare o piegare bagnato"],
+  ),
+  seta: p(
+    "Seta e foulard",
+    { wash: "mano", dry: "piano", iron: 1, dryclean: "delicato" },
+    "Ogni 2–3 usi, o a fine stagione",
+    [
+      "A mano in acqua fredda con sapone neutro, senza lasciare in ammollo.",
+      "Non strizzare: avvolgi in un asciugamano e asciuga in piano all'ombra.",
+      "Stira a bassa temperatura sul rovescio, con panno.",
+    ],
+    ["Candeggina", "Asciugatrice e sole diretto", "Profumo o lacca a contatto"],
   ),
 };

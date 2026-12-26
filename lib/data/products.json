@@ -15,13 +15,10 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/476225/chip/goods_09_476225_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/476225/item/goods_09_476225_3x4.jpg"
       }
     ],
     "composition": "Corpo: 67% Poliestere, 33% Cotone/ Tessuto Tasca: Esterno: 100% Cotone/ Tessuto Tasca: Interno: 67% Poliestere, 33% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -41,13 +38,10 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/478680/chip/goods_09_478680_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/478680/item/goods_09_478680_3x4.jpg"
       }
     ],
     "composition": "Corpo: 66% Cotone, 32% Poliestere, 2% Elastan/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -67,13 +61,10 @@
       {
         "name": "Blu Navy",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/463887/chip/goods_69_463887_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/463887/item/goods_69_463887_3x4.jpg"
       }
     ],
     "composition": "Corpo: 66% Cotone, 34% Lino/ Tessuto Tasca: 80% Poliestere, 20% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -97,8 +88,6 @@
       }
     ],
     "composition": "Corpo: 100% Cotone/ Tessuto Tasca: 100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -142,8 +131,6 @@
       }
     ],
     "composition": "Corpo: 34% Elastomultiestere, 34% Elastomultiestere - Fibra Riciclata, 32% Poliestere/ Tessuto Tasca: 100% Poliestere",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -238,7 +225,7 @@
     "url": "https://www.zara.com/it/it/bermuda-regular-fit-comfort-p00347891.html",
     "price": 29.95,
     "item": "bermuda",
-    "attrs": { "fit": "loose" },
+    "attrs": { "fit": "regular" },
     "materials": [],
     "pattern": "tinta-unita",
     "gender": "uomo",
@@ -259,7 +246,7 @@
     "url": "https://www.zara.com/it/it/bermuda-regular-fit-seersucker-comfort-p04092352.html",
     "price": 29.95,
     "item": "bermuda",
-    "attrs": { "fit": "loose" },
+    "attrs": { "fit": "regular" },
     "materials": [],
     "pattern": "tinta-unita",
     "gender": "uomo",
@@ -750,19 +737,15 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486214/chip/goods_09_486214_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486214/item/goods_09_486214_3x4.jpg"
       },
       {
         "name": "Marrone",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486214/chip/goods_37_486214_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486214/item/goods_37_486214_3x4.jpg"
       }
     ],
     "composition": "78% Acrilica, 11% Poliammide, 10% Lana, 1% Elastan",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -781,19 +764,15 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486196/chip/goods_09_486196_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486196/item/goods_09_486196_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486196/chip/goods_64_486196_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486196/item/goods_64_486196_3x4.jpg"
       }
     ],
     "composition": "100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -854,85 +833,70 @@
       {
         "name": "Marrone Scuro",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/chip/goods_39_486755_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_39_486755_3x4.jpg"
       },
       {
         "name": "Bianco Sporco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/chip/goods_01_486755_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_01_486755_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/chip/goods_03_486755_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_03_486755_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/chip/goods_07_486755_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_07_486755_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/chip/goods_09_486755_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_09_486755_3x4.jpg"
       },
       {
         "name": "Rosa",
         "family": "rosa",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/chip/goods_10_486755_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_10_486755_3x4.jpg"
       },
       {
         "name": "Rosa",
         "family": "rosa",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/chip/goods_11_486755_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_11_486755_3x4.jpg"
       },
       {
         "name": "Bordeaux",
         "family": "rosso",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/chip/goods_19_486755_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_19_486755_3x4.jpg"
       },
       {
         "name": "Beige",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/chip/goods_31_486755_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_31_486755_3x4.jpg"
       },
       {
         "name": "Beige",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/chip/goods_32_486755_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_32_486755_3x4.jpg"
       },
       {
         "name": "Giallo",
         "family": "giallo",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/chip/goods_42_486755_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_42_486755_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/chip/goods_62_486755_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_62_486755_3x4.jpg"
       },
       {
         "name": "Blu Navy",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/chip/goods_69_486755_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486755/item/goods_69_486755_3x4.jpg"
       }
     ],
     "composition": "Corpo: 100% Cashmere/ Costa A Maglia: 95% Cashmere, 4% Poliammide, 1% Elastan",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -1063,8 +1027,6 @@
       }
     ],
     "composition": "[08Dark Gray] 71% Poliestere, 29% Elastomultiestere<br>[Altri colori] 72% Poliestere, 28% Elastomultiestere",
-    "washing": "Lavare delicatamente a temperatura non oltre i 30 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -1314,61 +1276,50 @@
       {
         "name": "Verde Scuro",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/chip/goods_58_481610_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/item/goods_58_481610_3x4.jpg"
       },
       {
         "name": "Bianco Sporco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/chip/goods_01_481610_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/item/goods_01_481610_3x4.jpg"
       },
       {
         "name": "Grigio Scuro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/chip/goods_08_481610_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/item/goods_08_481610_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/chip/goods_09_481610_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/item/goods_09_481610_3x4.jpg"
       },
       {
         "name": "Rosa",
         "family": "rosa",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/chip/goods_10_481610_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/item/goods_10_481610_3x4.jpg"
       },
       {
         "name": "Rosso",
         "family": "rosso",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/chip/goods_14_481610_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/item/goods_14_481610_3x4.jpg"
       },
       {
         "name": "Beige",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/chip/goods_32_481610_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/item/goods_32_481610_3x4.jpg"
       },
       {
         "name": "Verde Scuro",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/chip/goods_59_481610_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/item/goods_59_481610_3x4.jpg"
       },
       {
         "name": "Viola",
         "family": "viola",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/chip/goods_75_481610_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481610/item/goods_75_481610_3x4.jpg"
       }
     ],
     "composition": "Tessuto Esterno: 100% Poliammide - Fibra Riciclata/ Fodera: 100% Poliestere/ Imbottitura: 100% Poliestere/ Tracolla: 100% Poliestere",
-    "washing": "Non lavare, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -1408,31 +1359,25 @@
       {
         "name": "Marrone Scuro",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486771/chip/goods_39_486771_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486771/item/goods_39_486771_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486771/chip/goods_09_486771_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486771/item/goods_09_486771_3x4.jpg"
       },
       {
         "name": "Beige",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486771/chip/goods_32_486771_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486771/item/goods_32_486771_3x4.jpg"
       },
       {
         "name": "Verde Scuro",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486771/chip/goods_59_486771_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486771/item/goods_59_486771_3x4.jpg"
       }
     ],
     "composition": "Tessuto Esterno: 100% Poliestere/ Fodera: 100% Poliestere/ Imbottitura: 100% Poliestere/ Tracolla: 100% Poliestere",
-    "washing": "Non lavare, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -1472,19 +1417,15 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488859/chip/goods_09_488859_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488859/item/goods_09_488859_3x4.jpg"
       },
       {
         "name": "Verde Oliva",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488859/chip/goods_57_488859_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488859/item/goods_57_488859_3x4.jpg"
       }
     ],
     "composition": "Tessuto Esterno: 100% Poliammide/ Fodera: 100% Poliestere/ Tracolla: 100% Poliestere",
-    "washing": "Non lavare, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -1524,19 +1465,15 @@
       {
         "name": "Verde Oliva",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488439/chip/goods_57_488439_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488439/item/goods_57_488439_3x4.jpg"
       },
       {
         "name": "Blu Navy",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488439/chip/goods_69_488439_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488439/item/goods_69_488439_3x4.jpg"
       }
     ],
     "composition": "Tessuto Esterno: 100% Cotone/ Fodera: Tessuto Della Tasca Interna: 100% Cotone/ Tracolla: 100% Poliestere",
-    "washing": "Non lavare, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -1702,306 +1639,254 @@
       {
         "name": "91",
         "family": "multi",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_91_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_91_482605_3x4.jpg"
       },
       {
         "name": "Bianco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_00_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_00_482605_3x4.jpg"
       },
       {
         "name": "Grigio Chiaro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_02_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_02_482605_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_03_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_03_482605_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_04_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_04_482605_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_05_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_05_482605_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_06_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_06_482605_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_07_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_07_482605_3x4.jpg"
       },
       {
         "name": "Grigio Scuro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_08_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_08_482605_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_09_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_09_482605_3x4.jpg"
       },
       {
         "name": "Rosa",
         "family": "rosa",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_10_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_10_482605_3x4.jpg"
       },
       {
         "name": "Rosa",
         "family": "rosa",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_11_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_11_482605_3x4.jpg"
       },
       {
         "name": "Rosso",
         "family": "rosso",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_15_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_15_482605_3x4.jpg"
       },
       {
         "name": "Rosso",
         "family": "rosso",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_16_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_16_482605_3x4.jpg"
       },
       {
         "name": "Bordeaux",
         "family": "rosso",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_18_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_18_482605_3x4.jpg"
       },
       {
         "name": "Arancione",
         "family": "arancio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_26_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_26_482605_3x4.jpg"
       },
       {
         "name": "Arancione Cscuro",
         "family": "arancio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_28_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_28_482605_3x4.jpg"
       },
       {
         "name": "Nude",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_30_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_30_482605_3x4.jpg"
       },
       {
         "name": "Beige",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_31_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_31_482605_3x4.jpg"
       },
       {
         "name": "Beige",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_32_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_32_482605_3x4.jpg"
       },
       {
         "name": "Khaki",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_33_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_33_482605_3x4.jpg"
       },
       {
         "name": "Marrone",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_34_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_34_482605_3x4.jpg"
       },
       {
         "name": "Marrone",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_36_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_36_482605_3x4.jpg"
       },
       {
         "name": "Marrone",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_37_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_37_482605_3x4.jpg"
       },
       {
         "name": "Marrone Scuro",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_38_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_38_482605_3x4.jpg"
       },
       {
         "name": "Giallo",
         "family": "giallo",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_41_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_41_482605_3x4.jpg"
       },
       {
         "name": "Giallo",
         "family": "giallo",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_47_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_47_482605_3x4.jpg"
       },
       {
         "name": "Verde Chiaro",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_50_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_50_482605_3x4.jpg"
       },
       {
         "name": "Verde",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_52_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_52_482605_3x4.jpg"
       },
       {
         "name": "Verde",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_54_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_54_482605_3x4.jpg"
       },
       {
         "name": "Verde",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_55_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_55_482605_3x4.jpg"
       },
       {
         "name": "Azzurro",
         "family": "azzurro",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_60_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_60_482605_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_62_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_62_482605_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_64_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_64_482605_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_65_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_65_482605_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_68_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_68_482605_3x4.jpg"
       },
       {
         "name": "Blu Navy",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_69_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_69_482605_3x4.jpg"
       },
       {
         "name": "Lilla",
         "family": "viola",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_70_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_70_482605_3x4.jpg"
       },
       {
         "name": "Viola",
         "family": "viola",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_71_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_71_482605_3x4.jpg"
       },
       {
         "name": "Viola",
         "family": "viola",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_76_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_76_482605_3x4.jpg"
       },
       {
         "name": "80",
         "family": "multi",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_80_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_80_482605_3x4.jpg"
       },
       {
         "name": "81",
         "family": "multi",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_81_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_81_482605_3x4.jpg"
       },
       {
         "name": "82",
         "family": "multi",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_82_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_82_482605_3x4.jpg"
       },
       {
         "name": "83",
         "family": "multi",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_83_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_83_482605_3x4.jpg"
       },
       {
         "name": "84",
         "family": "multi",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_84_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_84_482605_3x4.jpg"
       },
       {
         "name": "87",
         "family": "multi",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_87_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_87_482605_3x4.jpg"
       },
       {
         "name": "88",
         "family": "multi",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_88_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_88_482605_3x4.jpg"
       },
       {
         "name": "90",
         "family": "multi",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_90_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_90_482605_3x4.jpg"
       },
       {
         "name": "93",
         "family": "multi",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_93_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_93_482605_3x4.jpg"
       },
       {
         "name": "95",
         "family": "multi",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/chip/goods_95_482605_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482605/item/goods_95_482605_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -2020,18 +1905,14 @@
       {
         "name": "Grigio Scuro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/470960/chip/goods_08_470960_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/470960/item/goods_08_470960_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/470960/chip/goods_09_470960_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/470960/item/goods_09_470960_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -2050,48 +1931,39 @@
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/chip/goods_05_452029_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/item/goods_05_452029_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/chip/goods_09_452029_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/item/goods_09_452029_3x4.jpg"
       },
       {
         "name": "Rosso",
         "family": "rosso",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/chip/goods_15_452029_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/item/goods_15_452029_3x4.jpg"
       },
       {
         "name": "Nude",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/chip/goods_30_452029_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/item/goods_30_452029_3x4.jpg"
       },
       {
         "name": "Marrone",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/chip/goods_36_452029_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/item/goods_36_452029_3x4.jpg"
       },
       {
         "name": "Verde Scuro",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/chip/goods_58_452029_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/item/goods_58_452029_3x4.jpg"
       },
       {
         "name": "91",
         "family": "multi",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/chip/goods_91_452029_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/452029/item/goods_91_452029_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": false,
     "fetched": "2026-11-07"
   },
@@ -2110,18 +1982,14 @@
       {
         "name": "Bianco Sporco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/471951/chip/goods_01_471951_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/471951/item/goods_01_471951_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/471951/chip/goods_09_471951_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/471951/item/goods_09_471951_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -2140,12 +2008,9 @@
       {
         "name": "Bianco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481091/chip/goods_00_481091_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481091/item/goods_00_481091_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -2164,36 +2029,29 @@
       {
         "name": "Bianco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/457267/chip/goods_00_457267_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/457267/item/goods_00_457267_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/457267/chip/goods_03_457267_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/457267/item/goods_03_457267_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/457267/chip/goods_09_457267_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/457267/item/goods_09_457267_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/457267/chip/goods_66_457267_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/457267/item/goods_66_457267_3x4.jpg"
       },
       {
         "name": "Blu Navy",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/457267/chip/goods_69_457267_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/457267/item/goods_69_457267_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -2212,19 +2070,15 @@
       {
         "name": "Bianco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/492311/chip/goods_00_492311_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/492311/item/goods_00_492311_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/492311/chip/goods_09_492311_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/492311/item/goods_09_492311_3x4.jpg"
       }
     ],
     "composition": "37% Acrilica, 30% Poliammide, 22% Cotone, 6% Poliestere, 5% Elastan",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -2243,19 +2097,15 @@
       {
         "name": "Bianco Sporco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/493315/chip/goods_01_493315_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/493315/item/goods_01_493315_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/493315/chip/goods_09_493315_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/493315/item/goods_09_493315_3x4.jpg"
       }
     ],
     "composition": "67% Cotone, 31% Poliestere, 1% Poliammide, 1% Elastan",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": false,
     "fetched": "2026-11-07"
   },
@@ -2274,48 +2124,39 @@
       {
         "name": "Arancione",
         "family": "arancio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/chip/goods_25_462237_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/item/goods_25_462237_3x4.jpg"
       },
       {
         "name": "Bianco Sporco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/chip/goods_01_462237_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/item/goods_01_462237_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/chip/goods_04_462237_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/item/goods_04_462237_3x4.jpg"
       },
       {
         "name": "Grigio Scuro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/chip/goods_08_462237_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/item/goods_08_462237_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/chip/goods_09_462237_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/item/goods_09_462237_3x4.jpg"
       },
       {
         "name": "Verde Scuro",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/chip/goods_58_462237_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/item/goods_58_462237_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/chip/goods_68_462237_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462237/item/goods_68_462237_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -2334,19 +2175,15 @@
       {
         "name": "Grigio Scuro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486955/chip/goods_08_486955_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486955/item/goods_08_486955_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486955/chip/goods_09_486955_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486955/item/goods_09_486955_3x4.jpg"
       }
     ],
     "composition": "37% Acrilica, 24% Poliestere, 14% Poliammide, 12% Cotone, 12% Viscosa, 1% Elastan",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -2365,19 +2202,15 @@
       {
         "name": "Grigio Scuro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486951/chip/goods_08_486951_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486951/item/goods_08_486951_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486951/chip/goods_09_486951_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486951/item/goods_09_486951_3x4.jpg"
       }
     ],
     "composition": "48% Acrilica, 24% Poliestere, 23% Poliammide, 3% Lana, 2% Elastan",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": false,
     "fetched": "2026-11-07"
   },
@@ -2410,7 +2243,7 @@
     "price": 7.95,
     "item": "calze",
     "attrs": { "length": "medie" },
-    "materials": ["velluto"],
+    "materials": [],
     "pattern": "tinta-unita",
     "gender": "uomo",
     "colors": [
@@ -2431,7 +2264,7 @@
     "price": 8.95,
     "item": "calze",
     "attrs": { "length": "medie" },
-    "materials": ["velluto"],
+    "materials": [],
     "pattern": "tinta-unita",
     "gender": "uomo",
     "colors": [
@@ -2548,8 +2381,6 @@
       }
     ],
     "composition": "100% Lyocell",
-    "washing": "Lavare delicatamente a temperatura non oltre i 30 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -2569,13 +2400,10 @@
       {
         "name": "Bianco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/475718/chip/goods_00_475718_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/475718/item/goods_00_475718_3x4.jpg"
       }
     ],
     "composition": "60% Cotone, 40% Viscosa",
-    "washing": "Lavare delicatamente a temperatura non oltre i 30 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -2599,8 +2427,6 @@
       }
     ],
     "composition": "57% Viscosa, 43% Poliestere - Fibra Riciclata",
-    "washing": "Lavare delicatamente a temperatura non oltre i 30 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -2884,7 +2710,7 @@
     "url": "https://www.zara.com/it/it/camicia-regular-fit-comfort-p07545472.html",
     "price": 35.95,
     "item": "camicia",
-    "attrs": { "fit": "loose", "sleeve": "corta" },
+    "attrs": { "fit": "regular", "sleeve": "corta" },
     "materials": [],
     "pattern": "righe",
     "gender": "uomo",
@@ -2905,7 +2731,7 @@
     "url": "https://www.zara.com/it/it/camicia-regular-fit-comfort-p07545472.html",
     "price": 35.95,
     "item": "camicia",
-    "attrs": { "fit": "loose", "sleeve": "corta" },
+    "attrs": { "fit": "regular", "sleeve": "corta" },
     "materials": [],
     "pattern": "tinta-unita",
     "gender": "uomo",
@@ -2955,19 +2781,16 @@
       {
         "name": "Azzurro",
         "family": "azzurro",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/467492/chip/goods_60_467492_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/467492/item/goods_60_467492_3x4.jpg"
       },
       {
         "name": "Bianco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/467492/chip/goods_00_467492_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/467492/item/goods_00_467492_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/467492/chip/goods_09_467492_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/467492/item/goods_09_467492_3x4.jpg"
       },
       {
@@ -2977,8 +2800,6 @@
       }
     ],
     "composition": "100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -2997,13 +2818,10 @@
       {
         "name": "Giallo",
         "family": "giallo",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486578/chip/goods_41_486578_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486578/item/goods_41_486578_3x4.jpg"
       }
     ],
     "composition": "100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": false,
     "fetched": "2026-11-07"
   },
@@ -3022,13 +2840,10 @@
       {
         "name": "Bianco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479996/chip/goods_00_479996_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479996/item/goods_00_479996_3x4.jpg"
       }
     ],
     "composition": "60% Cotone, 40% Viscosa",
-    "washing": "Lavare delicatamente a temperatura non oltre i 30 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -3047,25 +2862,20 @@
       {
         "name": "Azzurro",
         "family": "azzurro",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/456590/chip/goods_60_456590_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/456590/item/goods_60_456590_3x4.jpg"
       },
       {
         "name": "Bianco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/456590/chip/goods_00_456590_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/456590/item/goods_00_456590_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/456590/chip/goods_09_456590_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/456590/item/goods_09_456590_3x4.jpg"
       }
     ],
     "composition": "100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -3084,13 +2894,10 @@
       {
         "name": "Grigio Chiaro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485693/chip/goods_02_485693_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485693/item/goods_02_485693_3x4.jpg"
       }
     ],
     "composition": "51% Poliestere, 49% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -3109,13 +2916,10 @@
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/478007/chip/goods_64_478007_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/478007/item/goods_64_478007_3x4.jpg"
       }
     ],
     "composition": "100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": false,
     "fetched": "2026-11-07"
   },
@@ -3365,13 +3169,10 @@
       {
         "name": "Marrone Scuro",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/457428/chip/goods_38_457428_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/457428/item/goods_38_457428_3x4.jpg"
       }
     ],
     "composition": "100% Lino",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -3494,7 +3295,7 @@
     "colors": [
       {
         "name": "Verdastro",
-        "family": "giallo",
+        "family": "verde",
         "image": "https://static.zara.net/assets/public/46b9/fb56/76604a9fabf5/e890af13bcdb/08491809514-e1/08491809514-e1.jpg?ts=1790692964545&w=750"
       }
     ],
@@ -3663,13 +3464,10 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/478306/chip/goods_09_478306_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/478306/item/goods_09_478306_3x4.jpg"
       }
     ],
     "composition": "90% Poliestere, 10% Elastan",
-    "washing": "Lavare a mano in acqua fredda, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -3688,13 +3486,10 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/478307/chip/goods_09_478307_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/478307/item/goods_09_478307_3x4.jpg"
       }
     ],
     "composition": "65% Cotone, 35% Poliestere",
-    "washing": "Lavare a mano in acqua fredda, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -3906,8 +3701,6 @@
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487842/sub/goods_487842_sub17_3x4.jpg"
       }
     ],
-    "washing": "Non lavare, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -4074,19 +3867,15 @@
       {
         "name": "Bianco Sporco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487005/chip/goods_01_487005_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487005/item/goods_01_487005_3x4.jpg"
       },
       {
         "name": "Marrone",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487005/chip/goods_34_487005_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487005/item/goods_34_487005_3x4.jpg"
       }
     ],
     "composition": "100% Cotone",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -4109,8 +3898,6 @@
       }
     ],
     "composition": "100% Lana",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -4133,8 +3920,6 @@
       }
     ],
     "composition": "63% Viscosa, 37% Poliestere - Fibra Riciclata",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": false,
     "fetched": "2026-11-07"
   },
@@ -4153,13 +3938,10 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/490457/chip/goods_09_490457_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/490457/item/goods_09_490457_3x4.jpg"
       }
     ],
     "composition": "40% Acrilica, 34% Poliestere, 26% Cotone",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -4393,8 +4175,6 @@
       }
     ],
     "composition": "Corpo: 98% Cotone, 2% Elastan/ Tessuto Tasca: Applicazione: 100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -4523,8 +4303,6 @@
       }
     ],
     "composition": "Corpo: 97% Cotone, 3% Elastan/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -4631,8 +4409,6 @@
       }
     ],
     "composition": "Corpo: 100% Cotone/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -4714,18 +4490,14 @@
       {
         "name": "Marrone Scuro",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481623/chip/goods_38_481623_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481623/item/goods_38_481623_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481623/chip/goods_09_481623_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481623/item/goods_09_481623_3x4.jpg"
       }
     ],
-    "washing": "-",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -4744,18 +4516,14 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/463729/chip/goods_09_463729_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/463729/item/goods_09_463729_3x4.jpg"
       },
       {
         "name": "Marrone Scuro",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/463729/chip/goods_38_463729_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/463729/item/goods_38_463729_3x4.jpg"
       }
     ],
-    "washing": "-",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -4774,19 +4542,15 @@
       {
         "name": "Marrone",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/470008/chip/goods_37_470008_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/470008/item/goods_37_470008_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/470008/chip/goods_09_470008_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/470008/item/goods_09_470008_3x4.jpg"
       }
     ],
     "composition": "Corpo: 60% Poliestere, 40% Gomma/ Fibbia: Cuoio Bovino/ Attacco Fibbia: Lato Esterno: Cuoio Bovino/ Lato Interno: Cuoio Bovino/ Punta: Cuoio Bovino",
-    "washing": "-",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -4805,18 +4569,14 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488047/chip/goods_09_488047_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488047/item/goods_09_488047_3x4.jpg"
       },
       {
         "name": "Marrone Scuro",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488047/chip/goods_38_488047_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488047/item/goods_38_488047_3x4.jpg"
       }
     ],
-    "washing": "-",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -5276,12 +5036,9 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486769/chip/goods_09_486769_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486769/item/goods_09_486769_3x4.jpg"
       }
     ],
-    "washing": "Non lavare, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -5493,8 +5250,6 @@
       }
     ],
     "composition": "Corpo: 100% Cotone/ Costa A Maglia: 84% Cotone, 16% Poliestere",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -5513,19 +5268,15 @@
       {
         "name": "Rosa",
         "family": "rosa",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/491119/chip/goods_10_491119_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/491119/item/goods_10_491119_3x4.jpg"
       },
       {
         "name": "Verde Oliva",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/491119/chip/goods_56_491119_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/491119/item/goods_56_491119_3x4.jpg"
       }
     ],
     "composition": "Corpo: 67% Poliestere, 33% Cotone/ Costa A Maglia: 82% Cotone, 18% Poliestere/ Tessuto Tasca: 100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -5716,8 +5467,6 @@
       }
     ],
     "composition": "Corpo: 100% Cotone/ Costa A Maglia: 84% Cotone, 16% Poliestere/ Fodera Cappuccio: 61% Cotone, 39% Poliestere",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -5736,19 +5485,16 @@
       {
         "name": "Grigio Scuro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/492225/chip/goods_08_492225_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/492225/item/goods_08_492225_3x4.jpg"
       },
       {
         "name": "Rosa",
         "family": "rosa",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/492225/chip/goods_10_492225_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/492225/item/goods_10_492225_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/492225/chip/goods_66_492225_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/492225/item/goods_66_492225_3x4.jpg"
       },
       {
@@ -5758,8 +5504,6 @@
       }
     ],
     "composition": "Corpo: 100% Cotone/ Costa A Maglia: 84% Cotone, 16% Poliestere",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -5908,8 +5652,6 @@
       }
     ],
     "composition": "Corpo: 67% Poliestere, 33% Cotone/ Costa A Maglia: 82% Cotone, 18% Poliestere/ Tessuto Tasca: 100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -6116,7 +5858,7 @@
     "colors": [
       {
         "name": "Pistacchio",
-        "family": "bianco",
+        "family": "verde",
         "image": "https://static.zara.net/assets/public/90a7/21c0/aec344f5a95f/e80441a7f432/01437331511-e1/01437331511-e1.jpg?ts=1789642574544&w=750"
       }
     ],
@@ -6311,8 +6053,6 @@
       }
     ],
     "composition": "[09 BLACK]Corpo: 95% Cotone, 4% Poliestere, 1% Elastan/ Interno Carré: 100% Cotone/ Collo: Lato Esterno: 100% Cotone<br>[68 BLUE]Corpo: 100% Cotone/ Interno Carré: 100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -6567,8 +6307,6 @@
       }
     ],
     "composition": "70% Poliestere - Fibra Riciclata, 30% Viscosa",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -6613,8 +6351,6 @@
       }
     ],
     "composition": "Corpo: 98% Cotone, 2% Elastan/ Collo: Lato Esterno: 100% Cotone/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -6659,8 +6395,6 @@
       }
     ],
     "composition": "Tessuto Esterno: 100% Cotone/ Imbottitura: 100% Poliestere/ Fodera: 100% Poliestere/ Tessuto Tasca: 100% Poliestere",
-    "washing": "Lavare a mano in acqua fredda, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -6684,8 +6418,6 @@
       }
     ],
     "composition": "Tessuto Esterno: 100% Poliammide/ Fodera: 100% Poliestere - Fibra Riciclata/ Tessuto Della Tasca Sul Petto: Tessuto della Tasca Laterale: 100% Poliestere/ Tessuto Della Tasca Interna: 100% Poliammide",
-    "washing": "Lavare a mano in acqua fredda, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -6746,7 +6478,6 @@
       {
         "name": "Verde Oliva",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487326/chip/goods_56_487326_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487326/item/goods_56_487326_3x4.jpg"
       },
       {
@@ -6756,8 +6487,6 @@
       }
     ],
     "composition": "Tessuto Esterno: 50% Poliestere - Fibra Riciclata, 25% Viscosa, 15% Poliestere, 10% Acrilica/ Fodera: 100% Poliestere/ Tessuto Tasca: 100% Poliestere",
-    "washing": "Non lavare, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -6780,8 +6509,6 @@
       }
     ],
     "composition": "Tessuto Esterno: 50% Poliestere - Fibra Riciclata, 25% Viscosa, 15% Poliestere, 10% Acrilica/ Fodera: 100% Poliestere/ Tessuto Tasca: 100% Poliestere/ Costa A Maglia: 98% Poliestere, 2% Elastan",
-    "washing": "Non lavare, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -6803,8 +6530,6 @@
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487689/sub/goods_487689_sub14_3x4.jpg"
       }
     ],
-    "washing": "Lavare a mano in acqua fredda, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -6949,73 +6674,60 @@
       {
         "name": "Bianco Sporco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/chip/goods_01_486210_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/item/goods_01_486210_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/chip/goods_05_486210_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/item/goods_05_486210_3x4.jpg"
       },
       {
         "name": "Grigio Scuro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/chip/goods_08_486210_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/item/goods_08_486210_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/chip/goods_09_486210_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/item/goods_09_486210_3x4.jpg"
       },
       {
         "name": "Rosso",
         "family": "rosso",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/chip/goods_15_486210_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/item/goods_15_486210_3x4.jpg"
       },
       {
         "name": "Beige",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/chip/goods_31_486210_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/item/goods_31_486210_3x4.jpg"
       },
       {
         "name": "Marrone Scuro",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/chip/goods_38_486210_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/item/goods_38_486210_3x4.jpg"
       },
       {
         "name": "Giallo",
         "family": "giallo",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/chip/goods_48_486210_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/item/goods_48_486210_3x4.jpg"
       },
       {
         "name": "Verde Oliva",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/chip/goods_57_486210_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/item/goods_57_486210_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/chip/goods_66_486210_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/item/goods_66_486210_3x4.jpg"
       },
       {
         "name": "Viola",
         "family": "viola",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/chip/goods_75_486210_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486210/item/goods_75_486210_3x4.jpg"
       }
     ],
     "composition": "75% Acrilica, 14% Poliammide, 10% Lana, 1% Elastan",
-    "washing": "Lavare delicatamente a temperatura non oltre i 30 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -7034,19 +6746,15 @@
       {
         "name": "Marrone Scuro",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486206/chip/goods_38_486206_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486206/item/goods_38_486206_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486206/chip/goods_09_486206_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486206/item/goods_09_486206_3x4.jpg"
       }
     ],
     "composition": "Tessuto Esterno: Corpo: 90% Poliestere, 10% Elastan/ Maglia: 100% Acrilica/ Applicazione: 100% Poliestere Rivestito in Poliuretano/ Fodera: 84% Poliestere, 16% Viscosa/ Polso: 100% Acrilica",
-    "washing": "Lavare a mano in acqua fredda, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -7065,13 +6773,10 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486207/chip/goods_09_486207_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486207/item/goods_09_486207_3x4.jpg"
       }
     ],
     "composition": "Dorso Della Mano: Lato Esterno: 88% Poliestere, 12% Elastan/ Lato Interno: 84% Poliestere, 16% Viscosa/ Palmo: 91% Poliestere, 9% Elastan/ Costa A Maglia: 98% Poliestere, 2% Elastan",
-    "washing": "Lavare a mano in acqua fredda, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -7090,19 +6795,15 @@
       {
         "name": "Verde Oliva",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488048/chip/goods_57_488048_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488048/item/goods_57_488048_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488048/chip/goods_09_488048_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488048/item/goods_09_488048_3x4.jpg"
       }
     ],
     "composition": "Tessuto Esterno: Boa: 100% Poliestere - Fibra Riciclata/ Dorso Della Mano: Tessuto: 100% Poliammide/ Palmo: Maglia: 91% Poliestere, 9% Elastan/ Fodera: 84% Poliestere, 16% Viscosa",
-    "washing": "Lavare a mano in acqua fredda, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -7251,8 +6952,6 @@
       }
     ],
     "composition": "Tessuto Esterno: 52% Poliammide, 48% Poliammide - Fibra Riciclata/ Fodera: 100% Poliestere/ Tessuto Tasca: 100% Poliestere",
-    "washing": "Lavare a mano in acqua fredda, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -7317,8 +7016,6 @@
       }
     ],
     "composition": "Lato Esterno: 50% Poliestere, 50% Poliestere - Fibra Riciclata/ Lato Interno: 100% Poliestere",
-    "washing": "Lavare a mano in acqua fredda, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -7362,8 +7059,6 @@
       }
     ],
     "composition": "96% Cotone, 4% Elastan",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": false,
     "fetched": "2026-11-07"
   },
@@ -7471,8 +7166,6 @@
       }
     ],
     "composition": "Corpo: 100% Cotone/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -7786,13 +7479,10 @@
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/492525/chip/goods_63_492525_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/492525/item/goods_63_492525_3x4.jpg"
       }
     ],
     "composition": "Corpo: 100% Cotone/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -7815,8 +7505,6 @@
       }
     ],
     "composition": "Corpo: 100% Cotone/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -7835,19 +7523,15 @@
       {
         "name": "Grigio Scuro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/493769/chip/goods_08_493769_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/493769/item/goods_08_493769_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/493769/chip/goods_62_493769_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/493769/item/goods_62_493769_3x4.jpg"
       }
     ],
     "composition": "Corpo: 82% Cotone, 9% Lyocell, 8% Elastomultiestere, 1% Elastan/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -8185,8 +7869,6 @@
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485744/sub/goods_485744_sub17_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -8209,8 +7891,6 @@
       }
     ],
     "composition": "Corpo: 86% Cotone, 14% Poliestere - Fibra Riciclata/ Tessuto Tasca: Esterno: 100% Cotone/ Tessuto Tasca: Interno: 86% Cotone, 14% Poliestere - Fibra Riciclata",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -8359,8 +8039,6 @@
       }
     ],
     "composition": "Corpo: 100% Cotone/ Costa A Maglia: 84% Cotone, 16% Poliestere/ Tessuto Tasca: 100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -8383,8 +8061,6 @@
       }
     ],
     "composition": "Corpo: 67% Poliestere, 33% Cotone/ Costa A Maglia: 82% Cotone, 18% Poliestere/ Tessuto Tasca: 100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -8532,8 +8208,6 @@
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487261/sub/goods_487261_sub14_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 30 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -8616,13 +8290,10 @@
       {
         "name": "Rosso",
         "family": "rosso",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/460938/chip/goods_17_460938_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/460938/item/goods_17_460938_3x4.jpg"
       }
     ],
     "composition": "100% Lana",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -8662,19 +8333,15 @@
       {
         "name": "Giallo",
         "family": "giallo",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486080/chip/goods_42_486080_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486080/item/goods_42_486080_3x4.jpg"
       },
       {
         "name": "Viola",
         "family": "viola",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486080/chip/goods_72_486080_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486080/item/goods_72_486080_3x4.jpg"
       }
     ],
     "composition": "57% Acrilica, 32% Poliestere - Fibra Riciclata, 8% Lana, 3% Elastan",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -8693,25 +8360,20 @@
       {
         "name": "Beige",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/491956/chip/goods_32_491956_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/491956/item/goods_32_491956_3x4.jpg"
       },
       {
         "name": "Marrone",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/491956/chip/goods_34_491956_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/491956/item/goods_34_491956_3x4.jpg"
       },
       {
         "name": "Giallo",
         "family": "giallo",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/491956/chip/goods_47_491956_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/491956/item/goods_47_491956_3x4.jpg"
       }
     ],
     "composition": "100% Lana",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -8734,8 +8396,6 @@
       }
     ],
     "composition": "100% Cotone",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -8758,8 +8418,6 @@
       }
     ],
     "composition": "39% Cotone, 34% Poliestere - Fibra Riciclata, 27% Viscosa",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": false,
     "fetched": "2026-11-07"
   },
@@ -8782,8 +8440,6 @@
       }
     ],
     "composition": "62% Acrilica, 30% Poliestere - Fibra Riciclata, 5% Lana, 3% Elastan",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -8806,8 +8462,6 @@
       }
     ],
     "composition": "100% Lana",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -8830,8 +8484,6 @@
       }
     ],
     "composition": "42% Cotone, 30% Poliestere - Fibra Riciclata, 28% Viscosa",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": false,
     "fetched": "2026-11-07"
   },
@@ -8854,8 +8506,6 @@
       }
     ],
     "composition": "100% Lana",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -8983,8 +8633,6 @@
       }
     ],
     "composition": "62% Acrilica, 30% Poliestere - Fibra Riciclata, 5% Lana, 3% Elastan",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -9193,7 +8841,6 @@
       {
         "name": "Bianco Sporco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/450543001/chip/goods_01_450543001_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/450543001/item/goods_01_450543001_3x4.jpg"
       },
       {
@@ -9203,8 +8850,6 @@
       }
     ],
     "composition": "100% Cashmere",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -9290,8 +8935,6 @@
       }
     ],
     "composition": "100% Cashmere",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice.",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -9458,36 +9101,29 @@
       {
         "name": "Blu Navy",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479502/chip/goods_69_479502_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479502/item/goods_69_479502_3x4.jpg"
       },
       {
         "name": "Bianco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479502/chip/goods_00_479502_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479502/item/goods_00_479502_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479502/chip/goods_03_479502_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479502/item/goods_03_479502_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479502/chip/goods_09_479502_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479502/item/goods_09_479502_3x4.jpg"
       },
       {
         "name": "Verde Oliva",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479502/chip/goods_57_479502_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479502/item/goods_57_479502_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -9506,24 +9142,19 @@
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/439661/chip/goods_07_439661_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/439661/item/goods_07_439661_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/439661/chip/goods_61_439661_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/439661/item/goods_61_439661_3x4.jpg"
       },
       {
         "name": "Blu Navy",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/439661/chip/goods_69_439661_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/439661/item/goods_69_439661_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -9542,36 +9173,29 @@
       {
         "name": "Grigio Scuro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/476320/chip/goods_08_476320_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/476320/item/goods_08_476320_3x4.jpg"
       },
       {
         "name": "Verde",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/476320/chip/goods_55_476320_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/476320/item/goods_55_476320_3x4.jpg"
       },
       {
         "name": "Verde Scuro",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/476320/chip/goods_58_476320_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/476320/item/goods_58_476320_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/476320/chip/goods_61_476320_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/476320/item/goods_61_476320_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/476320/chip/goods_68_476320_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/476320/item/goods_68_476320_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": false,
     "fetched": "2026-11-07"
   },
@@ -9590,19 +9214,15 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488035/chip/goods_09_488035_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488035/item/goods_09_488035_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488035/chip/goods_68_488035_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488035/item/goods_68_488035_3x4.jpg"
       }
     ],
     "composition": "Corpo: 54% Poliestere - Fibra Riciclata, 34% Poliestere, 12% Elastan/ Vita: 90% Poliammide, 10% Elastan",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -9621,31 +9241,25 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482556/chip/goods_09_482556_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482556/item/goods_09_482556_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482556/chip/goods_04_482556_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482556/item/goods_04_482556_3x4.jpg"
       },
       {
         "name": "Verde Scuro",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482556/chip/goods_58_482556_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482556/item/goods_58_482556_3x4.jpg"
       },
       {
         "name": "Blu Navy",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482556/chip/goods_69_482556_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482556/item/goods_69_482556_3x4.jpg"
       }
     ],
     "composition": "71% Poliammide, 29% Elastan",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -9706,12 +9320,9 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485771/chip/goods_09_485771_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485771/item/goods_09_485771_3x4.jpg"
       }
     ],
-    "washing": "-",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -9730,18 +9341,14 @@
       {
         "name": "Verde Oliva",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485767/chip/goods_57_485767_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485767/item/goods_57_485767_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485767/chip/goods_09_485767_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485767/item/goods_09_485767_3x4.jpg"
       }
     ],
-    "washing": "-",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -9760,12 +9367,9 @@
       {
         "name": "Verde Scuro",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485762/chip/goods_58_485762_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485762/item/goods_58_485762_3x4.jpg"
       }
     ],
-    "washing": "-",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -9784,12 +9388,9 @@
       {
         "name": "Marrone",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486056/chip/goods_37_486056_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486056/item/goods_37_486056_3x4.jpg"
       }
     ],
-    "washing": "-",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -9870,7 +9471,7 @@
     "colors": [
       {
         "name": "Dorato",
-        "family": "bianco",
+        "family": "giallo",
         "image": "https://static.zara.net/assets/public/7353/221d/5626442bb5a6/7be6f1f246c1/02727306303-e1/02727306303-e1.jpg?ts=1783956972547&w=750"
       }
     ],
@@ -9892,19 +9493,15 @@
       {
         "name": "Bianco Sporco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489611/chip/goods_01_489611_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489611/item/goods_01_489611_3x4.jpg"
       },
       {
         "name": "Arancione",
         "family": "arancio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489611/chip/goods_27_489611_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489611/item/goods_27_489611_3x4.jpg"
       }
     ],
     "composition": "Composizione Del Tessuto Ombrello: 100% Poliestere - Fibra Riciclata",
-    "washing": "-",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -10222,8 +9819,6 @@
       }
     ],
     "composition": "Corpo: 56% Poliammide - Fibra Riciclata, 44% Poliammide/ Tessuto Tasca: 60% Poliestere - Fibra Riciclata, 40% Elastomultiestere",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -10268,8 +9863,6 @@
       }
     ],
     "composition": "Corpo: 98% Cotone, 2% Elastan/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -10288,13 +9881,11 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/490938/chip/goods_09_490938_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/490938/item/goods_09_490938_3x4.jpg"
       },
       {
         "name": "Marrone",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/490938/chip/goods_34_490938_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/490938/item/goods_34_490938_3x4.jpg"
       },
       {
@@ -10304,8 +9895,6 @@
       }
     ],
     "composition": "Corpo: 97% Cotone, 3% Elastan/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -10328,8 +9917,6 @@
       }
     ],
     "composition": "Corpo: 69% Poliestere - Fibra Riciclata, 29% Viscosa, 2% Elastan/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": false,
     "fetched": "2026-11-07"
   },
@@ -10348,19 +9935,16 @@
       {
         "name": "Bianco Sporco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/490940/chip/goods_01_490940_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/490940/item/goods_01_490940_3x4.jpg"
       },
       {
         "name": "Beige",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/490940/chip/goods_32_490940_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/490940/item/goods_32_490940_3x4.jpg"
       },
       {
         "name": "Blu Navy",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/490940/chip/goods_69_490940_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/490940/item/goods_69_490940_3x4.jpg"
       },
       {
@@ -10370,8 +9954,6 @@
       }
     ],
     "composition": "Corpo: 31% Cotone, 31% Elastomultiestere, 31% Elastomultiestere - Fibra Riciclata, 7% Elastan/ Tessuto Tasca: 80% Poliestere, 20% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -10395,8 +9977,6 @@
       }
     ],
     "composition": "Corpo: 67% Poliestere - Fibra Riciclata, 29% Viscosa, 4% Elastan/ Tessuto Tasca: 60% Poliestere - Fibra Riciclata, 40% Elastomultiestere",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -10419,8 +9999,6 @@
       }
     ],
     "composition": "Corpo: 67% Elastomultiestere, 33% Poliestere - Fibra Riciclata/ Tessuto Tasca: 100% Poliestere",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -10612,8 +10190,6 @@
       }
     ],
     "composition": "Corpo: 67% Poliestere - Fibra Riciclata, 29% Viscosa, 4% Elastan/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -10636,8 +10212,6 @@
       }
     ],
     "composition": "Corpo: 31% Cotone, 31% Elastomultiestere, 31% Elastomultiestere - Fibra Riciclata, 7% Elastan/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -10690,7 +10264,7 @@
     "url": "https://www.zara.com/it/it/pantaloni-slim-fit-comfort-p06861331.html",
     "price": 39.95,
     "item": "pantaloni",
-    "attrs": { "fit": "loose" },
+    "attrs": { "fit": "slim" },
     "materials": [],
     "pattern": "tinta-unita",
     "gender": "uomo",
@@ -10711,7 +10285,7 @@
     "url": "https://www.zara.com/it/it/pantaloni-regular-fit-confort-p07147460.html",
     "price": 39.95,
     "item": "pantaloni",
-    "attrs": { "fit": "loose" },
+    "attrs": { "fit": "regular" },
     "materials": [],
     "pattern": "tinta-unita",
     "gender": "uomo",
@@ -10786,8 +10360,6 @@
       }
     ],
     "composition": "Corpo: 63% Cotone, 35% Lino, 2% Elastan/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -10806,7 +10378,6 @@
       {
         "name": "Marrone",
         "family": "marrone",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/484875/chip/goods_35_484875_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/484875/item/goods_35_484875_3x4.jpg"
       },
       {
@@ -10816,8 +10387,6 @@
       }
     ],
     "composition": "Corpo: 100% Cotone/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -10839,8 +10408,6 @@
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479372/sub/goods_479372_sub17_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -10862,8 +10429,6 @@
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/463823/sub/goods_463823_sub15_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -10882,12 +10447,9 @@
       {
         "name": "Grigio Scuro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/463817/chip/goods_08_463817_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/463817/item/goods_08_463817_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -10910,8 +10472,6 @@
       }
     ],
     "composition": "[05 GRAY, 08 DARK GRAY] Corpo: 71% Poliestere, 29% Elastomultiestere/ Tessuto Tasca: 100% Poliestere<br>[09 BLACK, 69 NAVY] Corpo: 72% Poliestere, 28% Elastomultiestere/ Tessuto Tasca: 100% Poliestere",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -11272,8 +10832,6 @@
       }
     ],
     "composition": "Corpo: 97% Cotone, 3% Elastan/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -11297,8 +10855,6 @@
       }
     ],
     "composition": "Corpo: 38% Cotone, 30% Poliestere - Fibra Riciclata, 18% Poliestere, 14% Viscosa/ Tessuto Tasca: Applicazione: 100% Poliestere",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -11320,8 +10876,6 @@
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/491784/sub/goods_491784_sub14_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -11365,8 +10919,6 @@
       }
     ],
     "composition": "Corpo: 67% Poliestere - Fibra Riciclata, 29% Viscosa, 4% Elastan/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -11388,8 +10940,6 @@
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/462197/sub/goods_462197_sub14_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -11412,8 +10962,6 @@
       }
     ],
     "composition": "Corpo: 49% Cotone, 33% Poliestere - Fibra Riciclata, 18% Poliestere/ Tessuto Tasca: 65% Poliestere, 35% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -11436,8 +10984,6 @@
       }
     ],
     "composition": "Corpo: 79% Poliammide, 21% Elastan/ Rete: 100% Poliestere",
-    "washing": "Lavare delicatamente a temperatura non oltre i 30 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -11459,8 +11005,6 @@
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/482893/sub/goods_482893_sub14_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -11795,7 +11339,6 @@
       {
         "name": "Beige",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/450195/chip/goods_32_450195_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/450195/item/goods_32_450195_3x4.jpg"
       },
       {
@@ -11805,8 +11348,6 @@
       }
     ],
     "composition": "[08 DARK GRAY] Corpo: 55% Poliestere - Fibra Riciclata, 45% Poliestere/ Tessuto Tasca: 100% Poliestere - Fibra Riciclata<br>[Altri Colori] Corpo: Tessuto Tasca: 100% Poliestere - Fibra Riciclata",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -11825,13 +11366,10 @@
       {
         "name": "Blu Navy",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487929/chip/goods_69_487929_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/487929/item/goods_69_487929_3x4.jpg"
       }
     ],
     "composition": "Corpo: Tessuto: Tessuto Tasca: 100% Poliestere - Fibra Riciclata",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -11872,13 +11410,10 @@
       {
         "name": "Verde Oliva",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/478270/chip/goods_56_478270_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/eu/imagesgoods/478270/item/eugoods_56_478270_3x4.jpg"
       }
     ],
     "composition": "Lato Esterno: 100% Poliammide/ Imbottitura: 100% Poliestere/ Lato Interno: 100% Poliammide/ Tessuto Tasca: 100% Poliestere",
-    "washing": "Lavare a mano in acqua fredda, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -11921,8 +11456,6 @@
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/481675/sub/goods_481675_sub14_3x4.jpg"
       }
     ],
-    "washing": "Lavare a mano in acqua fredda, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -11945,8 +11478,6 @@
       }
     ],
     "composition": "Tessuto Esterno: 100% Poliestere/ Imbottitura: Corpo: 90% Piumino, 10% Piuma/ Bordo Cappuccio: Interno: 100% Poliestere/ Fodera: 100% Poliestere/ Tessuto Tasca: 100% Poliestere/ Polsini: 87% Poliestere, 13% Elastan",
-    "washing": "Lavare a mano in acqua fredda, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -11970,8 +11501,6 @@
       }
     ],
     "composition": "Corpo: 65% Poliestere - Fibra Riciclata, 35% Poliammide/ Costa A Maglia: 93% Poliestere - Fibra Riciclata, 7% Elastan",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": false,
     "fetched": "2026-11-07"
   },
@@ -11991,12 +11520,9 @@
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485782/chip/goods_64_485782_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/485782/item/goods_64_485782_3x4.jpg"
       }
     ],
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -12020,8 +11546,6 @@
       }
     ],
     "composition": "Corpo: 72% Cotone, 28% Poliestere - Fibra Riciclata/ Costa A Maglia: 73% Poliestere, 27% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -12086,8 +11610,6 @@
       }
     ],
     "composition": "Corpo: 57% Cotone, 43% Poliammide/ Costa A Maglia: 73% Poliestere, 27% Viscosa",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -12988,37 +12510,30 @@
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486202/chip/goods_63_486202_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486202/item/goods_63_486202_3x4.jpg"
       },
       {
         "name": "Bianco Sporco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486202/chip/goods_01_486202_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486202/item/goods_01_486202_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486202/chip/goods_07_486202_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486202/item/goods_07_486202_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486202/chip/goods_09_486202_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486202/item/goods_09_486202_3x4.jpg"
       },
       {
         "name": "Beige",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486202/chip/goods_31_486202_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486202/item/goods_31_486202_3x4.jpg"
       }
     ],
     "composition": "65% Acrilica, 35% Lana",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -13037,43 +12552,35 @@
       {
         "name": "Verde Scuro",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486203/chip/goods_58_486203_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486203/item/goods_58_486203_3x4.jpg"
       },
       {
         "name": "Grigio Chiaro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486203/chip/goods_02_486203_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486203/item/goods_02_486203_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486203/chip/goods_07_486203_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486203/item/goods_07_486203_3x4.jpg"
       },
       {
         "name": "Rosso",
         "family": "rosso",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486203/chip/goods_16_486203_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486203/item/goods_16_486203_3x4.jpg"
       },
       {
         "name": "Beige",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486203/chip/goods_32_486203_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486203/item/goods_32_486203_3x4.jpg"
       },
       {
         "name": "Blu",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486203/chip/goods_67_486203_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/486203/item/goods_67_486203_3x4.jpg"
       }
     ],
     "composition": "65% Acrilica, 35% Lana",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": false,
     "fetched": "2026-11-07"
   },
@@ -13113,37 +12620,30 @@
       {
         "name": "Bordeaux",
         "family": "rosso",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489405/chip/goods_19_489405_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489405/item/goods_19_489405_3x4.jpg"
       },
       {
         "name": "Bianco Sporco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489405/chip/goods_01_489405_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489405/item/goods_01_489405_3x4.jpg"
       },
       {
         "name": "Grigio Scuro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489405/chip/goods_08_489405_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489405/item/goods_08_489405_3x4.jpg"
       },
       {
         "name": "Beige",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489405/chip/goods_32_489405_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489405/item/goods_32_489405_3x4.jpg"
       },
       {
         "name": "Azzurro",
         "family": "azzurro",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489405/chip/goods_60_489405_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/489405/item/goods_60_489405_3x4.jpg"
       }
     ],
     "composition": "61% Acrilica, 32% Poliestere - Fibra Riciclata, 5% Lana, 2% Elastan",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -13162,13 +12662,10 @@
       {
         "name": "Rosso",
         "family": "rosso",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479241/chip/goods_17_479241_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479241/item/goods_17_479241_3x4.jpg"
       }
     ],
     "composition": "40% Acrilica, 36% Lana, 24% Poliammide",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -13250,25 +12747,20 @@
       {
         "name": "Blu Navy",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488441/chip/goods_69_488441_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488441/item/goods_69_488441_3x4.jpg"
       },
       {
         "name": "Grigio",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488441/chip/goods_05_488441_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488441/item/goods_05_488441_3x4.jpg"
       },
       {
         "name": "Verde",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488441/chip/goods_55_488441_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488441/item/goods_55_488441_3x4.jpg"
       }
     ],
     "composition": "85% Lana, 15% Cashmere",
-    "washing": "Lavare a mano in acqua fredda, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -13330,24 +12822,19 @@
       {
         "name": "Bianco Sporco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/484330/chip/goods_01_484330_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/484330/item/goods_01_484330_3x4.jpg"
       },
       {
         "name": "Beige",
         "family": "beige",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/484330/chip/goods_32_484330_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/484330/item/goods_32_484330_3x4.jpg"
       },
       {
         "name": "Blu Navy",
         "family": "blu",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/484330/chip/goods_69_484330_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/484330/item/goods_69_484330_3x4.jpg"
       }
     ],
-    "washing": "Non lavare, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -13492,19 +12979,15 @@
       {
         "name": "Grigio Scuro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/461013/chip/goods_08_461013_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/461013/item/goods_08_461013_3x4.jpg"
       },
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/461013/chip/goods_09_461013_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/461013/item/goods_09_461013_3x4.jpg"
       }
     ],
     "composition": "Corpo: 40% Poliestere - Fibra Riciclata, 32% Acrilica, 21% Viscosa, 7% Elastan/ Vita: 90% Poliammide, 10% Elastan",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -13527,8 +13010,6 @@
       }
     ],
     "composition": "40% Poliestere - Fibra Riciclata, 32% Acrilica, 21% Viscosa, 7% Elastan",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -13551,8 +13032,6 @@
       }
     ],
     "composition": "57% Acrilica, 28% Viscosa, 9% Cashmere, 6% Elastan",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -13571,25 +13050,20 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479538/chip/goods_09_479538_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479538/item/goods_09_479538_3x4.jpg"
       },
       {
         "name": "Bianco Sporco",
         "family": "bianco",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479538/chip/goods_01_479538_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479538/item/goods_01_479538_3x4.jpg"
       },
       {
         "name": "Grigio Scuro",
         "family": "grigio",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479538/chip/goods_08_479538_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/479538/item/goods_08_479538_3x4.jpg"
       }
     ],
     "composition": "Corpo: 35% Poliestere - Fibra Riciclata, 34% Acrilica, 23% Viscosa, 8% Elastan/ Vita: 86% Poliammide, 14% Elastan",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -13633,8 +13107,6 @@
       }
     ],
     "composition": "66% Cotone, 34% Poliestere - Fibra Riciclata",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -13704,8 +13176,6 @@
       }
     ],
     "composition": "100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -13728,8 +13198,6 @@
       }
     ],
     "composition": "100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -13857,8 +13325,6 @@
       }
     ],
     "composition": "100% Cotone",
-    "washing": "Lavare delicatamente a temperatura non oltre i 40 gradi, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object],[object Object],[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },
@@ -14445,19 +13911,15 @@
       {
         "name": "Nero",
         "family": "nero",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488858/chip/goods_09_488858_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488858/item/goods_09_488858_3x4.jpg"
       },
       {
         "name": "Verde Oliva",
         "family": "verde",
-        "chip": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488858/chip/goods_56_488858_chip.jpg",
         "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/488858/item/goods_56_488858_3x4.jpg"
       }
     ],
     "composition": "Corpo: Tessuto Esterno: 100% Poliammide/ Fodera: 100% Poliestere/ Rete: 100% Poliestere/ Tessuto della Tasca Laterale: 85% Poliestere, 15% Elastan",
-    "washing": "Non lavare, Non lavare a secco, Non adatto per essere asciugato in asciugatrice",
-    "origin": "[object Object]",
     "basic": true,
     "fetched": "2026-11-07"
   },

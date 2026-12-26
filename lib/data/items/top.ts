@@ -1,5 +1,4 @@
 import type { Item } from "../../types.ts";
-import { C } from "../palette.ts";
 import { ALL, MID, WARM, item } from "./_h.ts";
 
 export const TOP: Item[] = [
@@ -12,7 +11,6 @@ export const TOP: Item[] = [
     tier: "core",
     qty: 4,
     tagline: "Il pezzo che userai di più: da sola, sotto camicia o sotto un maglione.",
-    colors: [C.bianco, C.nero, C.navy, C.oliva, C.melange, C.ecru],
     colorPlan: "2 bianche, 1 nera, 1 navy o oliva",
     seasons: ALL,
     buyMonths: [1, 7, 9],
@@ -60,7 +58,6 @@ export const TOP: Item[] = [
     tier: "catalogo",
     qty: 1,
     tagline: "Alternativa alla T-shirt con più carattere, senza il colletto della polo.",
-    colors: [C.ecru, C.navy, C.oliva, C.melange],
     seasons: [...MID, "inverno"],
     buyMonths: [1, 9],
     buyNote: "Compralo se ti piace il look: non è un pezzo base.",
@@ -89,7 +86,6 @@ export const TOP: Item[] = [
     tier: "core",
     qty: 2,
     tagline: "La camicia tutto-fare: ufficio, serate, sopra una T-shirt aperta.",
-    colors: [C.bianco, C.azzurro, C.ecru],
     colorPlan: "1 bianca + 1 azzurra",
     seasons: ["primavera", "autunno", "inverno"],
     buyMonths: [10, 1, 7],
@@ -129,14 +125,12 @@ export const TOP: Item[] = [
     axes: ["fit", "sleeve"],
     name: "Polo",
     group: "top",
-    tier: "utile",
     qty: 1,
     tagline: "Il classico con colletto: in piqué di cotone o in maglia, a maniche corte o lunghe.",
-    colors: [C.navy, C.bianco, C.nero],
     seasons: WARM,
     buyMonths: [5, 6],
-    buyNote: "—",
-    fit: "—",
+    buyNote: "Maggio-giugno: a fine primavera, prima che finiscano le taglie.",
+    fit: "Regular o slim: spalla sulla spalla, colletto che sta disteso e bottoni che non tirano.",
     materials: {
       ideali: ["100% cotone piqué 200–220 GSM"],
       accettabili: ["Cotone/elastan"],

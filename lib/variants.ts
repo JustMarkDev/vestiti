@@ -1,7 +1,5 @@
 import type { Attrs, Axis, Product, ProductColor } from "./types.ts";
 
-const AXIS_ORDER: Axis[] = ["fit", "sleeve", "neck", "length"];
-
 export function axisValues(products: Product[], axis: Axis, order: string[] = []): string[] {
   const have = new Set(products.map((p) => p.attrs[axis]).filter((v): v is string => !!v));
   const known = order.filter((v) => have.has(v));
@@ -27,7 +25,16 @@ export const applyTags = (products: Product[], tags?: Tags) =>
     (p) => (!tags?.material || p.materials.includes(tags.material)) && (!tags?.pattern || p.pattern === tags.pattern),
   );
 
-export type Resolved = { product: Product; attrs: Attrs; color: ProductColor; family: string };
+type Resolved = { product: Product; attrs: Attrs; color: ProductColor; family: string };
+
+export const attrsOf = (product: Product, axes: Axis[]): Attrs => {
+  const attrs: Attrs = {};
+  for (const a of axes) if (product.attrs[a] !== undefined) attrs[a] = product.attrs[a];
+  return attrs;
+};
+
+export const sameVariantProducts = (products: Product[], axes: Axis[], attrs: Attrs) =>
+  products.filter((p) => axes.every((a) => p.attrs[a] === attrs[a]));
 
 export function resolve(
   products: Product[],
@@ -43,16 +50,15 @@ export function resolve(
     const forced = products.filter((p) => p.attrs[must] === want[must]);
     if (forced.length) pool = forced;
   }
-  const order = AXIS_ORDER.filter((a) => axes.includes(a));
-  const best = Math.max(...pool.map((p) => matches(p, want, order)));
-  let cand = pool.filter((p) => matches(p, want, order) === best);
+  const best = Math.max(...pool.map((p) => matches(p, want, axes)));
+  let cand = pool.filter((p) => matches(p, want, axes) === best);
   if (
     must &&
     must !== "fit" &&
     axes.includes("fit") &&
     new Set(cand.flatMap((p) => p.colors.map((c) => c.family))).size < 2
   ) {
-    const hard = order.filter((a) => a !== "fit");
+    const hard = axes.filter((a) => a !== "fit");
     const same = pool.filter((p) => matches(p, want, hard) === hard.length);
     const byFit = new Map<string, Product[]>();
     for (const p of same) byFit.set(p.attrs.fit ?? "", [...(byFit.get(p.attrs.fit ?? "") ?? []), p]);
@@ -68,18 +74,12 @@ export function resolve(
   }
   const product = representative(cand, budget) ?? cand[0];
   const color = (family && product.colors.find((c) => c.family === family)) || product.colors[0];
-  const attrs: Attrs = {};
-  for (const a of axes) if (product.attrs[a] !== undefined) attrs[a] = product.attrs[a];
-  return { product, attrs, color, family: color.family };
+  return { product, attrs: attrsOf(product, axes), color, family: color.family };
 }
 
 export function colorFamilies(products: Product[], axes: Axis[], attrs: Attrs): string[] {
-  const same = products.filter((p) => matches(p, attrs, axes) === axes.length);
+  const same = sameVariantProducts(products, axes, attrs);
   const set = new Set<string>();
   for (const p of same.length ? same : products) for (const c of p.colors) set.add(c.family);
   return [...set];
-}
-
-export function availableValues(products: Product[], axis: Axis, order: string[]): string[] {
-  return axisValues(products, axis, order);
 }

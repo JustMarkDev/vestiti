@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import CatalogBrowser from "@/components/CatalogBrowser";
+import CatalogBrowser, { type StatusFilter } from "@/components/CatalogBrowser";
 import { GROUPS, ITEMS } from "@/lib/data/index";
 import { loadAll } from "@/lib/server-data";
 import type { GroupKey } from "@/lib/types";
@@ -7,10 +7,17 @@ import type { GroupKey } from "@/lib/types";
 export const metadata: Metadata = { title: "Catalogo" };
 export const dynamic = "force-dynamic";
 
-export default async function CatalogPage({ searchParams }: { searchParams: Promise<{ g?: string }> }) {
-  const { g } = await searchParams;
+const STATUSES: StatusFilter[] = ["tutto", "consigliati", "wishlist", "armadio", "scartati"];
+
+export default async function CatalogPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ g?: string; status?: string }>;
+}) {
+  const { g, status } = await searchParams;
   const { cards } = loadAll();
   const initial = GROUPS.some((x) => x.key === g) ? (g as GroupKey) : "all";
+  const initialStatus = STATUSES.includes(status as StatusFilter) ? (status as StatusFilter) : "tutto";
   const seasons = Object.fromEntries(ITEMS.map((i) => [i.slug, i.seasons]));
   return (
     <div>
@@ -21,7 +28,14 @@ export default async function CatalogPage({ searchParams }: { searchParams: Prom
         e la ricerca nei negozi. Su ogni card scegli vestibilità, maniche, collo e colore, e il capo cambia. Con
         «Wishlist» lo salvi per dopo, con «Ce l&apos;ho» lo metti nel tuo armadio, con «Non mi piace» lo scarti.
       </p>
-      <CatalogBrowser cards={cards} groups={GROUPS} seasons={seasons} initialGroup={initial} />
+      <CatalogBrowser
+        key={`${initial}:${initialStatus}`}
+        cards={cards}
+        groups={GROUPS}
+        seasons={seasons}
+        initialGroup={initial}
+        initialStatus={initialStatus}
+      />
     </div>
   );
 }

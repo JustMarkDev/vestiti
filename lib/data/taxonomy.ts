@@ -51,7 +51,3 @@ export const SUBCATEGORIES: Record<GroupKey, { key: string; name: string; items:
     { key: "casa", name: "Casa", items: ["pigiama"] },
   ],
 };
-
-export const subOf = (slug: string): string | undefined => {
-  for (const subs of Object.values(SUBCATEGORIES)) for (const s of subs) if (s.items.includes(slug)) return s.key;
-};

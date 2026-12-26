@@ -1,5 +1,4 @@
 import type { Item } from "../../types.ts";
-import { C } from "../palette.ts";
 import { ALL, WARM, item } from "./_h.ts";
 
 export const BOTTOM: Item[] = [
@@ -12,10 +11,9 @@ export const BOTTOM: Item[] = [
     tier: "core",
     qty: 1,
     tagline: "Il paio che metti con tutto: T-shirt, camicia, maglione, giacca.",
-    colors: [C.denimScuro, C.denimMedio],
     seasons: ALL,
     buyMonths: [1, 7, 11],
-    buyNote: "Gennaio, luglio e Black Friday (27 novembre 2026). Prova due taglie e rendi quella in più.",
+    buyNote: "Gennaio, luglio e Black Friday (novembre). Prova due taglie e rendi quella in più.",
     fit: "Il taglio si sceglie dal selettore: slim e skinny aderiscono, regular e straight cadono dritti, tapered si stringe alla caviglia, loose, wide e baggy sono sempre più ampi. Guarda la tabella misure del negozio, perché le taglie cambiano da un marchio all'altro.",
     materials: {
       ideali: [
@@ -57,7 +55,6 @@ export const BOTTOM: Item[] = [
     tier: "core",
     qty: 2,
     tagline: "L'alternativa elegante ai jeans: con camicia, maglione o T-shirt.",
-    colors: [C.beige, C.navy, C.oliva, C.antracite],
     colorPlan: "1 beige + 1 navy",
     seasons: ALL,
     buyMonths: [9, 1],
@@ -94,7 +91,6 @@ export const BOTTOM: Item[] = [
     group: "bottom",
     qty: 1,
     tagline: "Il pezzo che realizza il tuo stile: gamba morbida e caduta ricca.",
-    colors: [C.antracite, C.melange, C.taupe, C.navy],
     seasons: ALL,
     buyMonths: [1, 7],
     buyNote: "Saldi.",
@@ -131,7 +127,6 @@ export const BOTTOM: Item[] = [
     tier: "core",
     qty: 1,
     tagline: "Estate umida: pantaloncini al ginocchio, non corti.",
-    colors: [C.beige, C.navy, C.oliva],
     seasons: WARM,
     buyMonths: [5, 6, 7],
     buyNote: "Maggio-giugno; a luglio sono al -50%.",
@@ -156,7 +151,6 @@ export const BOTTOM: Item[] = [
     tier: "core",
     qty: 1,
     tagline: "Quello che usi davvero in vacanza: pratico, asciuga in fretta.",
-    colors: [C.navy, C.oliva, C.nero],
     seasons: ["estate"],
     buyMonths: [5, 6, 7],
     buyNote: "Maggio-giugno o saldi di luglio.",

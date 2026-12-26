@@ -5,12 +5,12 @@ import ItemCard from "./ItemCard";
 import Icon from "./Icon";
 import type { CardData } from "@/lib/cards";
 import { SUBCATEGORIES } from "@/lib/data/taxonomy";
+import { needsRecommended, priority } from "@/lib/plan";
 import { MATERIAL_LABEL, SEASON_LABEL, SEASONS, type Group, type GroupKey } from "@/lib/types";
 
-type StatusFilter = "tutto" | "consigliati" | "wishlist" | "armadio" | "scartati";
+export type StatusFilter = "tutto" | "consigliati" | "wishlist" | "armadio" | "scartati";
 type Sort = "ordine" | "prezzo-su" | "prezzo-giu" | "nome";
 
-const priority = (t: CardData["tier"]) => (t === "core" ? 0 : t === "utile" ? 1 : 2);
 const fromPrice = (k: CardData) => Math.min(...k.products.map((p) => p.price));
 
 export default function CatalogBrowser({
@@ -18,15 +18,17 @@ export default function CatalogBrowser({
   groups,
   seasons,
   initialGroup,
+  initialStatus,
 }: {
   cards: CardData[];
   groups: Group[];
   seasons: Record<string, string[]>;
-  initialGroup?: GroupKey | "all";
+  initialGroup: GroupKey | "all";
+  initialStatus: StatusFilter;
 }) {
-  const [group, setGroup] = useState<GroupKey | "all">(initialGroup ?? "all");
+  const [group, setGroup] = useState<GroupKey | "all">(initialGroup);
   const [sub, setSub] = useState<string>("all");
-  const [status, setStatus] = useState<StatusFilter>("tutto");
+  const [status, setStatus] = useState<StatusFilter>(initialStatus);
   const [season, setSeason] = useState<string>("all");
   const [material, setMaterial] = useState<string>("all");
   const [sort, setSort] = useState<Sort>("ordine");
@@ -68,7 +70,7 @@ export default function CatalogBrowser({
         case "tutto":
           return s !== "disliked";
         case "consigliati":
-          return k.tier !== "catalogo" && s !== "disliked" && k.state.qtyOwned < k.qty;
+          return needsRecommended(k, k.state);
         case "wishlist":
           return s === "wishlist";
         case "armadio":
@@ -80,7 +82,7 @@ export default function CatalogBrowser({
     const by: Record<Sort, (a: CardData, b: CardData) => number> = {
       ordine: (a, b) =>
         groupOrder(a.group) - groupOrder(b.group) ||
-        priority(a.tier) - priority(b.tier) ||
+        priority(a) - priority(b) ||
         order.get(a.slug)! - order.get(b.slug)!,
       "prezzo-su": (a, b) => fromPrice(a) - fromPrice(b),
       "prezzo-giu": (a, b) => fromPrice(b) - fromPrice(a),

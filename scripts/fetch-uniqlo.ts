@@ -1,7 +1,6 @@
-const UA =
-  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
+import { sleep, UA } from "./net.ts";
+
 const BASE = "https://www.uniqlo.com/it/api/commerce/v5/it/products";
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 type Result = {
   items: Record<string, unknown>[];
@@ -47,5 +46,3 @@ for (const c of classes) {
 const out = men.items.map((it) => ({ ...it, _cats: cats.get(it.productId as string) ?? [] }));
 await Bun.write("data/raw/uniqlo.json", JSON.stringify(out));
 console.log("prodotti uomo e unisex:", out.length);
-
-export {};

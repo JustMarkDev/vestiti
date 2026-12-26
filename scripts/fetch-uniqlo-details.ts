@@ -1,6 +1,5 @@
-const UA =
-  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+import { sleep, UA } from "./net.ts";
+
 const list = (await Bun.file("data/raw/uniqlo.json").json()) as { productId: string }[];
 const file = Bun.file("data/raw/uniqlo-details.json");
 const done: Record<string, unknown> = (await file.exists()) ? await file.json() : {};
@@ -18,18 +17,14 @@ for (const { productId } of list) {
   }
   if (res.ok) {
     const r = ((await res.json()) as { result: Record<string, unknown> }).result;
-    done[productId] = {
-      composition: r.composition,
-      washing: r.washingInformation,
-      origin: r.countriesOfOrigin,
-      description: r.longDescription || r.shortDescription || "",
-      recycled: r.recycledMaterial,
-    };
-  } else done[productId] = null;
+    done[productId] = { composition: r.composition };
+  } else if (res.status === 404) {
+    done[productId] = null;
+  } else {
+    console.log("errore temporaneo:", productId, res.status);
+  }
   if (Object.keys(done).length % 25 === 0) await Bun.write(file, JSON.stringify(done));
   await sleep(700);
 }
 await Bun.write(file, JSON.stringify(done));
 console.log("schede lette:", Object.keys(done).length);
-
-export {};

@@ -66,3 +66,14 @@ test("aggiungere pezzi a un capo scartato lo rende posseduto e dimentica il moti
   expect(patch).toMatchObject({ status: "owned", qtyOwned: 1, reason: null });
   expect({ ...s, ...patch }.reason).toBeNull();
 });
+
+test("uscire dall'armadio dimentica il totale speso e la spesa conta solo i capi posseduti", () => {
+  const t = ITEM_BY_SLUG["tshirt"];
+  const owned = { ...defaultState(t), status: "owned" as const, qtyOwned: 1, paid: 50 };
+  expect(statusPatch(owned, "none").paid).toBeNull();
+  expect(statusPatch(owned, "wishlist").paid).toBeNull();
+  expect(statusPatch(owned, "disliked").paid).toBeNull();
+  expect(qtyPatch(owned, 0).paid).toBeNull();
+  expect(summarize([t], { tshirt: owned }).spent).toBe(50);
+  expect(summarize([t], { tshirt: { ...owned, status: "none", qtyOwned: 0 } }).spent).toBe(0);
+});

@@ -23,7 +23,7 @@ export const needsRecommended = (i: Pick<Item, "tier" | "qty">, s: UserState) =>
 
 export const priority = (i: Pick<Item, "tier">) => (i.tier === "core" ? 0 : i.tier === "utile" ? 1 : 2);
 
-export type Money = { min: number; target: number; max: number };
+type Money = { min: number; target: number; max: number };
 const zero = (): Money => ({ min: 0, target: 0, max: 0 });
 const add = (m: Money, p: Money | null, n: number) => {
   if (!p) return;
@@ -32,13 +32,16 @@ const add = (m: Money, p: Money | null, n: number) => {
   m.max += p.max * n;
 };
 
-export type Summary = {
+type Summary = {
   armadio: { items: number; pieces: number };
   wishlist: { items: number; toSpend: Money };
   recommended: { items: number; pieces: number; ownedPieces: number; toSpend: Money };
   spent: number;
   disliked: number;
 };
+
+export const MAX_PAID = 100000;
+export const MAX_BUDGET = 5000;
 
 export function summarize(items: Item[], states: Record<string, UserState>, prices: PriceMap = {}): Summary {
   const out: Summary = {
@@ -49,13 +52,13 @@ export function summarize(items: Item[], states: Record<string, UserState>, pric
     disliked: 0,
   };
   for (const i of items) {
-    const s = Object.hasOwn(states, i.slug) ? states[i.slug] : defaultState(i);
-    const price = Object.hasOwn(prices, i.slug) ? (prices[i.slug] ?? null) : null;
+    const s = states[i.slug] ?? defaultState(i);
+    const price = prices[i.slug] ?? null;
     if (s.status === "disliked") out.disliked++;
-    if (s.paid) out.spent += s.paid;
     if (isOwned(s)) {
       out.armadio.items++;
       out.armadio.pieces += s.qtyOwned;
+      if (s.paid) out.spent += s.paid;
     }
     if (isWishlist(s)) {
       out.wishlist.items++;
@@ -77,6 +80,9 @@ export const eur = (n: number) =>
     currency: "EUR",
     maximumFractionDigits: n % 1 === 0 ? 0 : 2,
   }).format(n);
+
+export const formatDate = (value: string | Date) =>
+  new Date(value).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
 
 export const MONTHS = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"] as const;
 export const MONTHS_FULL = [
@@ -100,6 +106,7 @@ export function statusPatch(s: UserState, status: UserStatus, reason?: string | 
   return {
     status,
     qtyOwned: status === "owned" ? Math.max(1, s.qtyOwned) : status === "disliked" ? s.qtyOwned : 0,
+    paid: status === "owned" ? s.paid : null,
     reason: status === "disliked" ? (reason ?? s.reason ?? null) : null,
   };
 }
@@ -110,6 +117,7 @@ export function qtyPatch(s: UserState, qty: number): StatePatch {
   return {
     qtyOwned: q,
     status,
+    paid: status === "owned" ? s.paid : null,
     reason: status === "disliked" ? s.reason : null,
   };
 }

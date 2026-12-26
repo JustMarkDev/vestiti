@@ -6,7 +6,7 @@ import Icon from "./Icon";
 import Photo from "./Photo";
 import { useItemState } from "./useItemState";
 import type { CardData } from "@/lib/cards";
-import { eur } from "@/lib/plan";
+import { eur, priority } from "@/lib/plan";
 import type { Group } from "@/lib/types";
 import { resolve } from "@/lib/variants";
 
@@ -21,8 +21,8 @@ function Row({ card, onTouch }: { card: CardData; onTouch: (slug: string) => voi
   if (disliked) {
     return (
       <li className="sunk flex items-center gap-3 p-2.5 pr-3 sm:gap-4">
-        <div className="stage h-[48px] w-[38px] shrink-0 opacity-60" style={{ borderRadius: 10 }}>
-          <Photo src={r?.color.image} alt="" className="h-full w-full object-contain grayscale" />
+        <div className="stage h-[48px] w-[38px] shrink-0 opacity-60 grayscale" style={{ borderRadius: 10 }}>
+          <Photo src={r?.color.image} alt="" className="h-full w-full object-contain" />
         </div>
         <p className="min-w-0 flex-1 truncate text-sm text-body">
           <span className="font-semibold line-through">{card.name}</span> · scartato
@@ -113,7 +113,7 @@ function Row({ card, onTouch }: { card: CardData; onTouch: (slug: string) => voi
         </button>
         <button
           type="button"
-          className="btn btn-icon btn-sm btn-bad hidden sm:inline-flex"
+          className="btn btn-icon btn-sm hidden sm:inline-flex"
           aria-label={`Non mi serve: ${card.name}`}
           title="Non mi serve"
           onClick={() => {
@@ -140,7 +140,7 @@ export default function RecommendedView({ cards, groups }: { cards: CardData[]; 
       groups.map((g) => {
         const rec = cards
           .filter((c) => c.group === g.key && c.tier !== "catalogo")
-          .sort((a, b) => (a.tier === "core" ? 0 : 1) - (b.tier === "core" ? 0 : 1));
+          .sort((a, b) => priority(a) - priority(b));
         const live = rec.filter((c) => c.state.status !== "disliked");
         const need = live.filter((c) => c.state.qtyOwned < c.qty || touched.has(c.slug));
         const done = live.filter((c) => c.state.qtyOwned >= c.qty || touched.has(c.slug));
@@ -176,7 +176,7 @@ export default function RecommendedView({ cards, groups }: { cards: CardData[]; 
             </button>
           ))}
         </div>
-        <Link href="/catalogo" className="btn btn-sm">
+        <Link href="/catalogo?status=scartati" className="btn btn-sm">
           Scartati dai consigliati: {dislikedCount}
           <Icon name="arrow" size={14} />
         </Link>

@@ -2,11 +2,11 @@ import Link from "next/link";
 import Icon from "@/components/Icon";
 import ItemCard from "@/components/ItemCard";
 import Photo from "@/components/Photo";
-import { SectionTitle } from "@/components/ui";
+import { RecommendedMeter, SectionTitle } from "@/components/ui";
 import { productCount } from "@/lib/catalog";
 import { EVENTS, MONTH_THEMES } from "@/lib/data/calendar";
 import { GROUPS, ITEMS } from "@/lib/data/index";
-import { MONTHS_FULL, eur, isWishlist, needsRecommended, priority } from "@/lib/plan";
+import { formatDate, MONTHS_FULL, eur, isWishlist, needsRecommended, priority } from "@/lib/plan";
 import { currentMonth, loadAll } from "@/lib/server-data";
 import { representative } from "@/lib/variants";
 
@@ -93,16 +93,12 @@ export default function Home() {
               </div>
               <p className="font-mono text-sm text-muted">{pct}%</p>
             </div>
-            <div
-              className="meter mt-3"
-              role="progressbar"
-              aria-valuenow={pct}
-              aria-valuemin={0}
-              aria-valuemax={100}
-              aria-label="Avanzamento dei consigliati"
-            >
-              <i style={{ width: `${Math.max(pct, 2)}%` }} />
-            </div>
+            <RecommendedMeter
+              pieces={rec.pieces}
+              ownedPieces={rec.ownedPieces}
+              label="Avanzamento dei consigliati"
+              className="mt-3"
+            />
           </div>
         </div>
       </section>
@@ -132,7 +128,7 @@ export default function Home() {
               s: `${eur(Math.round(rec.toSpend.target))} per completarli`,
               href: "/consigliati",
             },
-            { l: "Scartati", v: String(summary.disliked), s: "con «Non mi piace»", href: "/catalogo" },
+            { l: "Scartati", v: String(summary.disliked), s: "con «Non mi piace»", href: "/catalogo?status=scartati" },
           ].map((x) => (
             <Link key={x.l} href={x.href} className="raised p-5 transition-transform hover:-translate-y-0.5">
               <p className="label">{x.l}</p>
@@ -199,8 +195,7 @@ export default function Home() {
                 <div>
                   <p className="font-semibold text-ink">{e.label}</p>
                   <p className="text-xs text-muted">
-                    {new Date(e.date).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" })} ·{" "}
-                    {e.confidence}
+                    {formatDate(e.date)} · {e.confidence}
                   </p>
                 </div>
               </div>

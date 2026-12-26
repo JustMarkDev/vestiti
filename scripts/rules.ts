@@ -1,3 +1,4 @@
+import { ITEM_BY_SLUG } from "../lib/data/index.ts";
 import type { Attrs, FitKey } from "../lib/types.ts";
 
 export type Raw = {
@@ -9,7 +10,7 @@ export type Raw = {
   composition?: string;
 };
 
-export const EXCLUDE =
+const EXCLUDE =
   /©|™|®\s*x|zara vans|fruit of the loom|aaron levine|benito antonio|santa eulalia|ridar|baisi|0fr\.|martin parr|senna|fifa|jeep|stampa ut|peace for all|kaws|pokémon|naruto|one piece|peanuts|ukiyo|warhol|basquiat|haring|regalo|custodia|sacchetto|cordino|bottiglia|shaker|portavivande|porta abiti|spille|fascia elastica|scaldabraccia|^set |profum|manico/i;
 
 const FIT_RULES: [FitKey, RegExp][] = [
@@ -18,16 +19,16 @@ const FIT_RULES: [FitKey, RegExp][] = [
   ["oversize", /oversize/],
   ["boxy", /boxy/],
   ["relaxed", /relax/],
-  ["loose", /loose|ampi|ampio|comod|comfort|fluid/],
   ["tapered", /tapered|affusolat|conic|carrot/],
   ["slim", /slim/],
   ["skinny", /skinny/],
   ["flare", /flare|campana/],
   ["straight", /straight|dritto/],
   ["regular", /regular|taglio regolare/],
+  ["loose", /loose|ampi|ampio|comod|comfort|fluid/],
   ["cropped", /cropped|taglio corto|alla caviglia|ankle/],
 ];
-export function fitOf(name: string): FitKey {
+function fitOf(name: string): FitKey {
   const n = name.toLowerCase();
   for (const [k, re] of FIT_RULES) if (re.test(n)) return k;
   return "regular";
@@ -74,41 +75,7 @@ function lengthOf(n: string, item: string): string {
   return "standard";
 }
 
-export const AXES_OF: Record<string, ("fit" | "sleeve" | "neck" | "length")[]> = {
-  tshirt: ["fit", "sleeve", "neck"],
-  canotta: ["fit"],
-  henley: ["fit", "sleeve"],
-  polo: ["fit", "sleeve"],
-  camicia: ["fit", "sleeve"],
-  overshirt: ["fit"],
-  maglione: ["fit", "neck"],
-  cardigan: ["fit", "neck"],
-  gilet: ["fit"],
-  felpa: ["fit", "neck"],
-  pile: ["fit", "neck"],
-  jeans: ["fit"],
-  chino: ["fit"],
-  cargo: ["fit"],
-  jogger: ["fit"],
-  "pantaloni-eleganti": ["fit"],
-  pantaloni: ["fit"],
-  bermuda: ["fit"],
-  costume: ["length"],
-  piumino: ["fit", "sleeve", "length"],
-  guscio: ["fit"],
-  parka: ["fit"],
-  bomber: ["fit"],
-  giubbotto: ["fit"],
-  "giacca-denim": ["fit"],
-  "giacca-pelle": ["fit"],
-  trench: ["fit", "length"],
-  cappotto: ["fit", "length"],
-  blazer: ["fit"],
-  mutande: ["length"],
-  calze: ["length"],
-};
-
-export function materialsOf(name: string, composition?: string): string[] {
+function materialsOf(name: string, composition?: string): string[] {
   const out = new Set<string>();
   const n = name.toLowerCase();
   const c = (composition ?? "").toLowerCase();
@@ -153,14 +120,14 @@ export function materialsOf(name: string, composition?: string): string[] {
   if (/camoscio|scamosciat|suede/.test(n)) out.add("camoscio");
   else if (/\bpelle\b|in pelle/.test(n) && !/finta pelle|effetto pelle/.test(n)) out.add("pelle");
   if (/piumino|piuma/.test(n)) out.add("piuma");
-  if (/velluto|costine|a coste di velluto/.test(n)) out.add("velluto");
+  if (/velluto|a coste di velluto/.test(n)) out.add("velluto");
   if (/\bpile\b|felpato|felpati/.test(n)) out.add("pile");
   if (/tecnic|nylon|airsense|dry-ex|airism|heattech|water repellent|impermeab/.test(n)) out.add("sintetico");
   if (/in maglia|maglia/.test(n) && /^(polo|pullover|maglia)/.test(n)) out.add("maglia");
   return [...out];
 }
 
-export function patternOf(name: string): string {
+function patternOf(name: string): string {
   const n = name.toLowerCase();
   if (/righe|rigat|gessat|spina di pesce/.test(n)) return "righe";
   if (/quadri|quadretti|pied-de-poule|principe di galles|tartan/.test(n)) return "quadri";
@@ -170,7 +137,7 @@ export function patternOf(name: string): string {
 }
 
 type Test = (n: string, p: Raw) => boolean;
-type Rule = [item: string, test: Test, preset?: Attrs & { materials?: string[] }];
+type Rule = [item: string, test: Test];
 
 const U: Rule[] = [
   ["ombrello", (n) => n.startsWith("ombrello")],
@@ -303,7 +270,7 @@ const Z: Rule[] = [
   ["giubbotto", (_, p) => p.fam === "WIND-JACKET"],
 ];
 
-export type Classified = { item: string; attrs: Attrs; materials: string[]; pattern: string };
+type Classified = { item: string; attrs: Attrs; materials: string[]; pattern: string };
 
 export function classify(p: Raw): Classified | null {
   if (EXCLUDE.test(p.name)) return null;
@@ -312,7 +279,7 @@ export function classify(p: Raw): Classified | null {
   for (const [item, test] of rules) {
     if (!test(n, p)) continue;
     const attrs: Attrs = {};
-    for (const axis of AXES_OF[item] ?? []) {
+    for (const axis of ITEM_BY_SLUG[item]?.axes ?? []) {
       if (axis === "fit") attrs.fit = fitOf(p.name);
       if (axis === "sleeve")
         attrs.sleeve =
@@ -338,41 +305,16 @@ const COLOR_RULES: [string, RegExp][] = [
     "beige",
     /beige|sabbia|cammello|tortora|pietra|avena|nude|stone|taupe|kaki chiaro|cuoio chiaro|champagne|biscotto|ecrù/,
   ],
-  ["verde", /verde|oliva|kaki|khaki|bosco|salvia|menta|militare|smeraldo|pino|muschio|bottiglia/],
+  ["verde", /verde|verdastr|pistacchi|oliva|kaki|khaki|bosco|salvia|menta|militare|smeraldo|pino|muschio|bottiglia/],
   ["blu", /\bblu\b|navy|indaco|denim|marino|cobalto|oltremare|petrolio|inchiostro|notte/],
   ["rosso", /rosso|bordeaux|borgogna|bordò|vino|mattone|ruggine|corallo|ciliegia|amarena|granata|cotto/],
   ["rosa", /rosa|cipria|salmone|fucsia|magenta|pesca/],
-  ["giallo", /giallo|senape|limone|burro|ocra|zafferano|oro/],
+  ["giallo", /giallo|senape|limone|burro|ocra|zafferano|oro|dorat/],
   ["arancio", /arancio|arancione|terracotta|zucca|mandarino|rame/],
   ["viola", /viola|lilla|lavanda|prugna|melanzana|malva|lillà/],
 ];
 
-export function colorFamily(name: string, hex?: string): string {
-  const n = name.toLowerCase();
-  for (const [fam, re] of COLOR_RULES) if (re.test(n)) return fam;
-  if (hex && /^#[0-9a-f]{6}$/i.test(hex)) {
-    const r = parseInt(hex.slice(1, 3), 16) / 255,
-      g = parseInt(hex.slice(3, 5), 16) / 255,
-      b = parseInt(hex.slice(5, 7), 16) / 255;
-    const max = Math.max(r, g, b),
-      min = Math.min(r, g, b),
-      l = (max + min) / 2,
-      d = max - min;
-    if (d < 0.08) return l < 0.18 ? "nero" : l > 0.85 ? "bianco" : "grigio";
-    const h =
-      max === r ? ((g - b) / d + (g < b ? 6 : 0)) * 60 : max === g ? ((b - r) / d + 2) * 60 : ((r - g) / d + 4) * 60;
-    if (h < 15 || h >= 340) return "rosso";
-    if (h < 40) return l < 0.4 ? "marrone" : "arancio";
-    if (h < 65) return "giallo";
-    if (h < 170) return "verde";
-    if (h < 250) return l > 0.6 ? "azzurro" : "blu";
-    if (h < 300) return "viola";
-    return "rosa";
-  }
-  return "multi";
-}
-
-export function hexFamily(hex: string): string {
+const hsl = (hex: string) => {
   const r = parseInt(hex.slice(1, 3), 16) / 255,
     g = parseInt(hex.slice(3, 5), 16) / 255,
     b = parseInt(hex.slice(5, 7), 16) / 255;
@@ -389,6 +331,28 @@ export function hexFamily(hex: string): string {
         : max === g
           ? ((b - r) / d + 2) * 60
           : ((r - g) / d + 4) * 60;
+  return { r, g, b, l, d, sat, h };
+};
+
+export function colorFamily(name: string, hex?: string): string {
+  const n = name.toLowerCase();
+  for (const [fam, re] of COLOR_RULES) if (re.test(n)) return fam;
+  if (hex && /^#[0-9a-f]{6}$/i.test(hex)) {
+    const { l, d, h } = hsl(hex);
+    if (d < 0.08) return l < 0.18 ? "nero" : l > 0.85 ? "bianco" : "grigio";
+    if (h < 15 || h >= 340) return "rosso";
+    if (h < 40) return l < 0.4 ? "marrone" : "arancio";
+    if (h < 65) return "giallo";
+    if (h < 170) return "verde";
+    if (h < 250) return l > 0.6 ? "azzurro" : "blu";
+    if (h < 300) return "viola";
+    return "rosa";
+  }
+  return "multi";
+}
+
+export function hexFamily(hex: string): string {
+  const { r, g, b, l, d, sat, h } = hsl(hex);
   if (b - Math.max(r, g) >= 0.03 && l < 0.4 && sat > 0.08) return "blu";
   if (d < 0.05 || sat < 0.1) return l < 0.2 ? "nero" : l > 0.82 ? "bianco" : "grigio";
   if (h >= 45 && h < 110 && sat < 0.45) return l > 0.62 ? "beige" : "verde";

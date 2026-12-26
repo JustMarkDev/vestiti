@@ -1,8 +1,8 @@
 import type { ShopKey } from "../types.ts";
 
-export type Fact = { text: string; source: { label: string; url: string; kind: "ufficiale" | "indipendente" } };
+type Fact = { text: string; source: { label: string; url: string; kind: "ufficiale" | "indipendente" } };
 
-export type Shop = {
+type Shop = {
   key: ShopKey;
   search: string;
   name: string;

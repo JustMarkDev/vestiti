@@ -4,12 +4,9 @@ node_modules/
 *.db
 *.db-shm
 *.db-wal
-uploads/
-raw/
 .env*.local
 .env
 next-env.d.ts
-tsconfig.tsbuildinfo
 *.tsbuildinfo
 
 .tear-failures/

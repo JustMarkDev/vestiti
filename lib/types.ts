@@ -10,22 +10,15 @@ export const SEASON_LABEL: Record<Season, string> = {
 export type GroupKey = "top" | "maglieria" | "bottom" | "capispalla" | "scarpe" | "accessori" | "intimo";
 
 export type Tier = "core" | "utile" | "catalogo";
-export const TIER_LABEL: Record<Tier, string> = { core: "Consigliato", utile: "Consigliato", catalogo: "Catalogo" };
-
-export type Swatch = { name: string; hex: string };
 
 export type ShopKey = "uniqlo" | "zara" | "decathlon" | "zalando" | "aboutyou" | "cos" | "hm" | "amazon";
 
 export type CareKey =
   | "jersey-cotone"
   | "camicia-cotone"
-  | "lino"
-  | "flanella"
   | "denim"
   | "cotone-twill"
-  | "maglia-cotone"
   | "merino"
-  | "cashmere"
   | "felpa"
   | "piumino"
   | "guscio"
@@ -43,7 +36,11 @@ export type CareKey =
   | "metalli"
   | "ombrello"
   | "costume"
-  | "guanti-pelle";
+  | "guanti-pelle"
+  | "pile"
+  | "cappellino"
+  | "cappello"
+  | "seta";
 
 export type Item = {
   slug: string;
@@ -53,7 +50,6 @@ export type Item = {
   qty: number;
   axes: Axis[];
   tagline: string;
-  colors: Swatch[];
   colorPlan?: string;
   preferred?: Attrs;
   seasons: Season[];
@@ -64,8 +60,7 @@ export type Item = {
   specs: [string, string][];
   construction: string[];
   redFlags: string[];
-  care?: CareKey;
-  careExtra?: string[];
+  care: CareKey;
   pairs?: string[];
   alt?: string[];
 };
@@ -184,7 +179,6 @@ export const PATTERN_LABEL: Record<string, string> = {
 export type ProductColor = {
   name: string;
   family: string;
-  chip?: string;
   image: string;
 };
 
@@ -202,8 +196,6 @@ export type Product = {
   gender: "uomo" | "unisex";
   colors: ProductColor[];
   composition?: string;
-  washing?: string;
-  origin?: string;
   basic?: boolean;
   fetched: string;
 };

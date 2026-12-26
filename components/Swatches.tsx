@@ -7,17 +7,15 @@ export default function Swatches({
   value,
   onChange,
   max,
-  label = "Colore",
 }: {
   families: string[];
   value: string;
   onChange: (family: string) => void;
   max?: number;
-  label?: string;
 }) {
   const shown = max ? families.slice(0, max) : families;
   return (
-    <div role="radiogroup" aria-label={label} className="flex flex-wrap items-center gap-2.5">
+    <div role="radiogroup" aria-label="Colore" className="flex flex-wrap items-center gap-2.5">
       {shown.map((f) => {
         const fam = COLOR_FAMILIES[f] ?? COLOR_FAMILIES.multi;
         return (

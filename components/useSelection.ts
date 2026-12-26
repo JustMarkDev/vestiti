@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import type { CardData } from "@/lib/cards";
 import { COLOR_ORDER, VALUE_LABEL, type Attrs, type Axis, type Product } from "@/lib/types";
-import { applyTags, axisValues, colorFamilies, resolve, type Tags } from "@/lib/variants";
+import { applyTags, attrsOf, axisValues, colorFamilies, resolve, type Tags } from "@/lib/variants";
 
 type Sel = { attrs: Attrs; family: string | null; must?: Axis; productId?: string };
 
@@ -18,18 +18,13 @@ export function useSelection(
     family: state.color,
   }));
 
-  const pool: Product[] = useMemo(() => {
-    const filtered = applyTags(card.products, tags);
-    return filtered.length ? filtered : card.products;
-  }, [card.products, tags]);
+  const pool: Product[] = useMemo(() => applyTags(card.products, tags), [card.products, tags]);
 
   const r = useMemo(() => {
     const forced = sel.productId ? pool.find((p) => p.id === sel.productId) : undefined;
     if (forced) {
       const color = forced.colors.find((c) => c.family === sel.family) ?? forced.colors[0];
-      const attrs: Attrs = {};
-      for (const a of card.axes) if (forced.attrs[a] !== undefined) attrs[a] = forced.attrs[a];
-      return { product: forced, attrs, color, family: color.family };
+      return { product: forced, attrs: attrsOf(forced, card.axes), color, family: color.family };
     }
     return resolve(pool, card.axes, sel.attrs, sel.family, card.budget, sel.must);
   }, [pool, card.axes, sel, card.budget]);
@@ -55,8 +50,7 @@ export function useSelection(
       commit({ attrs: { ...(r?.attrs ?? sel.attrs), [axis]: value }, family: r?.family ?? sel.family, must: axis }),
     setFamily: (family: string) => commit({ attrs: r?.attrs ?? sel.attrs, family }),
     pick: (p: Product) => {
-      const attrs: Attrs = {};
-      for (const a of card.axes) if (p.attrs[a] !== undefined) attrs[a] = p.attrs[a];
+      const attrs = attrsOf(p, card.axes);
       const fam = p.colors.find((c) => c.family === (r?.family ?? sel.family))?.family ?? p.colors[0].family;
       setSel({ attrs, family: fam, productId: p.id });
       save(attrs, fam);

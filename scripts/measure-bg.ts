@@ -1,12 +1,8 @@
-import jpeg from "jpeg-js";
 import { mkdir } from "node:fs/promises";
 import type { Product } from "../lib/types.ts";
+import { cachedImage, decode, median, runPool } from "./net.ts";
 
-const UA =
-  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const key = (url: string) => url.split("?")[0].split("/").pop()!;
-const median = (xs: number[]) => [...xs].sort((a, b) => a - b)[Math.floor(xs.length / 2)];
 
 const products = (await Bun.file("lib/data/products.json").json()) as Product[];
 const urls = new Map<string, string>();
@@ -14,12 +10,8 @@ for (const p of products) for (const c of p.colors) urls.set(key(c.image), c.ima
 await mkdir("data/raw/img", { recursive: true });
 
 function measure(buf: Uint8Array): string | null {
-  let img: { width: number; height: number; data: Uint8Array };
-  try {
-    img = jpeg.decode(buf, { useTArray: true, maxMemoryUsageInMB: 512 }) as typeof img;
-  } catch {
-    return null;
-  }
+  const img = decode(buf);
+  if (!img) return null;
   const ring: number[][] = [];
   const at = (x: number, y: number) => {
     const i = (y * img.width + x) * 4;
@@ -35,28 +27,13 @@ function measure(buf: Uint8Array): string | null {
 
 const out: Record<string, string> = {};
 const jobs = [...urls];
-let next = 0;
 let fetched = 0;
-async function worker() {
-  while (next < jobs.length) {
-    const [k, url] = jobs[next++];
-    const file = `data/raw/img/${k}`;
-    let buf: Uint8Array | null = null;
-    if (await Bun.file(file).exists()) buf = new Uint8Array(await Bun.file(file).arrayBuffer());
-    else {
-      const res = await fetch(url, { headers: { "User-Agent": UA } }).catch(() => null);
-      fetched++;
-      if (res?.ok) {
-        buf = new Uint8Array(await res.arrayBuffer());
-        await Bun.write(file, buf);
-      }
-      await sleep(150);
-    }
-    const hex = buf && measure(buf);
-    if (hex) out[k] = hex;
-  }
-}
-await Promise.all([worker(), worker(), worker(), worker()]);
+await runPool(jobs, 4, async ([k, url]) => {
+  const { buf, downloaded } = await cachedImage(`data/raw/img/${k}`, url);
+  if (downloaded) fetched++;
+  const hex = buf && measure(buf);
+  if (hex) out[k] = hex;
+});
 await Bun.write(
   "lib/data/bg.json",
   JSON.stringify(Object.fromEntries(Object.entries(out).sort(([a], [b]) => a.localeCompare(b)))),

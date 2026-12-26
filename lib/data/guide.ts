@@ -1,6 +1,6 @@
-export type Source = { label: string; url: string };
-export type Point = { title: string; text: string; source?: Source };
-export type Section = { id: string; title: string; lead: string; points: Point[]; watch?: string };
+type Source = { label: string; url: string };
+type Point = { title: string; text: string; source?: Source };
+type Section = { id: string; title: string; lead: string; points: Point[]; watch?: string };
 
 const src = (label: string, url: string): Source => ({ label, url });
 

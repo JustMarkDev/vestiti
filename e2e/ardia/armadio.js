@@ -1,17 +1,5 @@
 const BASE = "__BASE_URL__";
 
-function check(condition, message) {
-  if (!condition) throw new Error(message);
-}
-
-function assertText(actual, expected, label) {
-  const text = String(actual ?? "");
-  check(
-    text.includes(expected),
-    `${label}: atteso "${expected}", trovato "${text.replace(/\s+/g, " ").slice(0, 400)}"`,
-  );
-}
-
 await page.goto(`${BASE}/armadio`);
 await page.wait({ text: "Quello che hai" });
 

@@ -1,5 +1,4 @@
 import type { Item } from "../../types.ts";
-import { C } from "../palette.ts";
 import { ALL, COLD, MID, item } from "./_h.ts";
 
 const PROVA = "Prova nel pomeriggio (il piede si gonfia): 8–10 mm davanti alla punta e tallone fermo che non esce.";
@@ -7,16 +6,14 @@ const PROVA = "Prova nel pomeriggio (il piede si gonfia): 8–10 mm davanti alla
 export const SCARPE: Item[] = [
   item({
     slug: "sneaker",
-    axes: [],
     name: "Sneaker",
     group: "scarpe",
     tier: "core",
     qty: 1,
     tagline: "La sneaker minimale che sta con jeans, chino e anche con il blazer.",
-    colors: [C.bianco, C.ecru],
     seasons: ["primavera", "estate", "autunno"],
     buyMonths: [3, 11],
-    buyNote: "Marzo e Black Friday (27 novembre 2026).",
+    buyNote: "Marzo e Black Friday (novembre).",
     fit: "Calzata regolare; la punta non deve sfregare. " + PROVA,
     materials: {
       ideali: [
@@ -54,16 +51,14 @@ export const SCARPE: Item[] = [
 
   item({
     slug: "running",
-    axes: [],
     name: "Scarpe da corsa",
     group: "scarpe",
     tier: "core",
     qty: 1,
     tagline: "Per correre e per camminare comodo in giornate di pioggia, se scura.",
-    colors: [C.nero, C.antracite, C.navy, C.melange],
     seasons: ALL,
     buyMonths: [3, 4, 11],
-    buyNote: "Marzo-aprile (cambio modello) e Black Friday (27 novembre 2026).",
+    buyNote: "Marzo-aprile (cambio modello) e Black Friday (novembre).",
     fit: "Un numero in più per le dita in discesa. " + PROVA,
     materials: {
       ideali: [
@@ -88,13 +83,11 @@ export const SCARPE: Item[] = [
 
   item({
     slug: "mocassino",
-    axes: [],
     name: "Mocassino",
     group: "scarpe",
     tier: "catalogo",
     qty: 1,
     tagline: "Il mocassino di tutti i giorni, in ufficio e con jeans: nero o testa di moro.",
-    colors: [C.nero, C.moro, C.marrone, C.tabacco],
     colorPlan: "Nero o testa di moro",
     seasons: COLD,
     buyMonths: [1, 10],
@@ -126,12 +119,10 @@ export const SCARPE: Item[] = [
 
   item({
     slug: "derby",
-    axes: [],
     name: "Stringata (derby)",
     group: "scarpe",
     qty: 1,
     tagline: "Più formale del mocassino: cerimonie, ufficio, colloqui.",
-    colors: [C.nero, C.moro, C.marrone],
     seasons: COLD,
     buyMonths: [1, 10],
     buyNote: "Saldi di gennaio.",
@@ -153,12 +144,10 @@ export const SCARPE: Item[] = [
   }),
   item({
     slug: "chelsea",
-    axes: [],
     name: "Chelsea boot",
     group: "scarpe",
     qty: 1,
     tagline: "Lo stivaletto elegante da inverno e nebbia: si mette senza lacci.",
-    colors: [C.nero, C.marrone, C.tabacco],
     seasons: COLD,
     buyMonths: [1, 10],
     buyNote: "Gennaio o ottobre.",
@@ -180,12 +169,10 @@ export const SCARPE: Item[] = [
   }),
   item({
     slug: "desert-boot",
-    axes: [],
     name: "Desert boot (chukka)",
     group: "scarpe",
     qty: 1,
     tagline: "Stivaletto morbido, casual-elegante, per mezza stagione asciutta.",
-    colors: [C.sabbia, C.tabacco, C.marrone],
     seasons: MID,
     buyMonths: [1, 10, 11],
     buyNote: "Saldi, outlet.",
@@ -207,13 +194,11 @@ export const SCARPE: Item[] = [
   }),
   item({
     slug: "sandalo",
-    axes: [],
     name: "Sandalo",
     group: "scarpe",
     tier: "catalogo",
     qty: 1,
     tagline: "Per le giornate più calde, in vacanza o in città.",
-    colors: [C.cammello, C.marrone, C.nero],
     seasons: ["estate"],
     buyMonths: [5, 7],
     buyNote: "Maggio o saldi.",
@@ -235,13 +220,11 @@ export const SCARPE: Item[] = [
   }),
   item({
     slug: "ciabatte",
-    axes: [],
     name: "Ciabatte",
     group: "scarpe",
     tier: "catalogo",
     qty: 1,
     tagline: "Pratiche e leggere: piscina, spogliatoi, casa.",
-    colors: [C.nero, C.navy, C.grigioChiaro],
     seasons: ["estate"],
     buyMonths: [5, 6],
     buyNote: "Quando servono.",

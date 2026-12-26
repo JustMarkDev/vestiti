@@ -1,6 +1,4 @@
-import type { GroupKey } from "../types.ts";
-
-export const BUDGET: Record<string, number> = {
+const BUDGET: Record<string, number> = {
   tshirt: 30,
   canotta: 20,
   henley: 40,
@@ -66,14 +64,4 @@ export const BUDGET: Record<string, number> = {
   pigiama: 60,
 };
 
-const GROUP_DEFAULT: Record<GroupKey, number> = {
-  top: 50,
-  maglieria: 80,
-  bottom: 80,
-  capispalla: 200,
-  scarpe: 130,
-  accessori: 50,
-  intimo: 30,
-};
-
-export const budgetOf = (slug: string, group: GroupKey): number => BUDGET[slug] ?? GROUP_DEFAULT[group];
+export const budgetOf = (slug: string): number => BUDGET[slug];

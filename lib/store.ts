@@ -3,6 +3,7 @@ import { DatabaseSync } from "node:sqlite";
 import fs from "node:fs";
 import path from "node:path";
 import type { Attrs, UserState, UserStatus } from "./types.ts";
+import type { StatePatch } from "./plan.ts";
 
 const DATA_DIR = path.join(process.cwd(), "data");
 
@@ -27,24 +28,7 @@ function open(): DatabaseSync {
   fs.mkdirSync(DATA_DIR, { recursive: true });
   const db = new DatabaseSync(process.env.ARMADIO_DB ?? path.join(DATA_DIR, "armadio.db"));
   db.exec("PRAGMA journal_mode = WAL;");
-
-  const old = db.prepare("SELECT sql FROM sqlite_master WHERE type='table' AND name='item_state'").get() as
-    | { sql: string }
-    | undefined;
-  if (old && (/'liked'/.test(old.sql) || !/variant/.test(old.sql))) {
-    const cols = (db.prepare("PRAGMA table_info(item_state)").all() as { name: string }[]).map((c) => c.name);
-    const has = (c: string) => cols.includes(c);
-    db.exec("BEGIN; ALTER TABLE item_state RENAME TO item_state_old;");
-    db.exec(CREATE);
-    db.exec(`INSERT INTO item_state (slug, status, qty_owned, color, variant, budget, paid, note, reason, updated_at)
-      SELECT slug, CASE status WHEN 'liked' THEN 'wishlist' ELSE status END, qty_owned, NULL,
-        ${has("fit") ? `CASE WHEN fit IS NULL THEN NULL ELSE json_object('fit', fit) END` : "NULL"},
-        ${has("budget") ? "budget" : "NULL"}, paid, note, reason, updated_at
-      FROM item_state_old;
-      DROP TABLE item_state_old; COMMIT;`);
-  } else {
-    db.exec(CREATE);
-  }
+  db.exec(CREATE);
   return db;
 }
 
@@ -91,9 +75,7 @@ export function getStates(): Record<string, UserState> {
   return Object.fromEntries(rows.map((r) => [r.slug, fromRow(r)]));
 }
 
-export type Patch = Partial<Omit<UserState, "slug">>;
-
-export function savePatch(slug: string, base: UserState, patch: Patch): UserState {
+export function savePatch(slug: string, base: UserState, patch: StatePatch): UserState {
   const next: UserState = { ...base, ...patch, slug };
   db()
     .prepare(

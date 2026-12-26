@@ -5,7 +5,7 @@ import { SectionTitle } from "@/components/ui";
 import { EVENTS, MONTH_THEMES } from "@/lib/data/calendar";
 import { ITEMS, SHOPS } from "@/lib/data/index";
 import { productsOf } from "@/lib/catalog";
-import { MONTHS_FULL, defaultState, needsRecommended, isWishlist } from "@/lib/plan";
+import { formatDate, MONTHS_FULL, defaultState, needsRecommended, isWishlist } from "@/lib/plan";
 import { currentMonth, loadAll } from "@/lib/server-data";
 
 export const metadata: Metadata = { title: "Dove e quando" };
@@ -46,14 +46,12 @@ export default function WherePage() {
             const days = Math.round((d.getTime() - today.getTime()) / 86400000);
             return (
               <div key={e.date} className={`raised p-5 ${past ? "opacity-60" : ""}`}>
-                <p className="label">
-                  {d.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" })}
-                </p>
+                <p className="label">{formatDate(d)}</p>
                 <h3 className="mt-2 font-display text-[22px] font-bold leading-tight tracking-[-0.02em] emboss">
                   {e.label}
                 </h3>
                 <p className="mt-1 font-mono text-sm text-accent">
-                  {past ? "passato" : days === 0 ? "oggi" : `tra ${days} giorni`}
+                  {past ? "passato" : days === 0 ? "oggi" : days === 1 ? "domani" : `tra ${days} giorni`}
                 </p>
                 <p className="mt-3 text-[13.5px] leading-relaxed text-body">{e.note}</p>
               </div>

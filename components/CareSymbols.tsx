@@ -33,11 +33,9 @@ export default function CareGlyphs({ s }: { s: CareSymbols }) {
   const dry =
     s.dry === "bassa"
       ? "Asciugatrice a bassa temperatura"
-      : s.dry === "no"
-        ? "No asciugatrice"
-        : s.dry === "piano"
-          ? "Asciuga in piano"
-          : "Stendi ad asciugare";
+      : s.dry === "piano"
+        ? "Asciuga in piano"
+        : "Stendi ad asciugare";
   const dc =
     s.dryclean === "si" ? "Lavasecco ammesso" : s.dryclean === "delicato" ? "Lavasecco delicato" : "No lavasecco";
   return (
@@ -52,12 +50,9 @@ export default function CareGlyphs({ s }: { s: CareSymbols }) {
         {s.wash === "mano" && <path d="M14 26c0-4 2-6 4-6s3 1 3 3c2-1 4 0 4 2s-2 5-6 5-5-2-5-4z" strokeWidth="1.6" />}
         {s.wash === "no" && <Cross />}
       </Tile>
-      <Tile
-        label={s.bleach === "no" ? "No candeggina" : "Solo a base di ossigeno"}
-        title={s.bleach === "no" ? "Non candeggiare" : "Candeggio non clorato"}
-      >
+      <Tile label="No candeggina" title="Non candeggiare">
         <path d="M20 6L35 33H5z" />
-        {s.bleach === "no" && <Cross />}
+        <Cross />
       </Tile>
       <Tile label={dry} title={dry}>
         <rect x="6" y="6" width="28" height="28" rx="2" />
@@ -65,12 +60,6 @@ export default function CareGlyphs({ s }: { s: CareSymbols }) {
           <>
             <circle cx="20" cy="20" r="9" />
             <circle cx="20" cy="20" r="1.6" fill="currentColor" />
-          </>
-        )}
-        {s.dry === "no" && (
-          <>
-            <circle cx="20" cy="20" r="9" />
-            <Cross />
           </>
         )}
         {s.dry === "piano" && <path d="M11 20h18" />}

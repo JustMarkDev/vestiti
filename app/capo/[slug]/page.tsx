@@ -74,8 +74,14 @@ export default async function ItemPage({ params }: { params: Promise<{ slug: str
   const card = byCard.get(slug)!;
   const products = productsOf(slug);
   const group = GROUPS.find((g) => g.key === item.group)!;
-  const care = item.care ? CARE[item.care] : null;
+  const care = CARE[item.care];
   const month = currentMonth();
+  const related: [string, string[]][] = (
+    [
+      ["Si abbina a", item.pairs ?? []],
+      ["Alternative", item.alt ?? []],
+    ] as [string, string[]][]
+  ).filter(([, list]) => list.length > 0);
 
   const retailers = new Map<ShopKey, { n: number; min: number }>();
   for (const p of products) {
@@ -177,66 +183,50 @@ export default async function ItemPage({ params }: { params: Promise<{ slug: str
             </p>
           </Panel>
 
-          {item.specs.length > 0 && (
-            <Panel eyebrow="Dati da cercare" title="Scheda tecnica">
-              <dl className="divide-y divide-line">
-                {item.specs.map(([k, v]) => (
-                  <div key={k} className="grid gap-1 py-3 sm:grid-cols-[170px_1fr] sm:gap-6">
-                    <dt className="label pt-0.5">{k}</dt>
-                    <dd className="text-[14.5px] leading-relaxed text-ink">{v}</dd>
-                  </div>
-                ))}
-              </dl>
-            </Panel>
-          )}
-
-          {(item.construction.length > 0 || item.redFlags.length > 0) && (
-            <Panel eyebrow="Online e in negozio" title="Costruzione: cosa controllare">
-              <div className="grid gap-5 md:grid-cols-2">
-                {item.construction.length > 0 && (
-                  <div>
-                    <p className="label mb-3">Segni di qualità</p>
-                    <List items={item.construction} icon="check" tone="text-good" />
-                  </div>
-                )}
-                {item.redFlags.length > 0 && (
-                  <div>
-                    <p className="label mb-3">Campanelli d&apos;allarme</p>
-                    <List items={item.redFlags} icon="alert" tone="text-bad" />
-                  </div>
-                )}
-              </div>
-            </Panel>
-          )}
-
-          {care && (
-            <Panel eyebrow="Manutenzione" title={`Lavaggio e cura · ${care.title}`}>
-              <CareGlyphs s={care.symbols} />
-              <p className="mt-5 text-sm text-body">
-                <span className="label mr-2">Frequenza</span>
-                <span className="text-ink">{care.frequency}</span>
-              </p>
-              <div className="mt-5 grid gap-5 md:grid-cols-2">
-                <div>
-                  <p className="label mb-3">Come fare</p>
-                  <List items={[...care.steps, ...(item.careExtra ?? [])]} icon="check" tone="text-accent" />
+          <Panel eyebrow="Dati da cercare" title="Scheda tecnica">
+            <dl className="divide-y divide-line">
+              {item.specs.map(([k, v]) => (
+                <div key={k} className="grid gap-1 py-3 sm:grid-cols-[170px_1fr] sm:gap-6">
+                  <dt className="label pt-0.5">{k}</dt>
+                  <dd className="text-[14.5px] leading-relaxed text-ink">{v}</dd>
                 </div>
-                <div>
-                  <p className="label mb-3">Mai</p>
-                  <List items={care.avoid} icon="x" tone="text-bad" />
-                </div>
+              ))}
+            </dl>
+          </Panel>
+
+          <Panel eyebrow="Online e in negozio" title="Costruzione: cosa controllare">
+            <div className="grid gap-5 md:grid-cols-2">
+              <div>
+                <p className="label mb-3">Segni di qualità</p>
+                <List items={item.construction} icon="check" tone="text-good" />
               </div>
-              <p className="mt-5 text-xs text-muted">Se l&apos;etichetta del capo dice altro, vale l&apos;etichetta.</p>
-            </Panel>
-          )}
+              <div>
+                <p className="label mb-3">Campanelli d&apos;allarme</p>
+                <List items={item.redFlags} icon="alert" tone="text-bad" />
+              </div>
+            </div>
+          </Panel>
+
+          <Panel eyebrow="Manutenzione" title={`Lavaggio e cura · ${care.title}`}>
+            <CareGlyphs s={care.symbols} />
+            <p className="mt-5 text-sm text-body">
+              <span className="label mr-2">Frequenza</span>
+              <span className="text-ink">{care.frequency}</span>
+            </p>
+            <div className="mt-5 grid gap-5 md:grid-cols-2">
+              <div>
+                <p className="label mb-3">Come fare</p>
+                <List items={care.steps} icon="check" tone="text-accent" />
+              </div>
+              <div>
+                <p className="label mb-3">Mai</p>
+                <List items={care.avoid} icon="x" tone="text-bad" />
+              </div>
+            </div>
+            <p className="mt-5 text-xs text-muted">Se l&apos;etichetta del capo dice altro, vale l&apos;etichetta.</p>
+          </Panel>
 
           <Panel eyebrow="Acquisto" title="Dove lo trovi">
-            {retailers.size === 0 && (
-              <p className="mb-4 text-[13px] leading-snug text-body">
-                Non ho ancora letto nessun prodotto di questo capo, ma il capo esiste: cercalo direttamente nei negozi
-                qui sotto.
-              </p>
-            )}
             <div className="grid gap-4 sm:grid-cols-2">
               {[...retailers].map(([k, r]) => {
                 const s = SHOPS[k];
@@ -286,32 +276,17 @@ export default async function ItemPage({ params }: { params: Promise<{ slug: str
             </div>
           </Panel>
 
-          {((item.pairs?.length ?? 0) > 0 || (item.alt?.length ?? 0) > 0) && (
+          {related.length > 0 && (
             <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-              {(item.pairs?.length ?? 0) > 0 && (
-                <Panel title="Si abbina a">
+              {related.map(([title, list]) => (
+                <Panel key={title} title={title}>
                   <div className="space-y-3">
-                    {item
-                      .pairs!.map((s) => byCard.get(s))
-                      .filter(Boolean)
-                      .map((c) => (
-                        <MiniItem key={c!.slug} card={c!} />
-                      ))}
+                    {list.map((s) => (
+                      <MiniItem key={s} card={byCard.get(s)!} />
+                    ))}
                   </div>
                 </Panel>
-              )}
-              {(item.alt?.length ?? 0) > 0 && (
-                <Panel title="Alternative">
-                  <div className="space-y-3">
-                    {item
-                      .alt!.map((s) => byCard.get(s))
-                      .filter(Boolean)
-                      .map((c) => (
-                        <MiniItem key={c!.slug} card={c!} />
-                      ))}
-                  </div>
-                </Panel>
-              )}
+              ))}
             </div>
           )}
         </div>

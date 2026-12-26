@@ -1,4 +1,4 @@
-export type CalendarEvent = {
+type CalendarEvent = {
   date: string;
   label: string;
   note: string;

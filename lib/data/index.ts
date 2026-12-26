@@ -1,4 +1,4 @@
-import type { GroupKey, Item } from "../types.ts";
+import type { Item } from "../types.ts";
 import { TOP } from "./items/top.ts";
 import { MAGLIERIA } from "./items/maglieria.ts";
 import { BOTTOM } from "./items/bottom.ts";
@@ -8,7 +8,7 @@ import { ACCESSORI } from "./items/accessori.ts";
 import { INTIMO } from "./items/intimo.ts";
 import { NUOVI } from "./items/nuovi.ts";
 
-export { GROUPS, C } from "./palette.ts";
+export { GROUPS } from "./palette.ts";
 export { CARE } from "./care.ts";
 export { SHOPS } from "./shops.ts";
 
@@ -23,6 +23,5 @@ export const ITEMS: Item[] = [
   ...NUOVI,
 ];
 
-export const ITEM_BY_SLUG: Record<string, Item> = Object.fromEntries(ITEMS.map((i) => [i.slug, i]));
-
-export const itemsOfGroup = (g: GroupKey) => ITEMS.filter((i) => i.group === g);
+export const ITEM_BY_SLUG: Record<string, Item> = Object.create(null);
+for (const i of ITEMS) ITEM_BY_SLUG[i.slug] = i;

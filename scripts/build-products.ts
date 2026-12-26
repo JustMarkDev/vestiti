@@ -1,10 +1,15 @@
+import { statSync } from "node:fs";
 import { budgetOf } from "../lib/data/budgets.ts";
 import { ITEM_BY_SLUG } from "../lib/data/index.ts";
 import type { Product, ProductColor } from "../lib/types.ts";
 import { COLOR_FAMILIES } from "../lib/types.ts";
 import { classify, colorFamily, hexFamily, type Raw } from "./rules.ts";
 
-const today = new Date().toISOString().slice(0, 10);
+const UNIQLO_RAW = "data/raw/uniqlo.json";
+const ZARA_RAW = "data/raw/zara.json";
+const fetchedOf = (file: string) => statSync(file).mtime.toISOString().slice(0, 10);
+const uniqloFetched = fetchedOf(UNIQLO_RAW);
+const zaraFetched = fetchedOf(ZARA_RAW);
 const PER_GROUP = 4;
 
 type UniqloItem = {
@@ -14,7 +19,7 @@ type UniqloItem = {
   _cats: string[];
   colors: { displayCode: string; name: string }[];
   prices: { base: { value: number }; promo: { value: number } | null };
-  images: { main: Record<string, { image: string; model?: unknown[] }>; chip: Record<string, string> };
+  images: { main: Record<string, { image: string; model?: unknown[] }> };
 };
 type ZaraXmedia = { name: string; type?: string; url?: string; extraInfo?: { deliveryUrl?: string } };
 type ZaraItem = {
@@ -37,13 +42,12 @@ const DECOR =
 const all: Product[] = [];
 let noPhoto = 0;
 
-const flat = (await Bun.file("data/raw/uniqlo-flat.json")
-  .json()
-  .catch(() => ({}))) as Record<string, { image: string; hex: string }[]>;
-const uni = (await Bun.file("data/raw/uniqlo.json").json()) as UniqloItem[];
-const details = (await Bun.file("data/raw/uniqlo-details.json")
-  .json()
-  .catch(() => ({}))) as Record<string, { composition?: string; washing?: string; origin?: string } | null>;
+const flat = (await Bun.file("data/raw/uniqlo-flat.json").json()) as Record<string, { image: string; hex: string }[]>;
+const uni = (await Bun.file(UNIQLO_RAW).json()) as UniqloItem[];
+const details = (await Bun.file("data/raw/uniqlo-details.json").json()) as Record<
+  string,
+  { composition?: string } | null
+>;
 for (const p of uni) {
   const d = details[p.productId];
   const composition = fibres(d?.composition);
@@ -57,7 +61,6 @@ for (const p of uni) {
     colors.push({
       name: titleCase(col.name),
       family: colorFamily(col.name),
-      chip: p.images.chip[col.displayCode],
       image: img.image,
     });
   }
@@ -84,14 +87,12 @@ for (const p of uni) {
     gender: p.genderCategory === "UNISEX" ? "unisex" : "uomo",
     colors,
     ...(composition ? { composition } : {}),
-    ...(d?.washing && d.washing.length < 220 ? { washing: d.washing } : {}),
-    ...(d?.origin ? { origin: String(d.origin) } : {}),
     basic: !DECOR.test(p.name),
-    fetched: today,
+    fetched: uniqloFetched,
   });
 }
 
-const zara = (await Bun.file("data/raw/zara.json").json()) as ZaraItem[];
+const zara = (await Bun.file(ZARA_RAW).json()) as ZaraItem[];
 for (const p of zara) {
   const raw: Raw = { retailer: "zara", name: p.name, cats: "", fam: p.familyName, sub: p.subfamilyName };
   const c = classify(raw);
@@ -126,7 +127,7 @@ for (const p of zara) {
     gender: "uomo",
     colors,
     basic: !DECOR.test(p.name),
-    fetched: today,
+    fetched: zaraFetched,
   });
 }
 
@@ -142,7 +143,7 @@ for (const p of all) {
 const keep: Product[] = [];
 for (const [, list] of groups) {
   const item = ITEM_BY_SLUG[list[0].item];
-  const cap = budgetOf(item.slug, item.group);
+  const cap = budgetOf(item.slug);
   const seen = new Set<string>();
   const uniq = list
     .sort((a, b) => a.price - b.price)

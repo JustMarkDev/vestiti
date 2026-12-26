@@ -1,5 +1,4 @@
 import type { Item } from "../../types.ts";
-import { C } from "../palette.ts";
 import { COLD, MID, item } from "./_h.ts";
 
 export const MAGLIERIA: Item[] = [
@@ -12,7 +11,6 @@ export const MAGLIERIA: Item[] = [
     tier: "core",
     qty: 2,
     tagline: "Il maglione principale: caldo, sottile, si porta sopra la T-shirt e sotto il cappotto.",
-    colors: [C.nero, C.navy, C.borgogna, C.antracite, C.melange, C.bosco],
     colorPlan: "1 nero + 1 navy o borgogna",
     seasons: COLD,
     buyMonths: [1, 7, 10],
@@ -57,7 +55,6 @@ export const MAGLIERIA: Item[] = [
     group: "maglieria",
     qty: 1,
     tagline: "Strato leggero sopra la T-shirt o la camicia, più formale di una felpa.",
-    colors: [C.navy, C.antracite, C.melange, C.borgogna],
     seasons: MID,
     buyMonths: [1, 10],
     buyNote: "Autunno o saldi.",
@@ -86,7 +83,6 @@ export const MAGLIERIA: Item[] = [
     tier: "core",
     qty: 1,
     tagline: "Per il weekend e le sere fredde: il capo casual più comodo.",
-    colors: [C.melange, C.navy, C.nero, C.oliva],
     colorPlan: "Grigio melange",
     seasons: [...MID, "inverno"],
     buyMonths: [10, 8],

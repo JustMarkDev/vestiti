@@ -11,14 +11,8 @@ const PATHS = {
   calendar: "M5 6h14v14H5zM5 10h14M9 3v4M15 3v4",
   search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16.5 16.5L21 21",
   arrow: "M5 12h14M13 6l6 6-6 6",
-  back: "M19 12H5M11 6l-6 6 6 6",
   undo: "M9 14L4 9l5-5M4 9h9a6 6 0 0 1 0 12h-3",
   external: "M14 4h6v6M20 4l-9 9M18 14v6H4V6h6",
-  verify: "M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4",
-  euro: "M17 6.5A6 6 0 0 0 7 9.5v5a6 6 0 0 0 10 3M4 10.5h9M4 13.5h9",
-  note: "M6 3h9l4 4v14H6zM14 3v5h5M9 13h6M9 17h6",
-  sun: "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19",
-  filter: "M4 6h16M7 12h10M10 18h4",
   alert: "M12 4l9 16H3zM12 10v4M12 17h.01",
 } as const;
 

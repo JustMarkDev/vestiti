@@ -1,9 +1,5 @@
-import jpeg from "jpeg-js";
 import { mkdir } from "node:fs/promises";
-
-const UA =
-  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+import { cachedImage, decode, median, runPool } from "./net.ts";
 
 type Sub = { image?: string; model?: unknown[] };
 type U = { productId: string; name: string; images: { main: Record<string, { model?: unknown[] }>; sub?: Sub[] } };
@@ -11,15 +7,10 @@ const uni = (await Bun.file("data/raw/uniqlo.json").json()) as U[];
 await mkdir("data/raw/sub", { recursive: true });
 
 const dist = (a: number[], b: number[]) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
-const median = (xs: number[]) => [...xs].sort((a, b) => a - b)[Math.floor(xs.length / 2)];
 
 function analyse(buf: Uint8Array): string | null {
-  let img: { width: number; height: number; data: Uint8Array };
-  try {
-    img = jpeg.decode(buf, { useTArray: true, maxMemoryUsageInMB: 512 }) as typeof img;
-  } catch {
-    return null;
-  }
+  const img = decode(buf);
+  if (!img) return null;
   const S = 4;
   const w = Math.floor(img.width / S);
   const h = Math.floor(img.height / S);
@@ -101,29 +92,14 @@ for (const p of uni)
 const out: Record<string, { image: string; hex: string }[]> = {};
 let tried = 0;
 let kept = 0;
-let next = 0;
-async function worker() {
-  while (next < jobs.length) {
-    const { id, url } = jobs[next++];
-    const file = `data/raw/sub/${id}-${url.split("/").pop()}`;
-    let buf: Uint8Array | null = null;
-    if (await Bun.file(file).exists()) buf = new Uint8Array(await Bun.file(file).arrayBuffer());
-    else {
-      const res = await fetch(url, { headers: { "User-Agent": UA } }).catch(() => null);
-      tried++;
-      if (res?.ok) {
-        buf = new Uint8Array(await res.arrayBuffer());
-        await Bun.write(file, buf);
-      }
-      await sleep(150);
-    }
-    const hex = buf ? analyse(buf) : null;
-    if (!hex) continue;
-    (out[id] ??= []).push({ image: url, hex });
-    kept++;
-  }
-}
-await Promise.all([worker(), worker(), worker(), worker()]);
+await runPool(jobs, 4, async ({ id, url }) => {
+  const { buf, downloaded } = await cachedImage(`data/raw/sub/${id}-${url.split("/").pop()}`, url);
+  if (downloaded) tried++;
+  const hex = buf ? analyse(buf) : null;
+  if (!hex) return;
+  (out[id] ??= []).push({ image: url, hex });
+  kept++;
+});
 await Bun.write("data/raw/uniqlo-flat.json", JSON.stringify(out));
 console.log(
   `immagini scaricate ora: ${tried} (su ${jobs.length}); foto del solo capo riconosciute: ${kept} su ${Object.keys(out).length} prodotti`,

@@ -10,8 +10,9 @@ import { useItemState } from "./useItemState";
 import { useSelection } from "./useSelection";
 import type { CardData } from "@/lib/cards";
 import { SHOPS } from "@/lib/data/shops";
-import { eur } from "@/lib/plan";
+import { eur, formatDate, MAX_BUDGET, MAX_PAID } from "@/lib/plan";
 import { AXIS_LABEL, DISLIKE_REASONS, MATERIAL_LABEL, PATTERN_LABEL, valueLabel, type Axis } from "@/lib/types";
+import { sameVariantProducts } from "@/lib/variants";
 
 export default function ItemHero({ card }: { card: CardData }) {
   const it = useItemState(card.state);
@@ -19,6 +20,8 @@ export default function ItemHero({ card }: { card: CardData }) {
   const budget = state.budget ?? card.budget;
   const [material, setMaterial] = useState<string | null>(null);
   const [pattern, setPattern] = useState<string | null>(null);
+  const [budgetError, setBudgetError] = useState<string | null>(null);
+  const [paidError, setPaidError] = useState<string | null>(null);
   const tags = useMemo(() => ({ material, pattern }), [material, pattern]);
   const sel = useSelection({ ...card, budget }, state, it.choose, tags);
   const r = sel.resolved;
@@ -27,13 +30,21 @@ export default function ItemHero({ card }: { card: CardData }) {
   const owned = state.status === "owned";
   const wish = state.status === "wishlist";
 
-  const materials = useMemo(() => [...new Set(card.products.flatMap((p) => p.materials))].sort(), [card.products]);
-  const patterns = useMemo(() => [...new Set(card.products.map((p) => p.pattern))], [card.products]);
+  const combo = (m: string | null, pat: string | null) =>
+    card.products.some((p) => (!m || p.materials.includes(m)) && (!pat || p.pattern === pat));
+  const materials = useMemo(
+    () =>
+      [...new Set(card.products.filter((p) => !pattern || p.pattern === pattern).flatMap((p) => p.materials))].sort(),
+    [card.products, pattern],
+  );
+  const patterns = useMemo(
+    () => [...new Set(card.products.filter((p) => !material || p.materials.includes(material)).map((p) => p.pattern))],
+    [card.products, material],
+  );
 
   const list = useMemo(() => {
     if (!r) return [];
-    const same = sel.pool.filter((p) => card.axes.every((a) => p.attrs[a] === r.attrs[a]));
-    return (same.length ? same : sel.pool).sort((a, b) => a.price - b.price);
+    return sameVariantProducts(sel.pool, card.axes, r.attrs).sort((a, b) => a.price - b.price);
   }, [sel.pool, card.axes, r]);
 
   if (!r) return null;
@@ -95,13 +106,8 @@ export default function ItemHero({ card }: { card: CardData }) {
             big
           />
           <p className="text-xs text-muted">
-            Foto e prezzo dal sito di {SHOPS[r.product.retailer]?.name ?? r.product.retailer}, letti il{" "}
-            {new Date(r.product.fetched).toLocaleDateString("it-IT", {
-              day: "numeric",
-              month: "long",
-              year: "numeric",
-            })}
-            . Il prezzo può cambiare.
+            Foto e prezzo dal sito di {SHOPS[r.product.retailer].name}, letti il {formatDate(r.product.fetched)}. Il
+            prezzo può cambiare.
           </p>
         </div>
       </div>
@@ -112,7 +118,15 @@ export default function ItemHero({ card }: { card: CardData }) {
             {materials.length > 1 && (
               <label className="block">
                 <span className="label mb-2 block">Materiale</span>
-                <select className="field" value={material ?? ""} onChange={(e) => setMaterial(e.target.value || null)}>
+                <select
+                  className="field"
+                  value={material ?? ""}
+                  onChange={(e) => {
+                    const next = e.target.value || null;
+                    setMaterial(next);
+                    if (pattern && !combo(next, pattern)) setPattern(null);
+                  }}
+                >
                   <option value="">Tutti</option>
                   {materials.map((m) => (
                     <option key={m} value={m}>
@@ -125,7 +139,15 @@ export default function ItemHero({ card }: { card: CardData }) {
             {patterns.length > 1 && (
               <label className="block">
                 <span className="label mb-2 block">Fantasia</span>
-                <select className="field" value={pattern ?? ""} onChange={(e) => setPattern(e.target.value || null)}>
+                <select
+                  className="field"
+                  value={pattern ?? ""}
+                  onChange={(e) => {
+                    const next = e.target.value || null;
+                    setPattern(next);
+                    if (material && !combo(material, next)) setMaterial(null);
+                  }}
+                >
                   <option value="">Tutte</option>
                   {patterns.map((m) => (
                     <option key={m} value={m}>
@@ -164,8 +186,7 @@ export default function ItemHero({ card }: { card: CardData }) {
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-[14px] font-semibold text-ink">{p.name}</p>
                     <p className="text-xs text-muted">
-                      {SHOPS[p.retailer]?.name ?? p.retailer} · {p.colors.length}{" "}
-                      {p.colors.length === 1 ? "colore" : "colori"}
+                      {SHOPS[p.retailer].name} · {p.colors.length} {p.colors.length === 1 ? "colore" : "colori"}
                       {p.gender === "unisex" ? " · unisex" : ""}
                     </p>
                     {p.materials.length > 0 && (
@@ -213,10 +234,22 @@ export default function ItemHero({ card }: { card: CardData }) {
               placeholder={String(card.defaultBudget)}
               onBlur={(e) => {
                 const raw = e.target.value.trim().replace(",", ".");
-                const n = raw === "" ? null : Number(raw);
-                if (n === null || (Number.isFinite(n) && n >= 1)) it.budget(n);
+                if (raw === "") {
+                  setBudgetError(null);
+                  it.budget(null);
+                  return;
+                }
+                const n = Number(raw);
+                if (!Number.isFinite(n) || n < 1 || n > MAX_BUDGET) {
+                  e.target.value = state.budget === null ? "" : String(state.budget);
+                  setBudgetError(`Inserisci un importo tra 1 e ${eur(MAX_BUDGET)}.`);
+                  return;
+                }
+                setBudgetError(null);
+                it.budget(n);
               }}
             />
+            {budgetError && <p className="mt-1 text-xs text-bad">{budgetError}</p>}
           </label>
           {state.budget !== null && (
             <button type="button" className="btn btn-sm" onClick={() => it.budget(null)}>
@@ -247,7 +280,7 @@ export default function ItemHero({ card }: { card: CardData }) {
             type="button"
             aria-pressed={owned}
             onClick={() => it.status(owned ? "none" : "owned")}
-            className="btn btn-good flex-col gap-1 py-3 text-[12px]"
+            className="btn flex-col gap-1 py-3 text-[12px]"
             style={{ minHeight: 66 }}
           >
             <Icon name="check" size={20} />
@@ -257,7 +290,7 @@ export default function ItemHero({ card }: { card: CardData }) {
             type="button"
             aria-pressed={disliked}
             onClick={() => it.status(disliked ? "none" : "disliked")}
-            className="btn btn-bad flex-col gap-1 py-3 text-[12px]"
+            className="btn flex-col gap-1 py-3 text-[12px]"
             style={{ minHeight: 66 }}
           >
             <Icon name={disliked ? "undo" : "x"} size={20} />
@@ -306,10 +339,22 @@ export default function ItemHero({ card }: { card: CardData }) {
                 defaultValue={state.paid ?? ""}
                 onBlur={(e) => {
                   const raw = e.target.value.trim().replace(",", ".");
-                  const n = raw === "" ? null : Number(raw);
-                  if (n === null || (Number.isFinite(n) && n >= 0)) it.paid(n);
+                  if (raw === "") {
+                    setPaidError(null);
+                    it.paid(null);
+                    return;
+                  }
+                  const n = Number(raw);
+                  if (!Number.isFinite(n) || n < 0 || n > MAX_PAID) {
+                    e.target.value = state.paid === null ? "" : String(state.paid);
+                    setPaidError(`Inserisci un importo tra 0 e ${eur(MAX_PAID)}.`);
+                    return;
+                  }
+                  setPaidError(null);
+                  it.paid(n);
                 }}
               />
+              {paidError && <p className="mt-1 text-xs text-bad">{paidError}</p>}
             </label>
           </div>
         )}

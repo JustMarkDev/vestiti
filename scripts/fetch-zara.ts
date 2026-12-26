@@ -1,5 +1,5 @@
-const UA =
-  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
+import { sleep, UA } from "./net.ts";
+
 const CATEGORIES: Record<string, number> = {
   jeans: 2432130,
   pantaloni: 2432095,
@@ -23,15 +23,16 @@ const CATEGORIES: Record<string, number> = {
   giaccheCamicia: 2432279,
   pelle: 2436828,
 };
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const out: Record<string, unknown>[] = [];
 const seen = new Set<number>();
+let failed = 0;
 for (const [name, id] of Object.entries(CATEGORIES)) {
   const res = await fetch(`https://www.zara.com/it/it/category/${id}/products?ajax=true`, {
     headers: { "User-Agent": UA },
   });
   if (!res.ok) {
     console.log(name, "HTTP", res.status);
+    failed++;
     await sleep(1500);
     continue;
   }
@@ -51,7 +52,10 @@ for (const [name, id] of Object.entries(CATEGORIES)) {
   console.log(name, n);
   await sleep(1500);
 }
-await Bun.write("data/raw/zara.json", JSON.stringify(out));
-console.log("totale", out.length);
-
-export {};
+if (failed > 0) {
+  console.error(`categorie fallite: ${failed}; data/raw/zara.json non aggiornato`);
+  process.exitCode = 1;
+} else {
+  await Bun.write("data/raw/zara.json", JSON.stringify(out));
+  console.log("totale", out.length);
+}

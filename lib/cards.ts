@@ -32,7 +32,7 @@ export function toCard(i: Item, state: UserState): CardData {
     axes: i.axes,
     preferred: i.preferred,
     budget: budgetFor(i, state),
-    defaultBudget: budgetOf(i.slug, i.group),
+    defaultBudget: budgetOf(i.slug),
     products: productsOf(i.slug),
     alt: (i.alt ?? [])
       .map((s) => ITEM_BY_SLUG[s])

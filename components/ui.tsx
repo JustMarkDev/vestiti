@@ -109,19 +109,35 @@ export function SectionTitle({
   );
 }
 
-export function Panel({
-  eyebrow,
-  title,
-  children,
-  id,
+export function RecommendedMeter({
+  pieces,
+  ownedPieces,
+  label,
+  className,
 }: {
-  eyebrow?: string;
-  title: string;
-  children: React.ReactNode;
-  id?: string;
+  pieces: number;
+  ownedPieces: number;
+  label: string;
+  className?: string;
 }) {
+  const pct = pieces ? Math.round((ownedPieces / pieces) * 100) : 0;
   return (
-    <section id={id} className="raised min-w-0 scroll-mt-24 p-6 md:p-7">
+    <div
+      className={`meter${className ? ` ${className}` : ""}`}
+      role="progressbar"
+      aria-valuenow={pct}
+      aria-valuemin={0}
+      aria-valuemax={100}
+      aria-label={label}
+    >
+      <i style={{ width: `${Math.max(pct, 2)}%` }} />
+    </div>
+  );
+}
+
+export function Panel({ eyebrow, title, children }: { eyebrow?: string; title: string; children: React.ReactNode }) {
+  return (
+    <section className="raised min-w-0 scroll-mt-24 p-6 md:p-7">
       {eyebrow && <p className="label mb-1.5">{eyebrow}</p>}
       <h2 className="font-display text-[22px] font-bold tracking-[-0.025em] text-ink emboss">{title}</h2>
       <div className="mt-4">{children}</div>

@@ -2,8 +2,8 @@
 
 import { revalidatePath } from "next/cache";
 import { ITEM_BY_SLUG } from "./data/index.ts";
-import { defaultState, qtyPatch, statusPatch } from "./plan.ts";
-import { getStates, savePatch, type Patch } from "./store.ts";
+import { defaultState, MAX_BUDGET, MAX_PAID, qtyPatch, statusPatch, type StatePatch } from "./plan.ts";
+import { getStates, savePatch } from "./store.ts";
 import { COLOR_FAMILIES, type Attrs, type UserState, type UserStatus } from "./types.ts";
 
 const STATUSES: UserStatus[] = ["none", "wishlist", "owned", "disliked"];
@@ -14,7 +14,7 @@ function current(slug: string): UserState | null {
   return getStates()[slug] ?? defaultState(item);
 }
 
-function apply(slug: string, patch: (s: UserState) => Patch) {
+function apply(slug: string, patch: (s: UserState) => StatePatch) {
   const s = current(slug);
   if (!s) return;
   savePatch(slug, s, patch(s));
@@ -37,7 +37,7 @@ export async function setColor(slug: string, color: string | null) {
 }
 
 export async function setPaid(slug: string, paid: number | null) {
-  if (paid !== null && (!Number.isFinite(paid) || paid < 0 || paid > 100000)) return;
+  if (paid !== null && (!Number.isFinite(paid) || paid < 0 || paid > MAX_PAID)) return;
   apply(slug, () => ({ paid }));
 }
 
@@ -55,6 +55,6 @@ export async function setVariant(slug: string, variant: Attrs | null) {
 }
 
 export async function setBudget(slug: string, budget: number | null) {
-  if (budget !== null && (!Number.isFinite(budget) || budget < 1 || budget > 5000)) return;
+  if (budget !== null && (!Number.isFinite(budget) || budget < 1 || budget > MAX_BUDGET)) return;
   apply(slug, () => ({ budget }));
 }

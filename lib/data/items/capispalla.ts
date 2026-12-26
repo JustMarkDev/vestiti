@@ -1,5 +1,4 @@
 import type { Item } from "../../types.ts";
-import { C } from "../palette.ts";
 import { COLD, MID, item } from "./_h.ts";
 
 export const CAPISPALLA: Item[] = [
@@ -11,7 +10,6 @@ export const CAPISPALLA: Item[] = [
     tier: "core",
     qty: 1,
     tagline: "Caldo, leggero, si comprime: da solo in autunno, sotto il guscio nei giorni peggiori.",
-    colors: [C.nero, C.navy, C.oliva, C.antracite],
     seasons: COLD,
     buyMonths: [10, 2],
     buyNote: "Ottobre per avere la taglia giusta; a febbraio, fine serie, sconti fino al 30%.",
@@ -64,7 +62,6 @@ export const CAPISPALLA: Item[] = [
     tier: "core",
     qty: 1,
     tagline: "Per la pioggia e la nebbia: sopra il piumino diventa un sistema a tre strati.",
-    colors: [C.navy, C.nero, C.oliva],
     seasons: ["primavera", "autunno", "inverno"],
     buyMonths: [9, 10],
     buyNote: "Settembre-ottobre: quando serve davvero e c'è ancora la taglia.",
@@ -100,7 +97,6 @@ export const CAPISPALLA: Item[] = [
     tier: "core",
     qty: 1,
     tagline: "Elegante in ufficio e per la pioggia leggera: l'unico capo che fa da cappotto in primavera.",
-    colors: [C.beige, C.sabbia, C.navy, C.oliva],
     seasons: ["primavera", "autunno"],
     buyMonths: [10, 1],
     buyNote: "Ottobre o gennaio (saldi).",
@@ -132,7 +128,6 @@ export const CAPISPALLA: Item[] = [
     tier: "core",
     qty: 1,
     tagline: "Primavera e autunno, sopra una hoodie o una camicia.",
-    colors: [C.denimMedio, C.denimScuro, C.nero],
     seasons: MID,
     buyMonths: [3, 4, 9],
     buyNote: "Marzo-aprile e settembre.",
@@ -159,7 +154,6 @@ export const CAPISPALLA: Item[] = [
     group: "capispalla",
     qty: 1,
     tagline: "Il capo per l'inverno freddo e umido: lana, fodera e lunghezza al ginocchio.",
-    colors: [C.antracite, C.navy, C.cammello, C.melange],
     seasons: ["autunno", "inverno"],
     buyMonths: [1, 2, 11],
     buyNote: "Saldi invernali (inizio 5 gennaio 2027 secondo la regola regionale) o Black Friday.",
@@ -194,7 +188,6 @@ export const CAPISPALLA: Item[] = [
     group: "capispalla",
     qty: 1,
     tagline: "Eleganza con T-shirt: la giacca che trasforma anche un paio di chino.",
-    colors: [C.navy, C.antracite, C.melange],
     seasons: MID,
     buyMonths: [1, 7, 3],
     buyNote: "Saldi di gennaio o luglio.",
@@ -222,7 +215,6 @@ export const CAPISPALLA: Item[] = [
     tier: "catalogo",
     qty: 1,
     tagline: "Mezza stagione, senza imbottitura: la giacca che metti sempre in primavera.",
-    colors: [C.beige, C.navy, C.oliva, C.nero],
     seasons: MID,
     buyMonths: [3, 4, 9],
     buyNote: "Primavera o settembre.",

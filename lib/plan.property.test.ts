@@ -38,7 +38,6 @@ const itemArb = fc
     qty: p.qty,
     axes: [],
     tagline: "tagline",
-    colors: [],
     seasons: ["estate"],
     buyMonths: [1],
     buyNote: "",
@@ -47,6 +46,7 @@ const itemArb = fc
     specs: [],
     construction: [],
     redFlags: [],
+    care: "jersey-cotone",
   }));
 
 const stateArb = (slug: string) =>
@@ -111,8 +111,9 @@ test("statusPatch mantiene stati coerenti con pezzi e motivo", () => {
     fc.property(itemArb, statusArb, qtyArb, statusArb, optionalText, (item, current, qtyOwned, next, reason) => {
       const s: UserState = { ...defaultState(item), status: current, qtyOwned, reason: reason ?? null };
       const patch = statusPatch(s, next, reason);
-      expect(Object.keys(patch).sort()).toEqual(["qtyOwned", "reason", "status"]);
+      expect(Object.keys(patch).sort()).toEqual(["paid", "qtyOwned", "reason", "status"]);
       expect(patch.status).toBe(next);
+      expect(patch.paid).toBe(next === "owned" ? s.paid : null);
 
       const q = patch.qtyOwned!;
       expect(Number.isInteger(q)).toBe(true);
@@ -146,7 +147,7 @@ test("qtyPatch limita la quantità a 0..99 e sceglie lo stato giusto", () => {
         if (expected > 0) expect(patch.status).toBe("owned");
         else if (status === "owned") expect(patch.status).toBe("none");
         else expect(patch.status).toBe(status);
-        expect(Number.isInteger(patch.qtyOwned)).toBe(true);
+        expect(patch.paid).toBe(patch.status === "owned" ? s.paid : null);
       },
     ),
   );
@@ -174,12 +175,11 @@ test("summarize conta armadio, wishlist, consigliati e spesa senza derive", () =
       expect(summary.recommended.ownedPieces).toBe(
         recommended.reduce((n, i) => n + Math.min((states[i.slug] ?? defaultState(i)).qtyOwned, i.qty), 0),
       );
-      expect(summary.recommended.ownedPieces).toBeLessThanOrEqual(summary.recommended.pieces);
       expect(summary.disliked).toBe(
         items.filter((i) => (states[i.slug] ?? defaultState(i)).status === "disliked").length,
       );
       expect(summary.spent).toBeCloseTo(
-        items.reduce((n, i) => n + ((states[i.slug] ?? defaultState(i)).paid ?? 0), 0),
+        owned.reduce((n, i) => n + ((states[i.slug] ?? defaultState(i)).paid ?? 0), 0),
         9,
       );
 
@@ -198,16 +198,16 @@ test("summarize conta armadio, wishlist, consigliati e spesa senza derive", () =
           const p = prices[i.slug];
           return p ? p[k] : 0;
         });
-      expect(summary.wishlist.toSpend.target).toBeCloseTo(money(wishlist, "target"), 9);
-      expect(summary.recommended.toSpend.target).toBeCloseTo(
-        sum(recommended, (i) => {
-          const p = prices[i.slug];
-          const missing = Math.max(0, i.qty - (states[i.slug] ?? defaultState(i)).qtyOwned);
-          return p ? p.target * missing : 0;
-        }),
-        9,
-      );
       for (const k of ["min", "target", "max"] as const) {
+        expect(summary.wishlist.toSpend[k]).toBeCloseTo(money(wishlist, k), 9);
+        expect(summary.recommended.toSpend[k]).toBeCloseTo(
+          sum(recommended, (i) => {
+            const p = prices[i.slug];
+            const missing = Math.max(0, i.qty - (states[i.slug] ?? defaultState(i)).qtyOwned);
+            return p ? p[k] * missing : 0;
+          }),
+          9,
+        );
         expect(summary.recommended.toSpend[k]).toBeGreaterThanOrEqual(0);
         expect(summary.wishlist.toSpend[k]).toBeGreaterThanOrEqual(0);
       }

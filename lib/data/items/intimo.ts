@@ -1,5 +1,4 @@
 import type { Item } from "../../types.ts";
-import { C } from "../palette.ts";
 import { ALL, COLD, item } from "./_h.ts";
 
 export const INTIMO: Item[] = [
@@ -11,7 +10,6 @@ export const INTIMO: Item[] = [
     tier: "core",
     qty: 6,
     tagline: "Comodi, senza elastici che segnano: la base del comfort.",
-    colors: [C.nero, C.navy, C.melange, C.antracite],
     seasons: ALL,
     buyMonths: [1, 7, 11],
     buyNote: "Saldi e Black Friday.",
@@ -39,7 +37,6 @@ export const INTIMO: Item[] = [
     tier: "core",
     qty: 6,
     tagline: "Quelle da ufficio e da mocassino: scure, non si vedono.",
-    colors: [C.nero, C.navy, C.antracite],
     colorPlan: "6 tra nero e blu",
     seasons: ALL,
     buyMonths: [1, 10],
@@ -66,13 +63,11 @@ export const INTIMO: Item[] = [
 
   item({
     slug: "termico",
-    axes: [],
     name: "Intimo termico",
     group: "intimo",
     tier: "core",
     qty: 1,
     tagline: "Strato sottile sotto camicia e maglione per i giorni sotto 5 °C.",
-    colors: [C.nero, C.melange],
     seasons: ["inverno"],
     buyMonths: [11],
     buyNote: "Novembre, quando iniziano i primi freddi.",
@@ -99,10 +94,8 @@ export const INTIMO: Item[] = [
     slug: "pigiama",
     name: "Pigiama in cotone",
     group: "intimo",
-    tier: "utile",
     qty: 1,
     tagline: "Un capo da casa vero, in tessuto che respira.",
-    colors: [C.navy, C.melange, C.bosco],
     seasons: ALL,
     buyMonths: [1, 11],
     buyNote: "Saldi.",
@@ -127,7 +120,6 @@ export const INTIMO: Item[] = [
     tier: "catalogo",
     qty: 1,
     tagline: "Per casa, palestra e corsa invernale.",
-    colors: [C.antracite, C.melange, C.navy],
     seasons: COLD,
     buyMonths: [10, 11],
     buyNote: "Autunno.",
